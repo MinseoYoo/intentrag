@@ -1,7 +1,6 @@
 import json
 import unittest
 
-from experiments.discovery_comparison import grade
 from intentrag.revised import RevisedDiscovery
 from intentrag.revised.catalog import Catalog
 from intentrag.revised.contracts import Criterion
@@ -33,11 +32,11 @@ class RevisedTest(unittest.TestCase):
         }
         return RevisedDiscovery(self.root, lambda _: json.dumps(plan))
 
-    def test_exact_old_grader_for_numeric_constraint(self):
+    def test_verified_numeric_constraint_selects_eligible_products(self):
         r = criterion().model_dump()
         engine = self.engine([r])
         state = engine.run("5시간 이상 통화할 이어폰")
-        self.assertTrue(grade(state, "five")["passed"])
+        self.assertEqual(state["answers"][0]["status"], "ready")
         self.assertEqual(
             {p["product"] for p in state["answers"][0]["recommendations"]},
             {"sony.wf-1000xm4", "sony.wf-c500"},
@@ -47,7 +46,8 @@ class RevisedTest(unittest.TestCase):
         r = criterion().model_dump()
         r.update(span="12시간", value=12.0)
         state = self.engine([r]).run("12시간 이상 통화")
-        self.assertTrue(grade(state, "twelve")["passed"])
+        self.assertEqual(state["answers"][0]["status"], "no_match")
+        self.assertEqual(state["answers"][0]["recommendations"], [])
 
     def test_unknown_multipoint_is_not_false(self):
         r = {
@@ -61,7 +61,10 @@ class RevisedTest(unittest.TestCase):
         state = self.engine([r]).run("두 기기 동시 연결")
         table = state["sections"][0]["table"]
         self.assertEqual(table["sony.wf-c500"]["mp"]["verdict"], "unknown")
-        self.assertTrue(grade(state, "multipoint")["passed"])
+        self.assertEqual(
+            {p["product"] for p in state["answers"][0]["recommendations"]},
+            {"sony.wf-1000xm4", "sony.wf-ls900n"},
+        )
 
     def test_operating_condition_is_not_replaced_with_maximum(self):
         engine = self.engine([])
@@ -237,7 +240,10 @@ class RevisedTest(unittest.TestCase):
         state = engine.run("두 기기 동시 연결이 필수야. 자동 전환은 되면 좋겠어.")
         answer = state["answers"][0]
         self.assertEqual(answer["status"], "ready")
-        self.assertTrue(grade(state, "multipoint")["passed"])
+        self.assertEqual(
+            {p["product"] for p in answer["recommendations"]},
+            {"sony.wf-1000xm4", "sony.wf-ls900n"},
+        )
         self.assertEqual(answer["follow_up"], "자동 전환도 원하시나요?")
         self.assertTrue(answer["unverified_preferences"])
         self.assertNotIn(

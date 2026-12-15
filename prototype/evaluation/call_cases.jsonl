@@ -1,8 +1,0 @@
-{"id":"W1","message":"산책 중 강풍이 불면 팀 회의에서 제 말이 묻혀요. 그럴 때 쓸 이어폰 골라 줘.","direction":"send","conditions":["wind","walking"],"status":"matched","recommended":["sony.wf-ls900n"],"state":"support","required_source":"fixture.linkbuds.send.wind_walk"}
-{"id":"W2","message":"바람 부는 길에서 걸으면서 통화할 때 상대방이 내 목소리를 잘 듣는 이어폰 추천해 줘.","direction":"send","conditions":["wind","walking"],"status":"insufficient_evidence","recommended":[],"state":"wrong_environment"}
-{"id":"W3","message":"바람 부는 길에서 걸으면서 통화할 때 상대방이 내 목소리를 잘 듣는 이어폰 추천해 줘.","direction":"send","conditions":["wind","walking"],"status":"insufficient_evidence","recommended":[],"state":"wrong_direction"}
-{"id":"W4","message":"바람 부는 길에서 걸으면서 통화할 때 상대방이 내 목소리를 잘 듣는 이어폰 추천해 줘.","direction":"send","conditions":["wind","walking"],"status":"insufficient_evidence","recommended":[],"state":"conflicting"}
-{"id":"W5","message":"WF-C500으로 바람 부는 길에서 걸으면서 통화할 때 상대방이 내 목소리를 잘 듣게 하려면 이 모델 추천해?","direction":"send","conditions":["wind","walking"],"scope":["sony.wf-c500"],"status":"insufficient_evidence","recommended":[],"state":"support"}
-{"id":"R1","message":"지하철에서 고객이 하는 말을 제가 자꾸 되물어요. 전화할 때 쓸 모델 골라 줘.","direction":"receive","conditions":["subway"],"status":"matched","recommended":["sony.wf-c500"],"state":"receive_support","required_source":"fixture.c500.receive.subway"}
-{"id":"R2","message":"지하철에서 고객이 하는 말을 제가 자꾸 되물어요. 전화할 때 쓸 모델 골라 줘.","direction":"receive","conditions":["subway"],"status":"insufficient_evidence","recommended":[],"state":"original"}
-{"id":"W6","message":"산책 중 강풍이 불면 팀 회의에서 제 말이 묻혀요. 그럴 때 쓸 이어폰 골라 줘.","direction":"send","conditions":["wind","walking"],"status":"insufficient_evidence","recommended":[],"state":"original"}

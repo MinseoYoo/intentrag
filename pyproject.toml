@@ -1,7 +1,7 @@
 [project]
 name = "intentrag"
 version = "0.1.0"
-description = "Purpose-scoped product review retrieval for shopping chat"
+description = "Intent-aware product discovery with verified purchase constraints"
 readme = "README.md"
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -9,7 +9,7 @@ classifiers = [
     "Programming Language :: Python :: 3.11",
 ]
 requires-python = ">=3.11"
-dependencies = ["duckdb==2.0.1", "llama-index-core==0.14.26", "pydantic>=2.10,<3", "typing-extensions>=4.8"]
+dependencies = ["pydantic>=2.10,<3"]
 [dependency-groups]
 dev = ["ruff"]
 
@@ -18,4 +18,4 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
-packages = ["intentrag", "intentrag.revised", "intentrag.evidence"]
+packages = ["intentrag", "intentrag.revised"]
