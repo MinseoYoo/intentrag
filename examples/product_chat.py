@@ -1,51 +1,48 @@
-"""Run a single product comparison with synthetic data and a fixed plan."""
+"""Run the main purchase workflow with fictional data and fixed completions."""
 
 import json
+import tempfile
+from pathlib import Path
 
-from intentrag import IntentRAG, ReviewIndex
-
-QUERY = "WF-C500과 LinkBuds S의 착용감을 비교하고 연결 안정성은 멀티포인트 모델만 보여 줘."
+from intentrag import ProductDiscovery
 
 
 def main():
-    # Fictional reviews and a minimal catalog for demonstrating the interface.
-    catalog = {
-        "WF-C500": {"first_available": "September 29, 2021", "multipoint_fields": []},
-        "WF-LS900N": {
-            "first_available": "October 25, 2022",
-            "multipoint_fields": ["Multipoint"],
-        },
-    }
-    reviews = [
-        {
-            "model": "WF-C500",
-            "rid": "demo-1",
-            "line": 1,
-            "text": "Comfortable to wear for hours.",
-        },
-        {
-            "model": "WF-LS900N",
-            "rid": "demo-2",
-            "line": 2,
-            "text": "Comfortable all day, though Bluetooth sometimes disconnects.",
-        },
-    ]
+    with tempfile.TemporaryDirectory(prefix="intentrag-demo-") as directory:
+        root = Path(directory)
+        records = {
+            "data/prototype-v1/products.jsonl": [
+                {"product_id": "demo.a", "model": "Demo A"},
+                {"product_id": "demo.b", "model": "Demo B"},
+            ],
+            "data/prototype-v1/official_facts.jsonl": [
+                {"product_id": "demo.a", "source_id": "spec.a", "facts": {"continuous_communication_hours": {"maximum": 6.0}}},
+                {"product_id": "demo.b", "source_id": "spec.b", "facts": {"continuous_communication_hours": {"maximum": 3.5}}},
+            ],
+            "runs/full/reviews.jsonl": [
+                {"rid": "review.a", "model": "Demo A", "text": "Comfortable for hours."},
+                {"rid": "review.b", "model": "Demo B", "text": "Comfortable for short use."},
+            ],
+        }
+        for name, rows in records.items():
+            path = root / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text("".join(json.dumps(row) + "\n" for row in rows))
 
-    def demo_planner(_prompt: str) -> str:
-        return json.dumps(
-            {
-                "rules": ["multipoint"],
-                "aspects": ["comfort", "connection"],
-                "edges": [["multipoint", "connection"]],
-            }
-        )
+        def complete(prompt):
+            title = json.loads(prompt)["output_schema"]["title"]
+            if title == "PurchasePlan":
+                result = {"goals": [{"id": "purchase", "purpose": "긴 통화와 편한 착용", "requirements": [
+                    {"id": "hours", "span": "5시간 이상", "role": "must", "attribute": "continuous_communication_hours", "operator": "ge", "value": 5.0, "unit": "hour"},
+                    {"id": "comfort", "span": "편하면 좋겠어", "role": "prefer", "attribute": "experience", "operator": "eq", "topic": "comfort", "search": "comfortable hours"},
+                ]}]}
+            else:
+                result = {"findings": [{"product": "demo.a", "requirement": "comfort", "verdict": "met", "sources": ["review.a"], "quotes": ["Comfortable for hours."]}]}
+            return json.dumps(result)
 
-    engine = IntentRAG(index=ReviewIndex(catalog, reviews), complete=demo_planner)
-    response = engine.query(QUERY)
-    print(QUERY)
-    print(response)
-    for number, source in enumerate(response.source_nodes, start=1):
-        print(f"[{number}] {source.node.node_id} · {source.node.metadata['aspect']}")
+        result = ProductDiscovery(root, complete).run("공식 최대 통화 5시간 이상이고 편하면 좋겠어.")
+        print(json.dumps(result["answers"], ensure_ascii=False, indent=2))
+        return result
 
 
 if __name__ == "__main__":

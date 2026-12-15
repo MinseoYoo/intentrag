@@ -2,9 +2,15 @@
 
 from typing import Literal
 
-from pydantic import Field, model_validator
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 
-from intentrag.discovery import Record
+
+class Record(BaseModel):
+    model_config = ConfigDict(extra="forbid", strict=True)
+
+
+class Order(Record):
+    ids: list[str]
 
 
 class Criterion(Record):

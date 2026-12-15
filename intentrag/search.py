@@ -1,13 +1,6 @@
 import math
 import re
 from collections import Counter
-from functools import lru_cache
-
-QUERIES = {
-    "comfort": "comfortable wear for hours all day hurt ears uncomfortable",
-    "retention": "stay in ears fall out when running working out exercise gym",
-    "connection": "bluetooth connection stable disconnects dropping connection issues",
-}
 
 
 def tokens(text):
@@ -15,15 +8,8 @@ def tokens(text):
 
 
 class BM25:
-    def __init__(self, reviews, k1=1.2, b=0.75, *, stem=False):
+    def __init__(self, reviews, k1=1.2, b=0.75):
         self.tokenize = tokens
-        if stem:
-            import snowballstemmer
-
-            stem_word = lru_cache(maxsize=50000)(
-                snowballstemmer.stemmer("english").stemWord
-            )
-            self.tokenize = lambda text: [stem_word(word) for word in tokens(text)]
         self.k1 = k1
         self.b = b
         self.docs = []
@@ -52,18 +38,3 @@ class BM25:
             if score > 0:
                 scored.append((score, row))
         return [r for score, r in sorted(scored, key=lambda x: (-x[0], x[1]["rid"]))]
-
-
-def allocate(ranked, ids, k):
-    if not ids or k <= 0 or k % len(ids):
-        raise ValueError("equal allocation requires a divisible budget and model IDs")
-    remaining = dict.fromkeys(ids, k // len(ids))
-    top = []
-    for row in ranked:
-        model = row["model"]
-        if remaining.get(model, 0):
-            top.append(row)
-            remaining[model] -= 1
-            if len(top) == k:
-                break
-    return top

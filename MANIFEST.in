@@ -1,11 +1,7 @@
 include README.md
 recursive-include docs *.md
+recursive-include data/prototype-v1 *.jsonl *.md
 include examples/product_chat.py
-prune archive
-prune experiments
-prune pilot
-prune plans
-prune references
 prune reports
 prune runs
 prune tests
