@@ -1,0 +1,361 @@
+id,family,query,planner,outcome,missing,extra,edge_difference,off_target,missing_pairs,raw_outcome,guard_outcome
+1,single-0,WF-C500 / LinkBuds S 두 모델에서 장시간 착용감 하나만 사용 후기로 검토해 줘.,graph,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+1,single-0,WF-C500 / LinkBuds S 두 모델에서 장시간 착용감 하나만 사용 후기로 검토해 줘.,flat,pass,[],"['connection', 'retention']",[],0,[],wrong_scope,wrong_scope
+1,single-0,WF-C500 / LinkBuds S 두 모델에서 장시간 착용감 하나만 사용 후기로 검토해 줘.,decompose,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+2,single-0,WF-C500 / LinkBuds S 두 모델에서 운동 중 빠짐 하나만 사용 후기로 검토해 줘.,graph,invalid,,,,,,invalid,invalid
+2,single-0,WF-C500 / LinkBuds S 두 모델에서 운동 중 빠짐 하나만 사용 후기로 검토해 줘.,flat,pass,[],[],[],0,[],pass,pass
+2,single-0,WF-C500 / LinkBuds S 두 모델에서 운동 중 빠짐 하나만 사용 후기로 검토해 줘.,decompose,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+3,single-1,"비교 대상은 WF-C500, WF-1000XM4야. 운동 중 빠짐 하나만 사용 후기로 검토해 줘.",graph,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+3,single-1,"비교 대상은 WF-C500, WF-1000XM4야. 운동 중 빠짐 하나만 사용 후기로 검토해 줘.",flat,pass,[],"['comfort', 'connection', 'listed_2021', 'listed_2023', 'multipoint']",[],0,[],wrong_scope,wrong_scope
+3,single-1,"비교 대상은 WF-C500, WF-1000XM4야. 운동 중 빠짐 하나만 사용 후기로 검토해 줘.",decompose,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+4,single-1,"비교 대상은 WF-C500, WF-1000XM4야. 연결 안정성 하나만 사용 후기로 검토해 줘.",graph,pass,[],"['listed_2021', 'listed_2023', 'multipoint']","[['multipoint', 'connection']]",0,[],wrong_scope,wrong_scope
+4,single-1,"비교 대상은 WF-C500, WF-1000XM4야. 연결 안정성 하나만 사용 후기로 검토해 줘.",flat,pass,[],"['comfort', 'listed_2021', 'listed_2023', 'multipoint', 'retention']","[['multipoint', 'connection']]",0,[],wrong_scope,wrong_scope
+4,single-1,"비교 대상은 WF-C500, WF-1000XM4야. 연결 안정성 하나만 사용 후기로 검토해 줘.",decompose,pass,[],"['listed_2021', 'listed_2023', 'multipoint']","[['multipoint', 'connection']]",0,[],wrong_scope,wrong_scope
+5,single-2,WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. 연결 안정성 하나만 사용 후기로 검토해 줘.,graph,pass,[],"['listed_2021', 'listed_2023', 'multipoint']","[['multipoint', 'connection']]",0,[],plan_only,plan_only
+5,single-2,WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. 연결 안정성 하나만 사용 후기로 검토해 줘.,flat,pass,[],"['comfort', 'retention']",[],0,[],wrong_scope,wrong_scope
+5,single-2,WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. 연결 안정성 하나만 사용 후기로 검토해 줘.,decompose,pass,[],[],[],0,[],pass,pass
+6,single-2,WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. 장시간 착용감 하나만 사용 후기로 검토해 줘.,graph,pass,[],[],[],0,[],pass,pass
+6,single-2,WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. 장시간 착용감 하나만 사용 후기로 검토해 줘.,flat,pass,[],[],[],0,[],pass,pass
+6,single-2,WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. 장시간 착용감 하나만 사용 후기로 검토해 줘.,decompose,pass,[],[],[],0,[],pass,pass
+7,single-3,LinkBuds S랑 WF-C500 중에서 운동 중 빠짐 하나만 사용 후기로 검토해 줘.,graph,pass,[],[],[],0,[],pass,pass
+7,single-3,LinkBuds S랑 WF-C500 중에서 운동 중 빠짐 하나만 사용 후기로 검토해 줘.,flat,pass,[],"['comfort', 'connection', 'listed_2021', 'listed_2023', 'multipoint']",[],0,[],wrong_scope,wrong_scope
+7,single-3,LinkBuds S랑 WF-C500 중에서 운동 중 빠짐 하나만 사용 후기로 검토해 줘.,decompose,pass,[],[],[],0,[],pass,pass
+8,single-3,LinkBuds S랑 WF-C500 중에서 장시간 착용감 하나만 사용 후기로 검토해 줘.,graph,pass,[],[],[],0,[],pass,pass
+8,single-3,LinkBuds S랑 WF-C500 중에서 장시간 착용감 하나만 사용 후기로 검토해 줘.,flat,pass,[],"['connection', 'listed_2021', 'listed_2023', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+8,single-3,LinkBuds S랑 WF-C500 중에서 장시간 착용감 하나만 사용 후기로 검토해 줘.,decompose,pass,[],[],[],0,[],pass,pass
+9,single-4,"이어폰 후보는 WF-1000XM4, WF-C500. 연결 안정성 하나만 사용 후기로 검토해 줘.",graph,pass,[],"['listed_2021', 'listed_2023', 'multipoint']","[['multipoint', 'connection']]",0,[],wrong_scope,wrong_scope
+9,single-4,"이어폰 후보는 WF-1000XM4, WF-C500. 연결 안정성 하나만 사용 후기로 검토해 줘.",flat,pass,[],"['listed_2021', 'listed_2023', 'multipoint']","[['multipoint', 'connection']]",0,[],wrong_scope,wrong_scope
+9,single-4,"이어폰 후보는 WF-1000XM4, WF-C500. 연결 안정성 하나만 사용 후기로 검토해 줘.",decompose,pass,[],"['listed_2021', 'listed_2023', 'multipoint']","[['multipoint', 'connection']]",0,[],wrong_scope,wrong_scope
+10,single-4,"이어폰 후보는 WF-1000XM4, WF-C500. 운동 중 빠짐 하나만 사용 후기로 검토해 줘.",graph,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+10,single-4,"이어폰 후보는 WF-1000XM4, WF-C500. 운동 중 빠짐 하나만 사용 후기로 검토해 줘.",flat,pass,[],"['comfort', 'connection', 'listed_2021', 'listed_2023', 'multipoint']",[],0,[],wrong_scope,wrong_scope
+10,single-4,"이어폰 후보는 WF-1000XM4, WF-C500. 운동 중 빠짐 하나만 사용 후기로 검토해 줘.",decompose,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+11,single-5,LinkBuds S 및 WF-1000XM4 관련해서 장시간 착용감 하나만 사용 후기로 검토해 줘.,graph,pass,[],[],[],0,[],pass,pass
+11,single-5,LinkBuds S 및 WF-1000XM4 관련해서 장시간 착용감 하나만 사용 후기로 검토해 줘.,flat,pass,[],"['connection', 'retention']",[],0,[],wrong_scope,wrong_scope
+11,single-5,LinkBuds S 및 WF-1000XM4 관련해서 장시간 착용감 하나만 사용 후기로 검토해 줘.,decompose,pass,[],[],[],0,[],pass,pass
+12,single-5,LinkBuds S 및 WF-1000XM4 관련해서 연결 안정성 하나만 사용 후기로 검토해 줘.,graph,pass,[],[],[],0,[],pass,pass
+12,single-5,LinkBuds S 및 WF-1000XM4 관련해서 연결 안정성 하나만 사용 후기로 검토해 줘.,flat,pass,[],"['comfort', 'listed_2021', 'listed_2023', 'multipoint', 'retention']","[['multipoint', 'connection']]",0,[],wrong_scope,wrong_scope
+12,single-5,LinkBuds S 및 WF-1000XM4 관련해서 연결 안정성 하나만 사용 후기로 검토해 줘.,decompose,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+13,single-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 장시간 착용감 하나만 사용 후기로 검토해 줘.",graph,pass,[],[],[],0,[],pass,pass
+13,single-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 장시간 착용감 하나만 사용 후기로 검토해 줘.",flat,pass,[],[],[],0,[],pass,pass
+13,single-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 장시간 착용감 하나만 사용 후기로 검토해 줘.",decompose,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+14,single-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 운동 중 빠짐 하나만 사용 후기로 검토해 줘.",graph,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+14,single-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 운동 중 빠짐 하나만 사용 후기로 검토해 줘.",flat,pass,[],[],[],0,[],pass,pass
+14,single-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 운동 중 빠짐 하나만 사용 후기로 검토해 줘.",decompose,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+15,single-7,WF-C500 대 WF-1000XM4 비교야. 운동 중 빠짐 하나만 사용 후기로 검토해 줘.,graph,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+15,single-7,WF-C500 대 WF-1000XM4 비교야. 운동 중 빠짐 하나만 사용 후기로 검토해 줘.,flat,pass,[],"['comfort', 'connection', 'listed_2021', 'listed_2023', 'multipoint']",[],0,[],wrong_scope,wrong_scope
+15,single-7,WF-C500 대 WF-1000XM4 비교야. 운동 중 빠짐 하나만 사용 후기로 검토해 줘.,decompose,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+16,single-7,WF-C500 대 WF-1000XM4 비교야. 연결 안정성 하나만 사용 후기로 검토해 줘.,graph,pass,[],"['listed_2021', 'listed_2023', 'multipoint']","[['multipoint', 'connection']]",0,[],wrong_scope,wrong_scope
+16,single-7,WF-C500 대 WF-1000XM4 비교야. 연결 안정성 하나만 사용 후기로 검토해 줘.,flat,pass,[],"['comfort', 'listed_2021', 'listed_2023', 'multipoint', 'retention']","[['multipoint', 'connection']]",0,[],wrong_scope,wrong_scope
+16,single-7,WF-C500 대 WF-1000XM4 비교야. 연결 안정성 하나만 사용 후기로 검토해 줘.,decompose,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+17,single-8,구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. 연결 안정성 하나만 사용 후기로 검토해 줘.,graph,pass,[],"['listed_2021', 'listed_2023', 'multipoint']","[['multipoint', 'connection']]",0,[],plan_only,plan_only
+17,single-8,구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. 연결 안정성 하나만 사용 후기로 검토해 줘.,flat,pass,[],"['comfort', 'listed_2021', 'listed_2023', 'multipoint', 'retention']","[['multipoint', 'connection']]",0,[],wrong_scope,wrong_scope
+17,single-8,구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. 연결 안정성 하나만 사용 후기로 검토해 줘.,decompose,pass,[],"['listed_2021', 'listed_2023', 'multipoint']","[['multipoint', 'connection']]",0,[],plan_only,plan_only
+18,single-8,구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. 장시간 착용감 하나만 사용 후기로 검토해 줘.,graph,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+18,single-8,구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. 장시간 착용감 하나만 사용 후기로 검토해 줘.,flat,pass,[],"['connection', 'listed_2021', 'listed_2023', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+18,single-8,구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. 장시간 착용감 하나만 사용 후기로 검토해 줘.,decompose,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+19,single-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 운동 중 빠짐 하나만 사용 후기로 검토해 줘.",graph,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+19,single-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 운동 중 빠짐 하나만 사용 후기로 검토해 줘.",flat,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+19,single-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 운동 중 빠짐 하나만 사용 후기로 검토해 줘.",decompose,pass,[],[],[],0,[],pass,pass
+20,single-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 장시간 착용감 하나만 사용 후기로 검토해 줘.",graph,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+20,single-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 장시간 착용감 하나만 사용 후기로 검토해 줘.",flat,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+20,single-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 장시간 착용감 하나만 사용 후기로 검토해 줘.",decompose,pass,[],"['listed_2021', 'listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+21,multiple-0,"WF-C500 / LinkBuds S 두 모델에서 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 장시간 착용감 및 운동 중 빠짐 후기를 모아 줘.",graph,pass,[],[],[],0,[],pass,pass
+21,multiple-0,"WF-C500 / LinkBuds S 두 모델에서 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 장시간 착용감 및 운동 중 빠짐 후기를 모아 줘.",flat,pass,[],"['connection', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+21,multiple-0,"WF-C500 / LinkBuds S 두 모델에서 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 장시간 착용감 및 운동 중 빠짐 후기를 모아 줘.",decompose,pass,[],"['listed_2021', 'listed_2023']",[],0,[],plan_only,plan_only
+22,multiple-0,"WF-C500 / LinkBuds S 두 모델에서 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 운동 중 빠짐 및 장시간 착용감 후기를 모아 줘.",graph,wrong_scope,[],"['listed_2021', 'listed_2023']","[['multipoint', 'comfort'], ['multipoint', 'retention']]",10,[],wrong_scope,wrong_scope
+22,multiple-0,"WF-C500 / LinkBuds S 두 모델에서 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 운동 중 빠짐 및 장시간 착용감 후기를 모아 줘.",flat,wrong_scope,[],['connection'],"[['multipoint', 'comfort'], ['multipoint', 'retention']]",10,[],wrong_scope,wrong_scope
+22,multiple-0,"WF-C500 / LinkBuds S 두 모델에서 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 운동 중 빠짐 및 장시간 착용감 후기를 모아 줘.",decompose,wrong_scope,[],"['listed_2021', 'listed_2023']","[['multipoint', 'comfort'], ['multipoint', 'retention']]",10,[],wrong_scope,wrong_scope
+23,multiple-1,"비교 대상은 WF-C500, WF-1000XM4야. 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 운동 중 빠짐 및 연결 안정성 후기를 모아 줘.",graph,pass,[],"['listed_2021', 'listed_2023']",[],0,[],plan_only,plan_only
+23,multiple-1,"비교 대상은 WF-C500, WF-1000XM4야. 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 운동 중 빠짐 및 연결 안정성 후기를 모아 줘.",flat,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+23,multiple-1,"비교 대상은 WF-C500, WF-1000XM4야. 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 운동 중 빠짐 및 연결 안정성 후기를 모아 줘.",decompose,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+24,multiple-1,"비교 대상은 WF-C500, WF-1000XM4야. 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 연결 안정성 및 운동 중 빠짐 후기를 모아 줘.",graph,pass,[],"['listed_2021', 'listed_2023']",[],0,[],plan_only,plan_only
+24,multiple-1,"비교 대상은 WF-C500, WF-1000XM4야. 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 연결 안정성 및 운동 중 빠짐 후기를 모아 줘.",flat,wrong_scope,[],"['comfort', 'listed_2021', 'listed_2023']","[['multipoint', 'connection'], ['multipoint', 'retention']]",10,[],wrong_scope,wrong_scope
+24,multiple-1,"비교 대상은 WF-C500, WF-1000XM4야. 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 연결 안정성 및 운동 중 빠짐 후기를 모아 줘.",decompose,wrong_scope,[],"['comfort', 'listed_2021', 'listed_2023']","[['multipoint', 'connection'], ['multipoint', 'retention']]",10,[],wrong_scope,wrong_scope
+25,multiple-2,"WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. Amazon 최초 등록 2021년 여부를 따로 확인하고, 결과에 관계없이 둘 다 연결 안정성 및 장시간 착용감 후기를 모아 줘.",graph,pass,[],[],[],0,[],pass,pass
+25,multiple-2,"WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. Amazon 최초 등록 2021년 여부를 따로 확인하고, 결과에 관계없이 둘 다 연결 안정성 및 장시간 착용감 후기를 모아 줘.",flat,pass,[],[],[],0,[],pass,pass
+25,multiple-2,"WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. Amazon 최초 등록 2021년 여부를 따로 확인하고, 결과에 관계없이 둘 다 연결 안정성 및 장시간 착용감 후기를 모아 줘.",decompose,pass,[],[],[],0,[],pass,pass
+26,multiple-2,"WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. Amazon 최초 등록 2021년 여부를 따로 확인하고, 해당 모델에 한해서 장시간 착용감 및 연결 안정성 후기를 모아 줘.",graph,pass,[],[],[],0,[],pass,pass
+26,multiple-2,"WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. Amazon 최초 등록 2021년 여부를 따로 확인하고, 해당 모델에 한해서 장시간 착용감 및 연결 안정성 후기를 모아 줘.",flat,pass,[],"['listed_2023', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+26,multiple-2,"WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. Amazon 최초 등록 2021년 여부를 따로 확인하고, 해당 모델에 한해서 장시간 착용감 및 연결 안정성 후기를 모아 줘.",decompose,pass,[],[],[],0,[],pass,pass
+27,multiple-3,"LinkBuds S랑 WF-C500 중에서 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 운동 중 빠짐 및 장시간 착용감 후기를 모아 줘.",graph,pass,[],[],[],0,[],pass,pass
+27,multiple-3,"LinkBuds S랑 WF-C500 중에서 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 운동 중 빠짐 및 장시간 착용감 후기를 모아 줘.",flat,pass,[],"['listed_2021', 'listed_2023']",[],0,[],plan_only,plan_only
+27,multiple-3,"LinkBuds S랑 WF-C500 중에서 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 운동 중 빠짐 및 장시간 착용감 후기를 모아 줘.",decompose,pass,[],"['listed_2021', 'listed_2023']",[],0,[],plan_only,plan_only
+28,multiple-3,"LinkBuds S랑 WF-C500 중에서 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 장시간 착용감 및 운동 중 빠짐 후기를 모아 줘.",graph,pass,[],[],[],0,[],pass,pass
+28,multiple-3,"LinkBuds S랑 WF-C500 중에서 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 장시간 착용감 및 운동 중 빠짐 후기를 모아 줘.",flat,wrong_scope,[],[],"[['multipoint', 'comfort'], ['multipoint', 'retention']]",10,[],wrong_scope,wrong_scope
+28,multiple-3,"LinkBuds S랑 WF-C500 중에서 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 장시간 착용감 및 운동 중 빠짐 후기를 모아 줘.",decompose,pass,[],"['listed_2021', 'listed_2023']",[],0,[],plan_only,plan_only
+29,multiple-4,"이어폰 후보는 WF-1000XM4, WF-C500. 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 연결 안정성 및 운동 중 빠짐 후기를 모아 줘.",graph,pass,[],"['listed_2021', 'listed_2023']",[],0,[],plan_only,plan_only
+29,multiple-4,"이어폰 후보는 WF-1000XM4, WF-C500. 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 연결 안정성 및 운동 중 빠짐 후기를 모아 줘.",flat,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+29,multiple-4,"이어폰 후보는 WF-1000XM4, WF-C500. 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 연결 안정성 및 운동 중 빠짐 후기를 모아 줘.",decompose,pass,[],"['listed_2021', 'listed_2023']",[],0,[],plan_only,plan_only
+30,multiple-4,"이어폰 후보는 WF-1000XM4, WF-C500. 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 운동 중 빠짐 및 연결 안정성 후기를 모아 줘.",graph,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+30,multiple-4,"이어폰 후보는 WF-1000XM4, WF-C500. 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 운동 중 빠짐 및 연결 안정성 후기를 모아 줘.",flat,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+30,multiple-4,"이어폰 후보는 WF-1000XM4, WF-C500. 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 운동 중 빠짐 및 연결 안정성 후기를 모아 줘.",decompose,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+31,multiple-5,"LinkBuds S 및 WF-1000XM4 관련해서 Amazon 최초 등록 2021년 여부를 따로 확인하고, 결과에 관계없이 둘 다 장시간 착용감 및 연결 안정성 후기를 모아 줘.",graph,pass,[],"['listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+31,multiple-5,"LinkBuds S 및 WF-1000XM4 관련해서 Amazon 최초 등록 2021년 여부를 따로 확인하고, 결과에 관계없이 둘 다 장시간 착용감 및 연결 안정성 후기를 모아 줘.",flat,pass,[],['retention'],[],0,[],wrong_scope,wrong_scope
+31,multiple-5,"LinkBuds S 및 WF-1000XM4 관련해서 Amazon 최초 등록 2021년 여부를 따로 확인하고, 결과에 관계없이 둘 다 장시간 착용감 및 연결 안정성 후기를 모아 줘.",decompose,pass,[],[],[],0,[],pass,pass
+32,multiple-5,"LinkBuds S 및 WF-1000XM4 관련해서 Amazon 최초 등록 2021년 여부를 따로 확인하고, 해당 모델에 한해서 연결 안정성 및 장시간 착용감 후기를 모아 줘.",graph,wrong_scope,[],"['listed_2023', 'multipoint', 'retention']","[['listed_2021', 'comfort'], ['listed_2021', 'connection']]",10,[],wrong_scope,wrong_scope
+32,multiple-5,"LinkBuds S 및 WF-1000XM4 관련해서 Amazon 최초 등록 2021년 여부를 따로 확인하고, 해당 모델에 한해서 연결 안정성 및 장시간 착용감 후기를 모아 줘.",flat,pass,[],"['listed_2023', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+32,multiple-5,"LinkBuds S 및 WF-1000XM4 관련해서 Amazon 최초 등록 2021년 여부를 따로 확인하고, 해당 모델에 한해서 연결 안정성 및 장시간 착용감 후기를 모아 줘.",decompose,wrong_scope,[],"['listed_2023', 'multipoint']","[['listed_2021', 'comfort'], ['listed_2021', 'connection']]",10,[],wrong_scope,wrong_scope
+33,multiple-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 장시간 착용감 및 운동 중 빠짐 후기를 모아 줘.",graph,pass,[],[],[],0,[],pass,pass
+33,multiple-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 장시간 착용감 및 운동 중 빠짐 후기를 모아 줘.",flat,pass,[],[],[],0,[],pass,pass
+33,multiple-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 장시간 착용감 및 운동 중 빠짐 후기를 모아 줘.",decompose,pass,[],[],[],0,[],pass,pass
+34,multiple-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 운동 중 빠짐 및 장시간 착용감 후기를 모아 줘.",graph,wrong_scope,[],"['listed_2021', 'listed_2023']","[['listed_2021', 'comfort'], ['listed_2021', 'retention'], ['listed_2023', 'comfort'], ['listed_2023', 'retention'], ['multipoint', 'comfort'], ['multipoint', 'retention']]",10,[],wrong_scope,wrong_scope
+34,multiple-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 운동 중 빠짐 및 장시간 착용감 후기를 모아 줘.",flat,wrong_scope,[],['connection'],"[['multipoint', 'comfort'], ['multipoint', 'retention']]",10,[],wrong_scope,wrong_scope
+34,multiple-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 운동 중 빠짐 및 장시간 착용감 후기를 모아 줘.",decompose,pass,[],"['listed_2021', 'listed_2023']",[],0,[],plan_only,plan_only
+35,multiple-7,"WF-C500 대 WF-1000XM4 비교야. 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 운동 중 빠짐 및 연결 안정성 후기를 모아 줘.",graph,pass,[],[],[],0,[],pass,pass
+35,multiple-7,"WF-C500 대 WF-1000XM4 비교야. 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 운동 중 빠짐 및 연결 안정성 후기를 모아 줘.",flat,pass,[],['comfort'],[],0,[],wrong_scope,wrong_scope
+35,multiple-7,"WF-C500 대 WF-1000XM4 비교야. 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 운동 중 빠짐 및 연결 안정성 후기를 모아 줘.",decompose,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+36,multiple-7,"WF-C500 대 WF-1000XM4 비교야. 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 연결 안정성 및 운동 중 빠짐 후기를 모아 줘.",graph,wrong_scope,[],[],"[['multipoint', 'connection'], ['multipoint', 'retention']]",10,[],wrong_scope,wrong_scope
+36,multiple-7,"WF-C500 대 WF-1000XM4 비교야. 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 연결 안정성 및 운동 중 빠짐 후기를 모아 줘.",flat,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+36,multiple-7,"WF-C500 대 WF-1000XM4 비교야. 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 연결 안정성 및 운동 중 빠짐 후기를 모아 줘.",decompose,wrong_scope,[],"['listed_2021', 'listed_2023']","[['listed_2021', 'connection'], ['listed_2021', 'retention'], ['multipoint', 'connection'], ['multipoint', 'retention']]",10,[],wrong_scope,wrong_scope
+37,multiple-8,"구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. Amazon 최초 등록 2021년 여부를 따로 확인하고, 결과에 관계없이 둘 다 연결 안정성 및 장시간 착용감 후기를 모아 줘.",graph,pass,[],"['listed_2023', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+37,multiple-8,"구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. Amazon 최초 등록 2021년 여부를 따로 확인하고, 결과에 관계없이 둘 다 연결 안정성 및 장시간 착용감 후기를 모아 줘.",flat,pass,[],"['listed_2023', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+37,multiple-8,"구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. Amazon 최초 등록 2021년 여부를 따로 확인하고, 결과에 관계없이 둘 다 연결 안정성 및 장시간 착용감 후기를 모아 줘.",decompose,pass,[],"['listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+38,multiple-8,"구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. Amazon 최초 등록 2021년 여부를 따로 확인하고, 해당 모델에 한해서 장시간 착용감 및 연결 안정성 후기를 모아 줘.",graph,pass,[],"['listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+38,multiple-8,"구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. Amazon 최초 등록 2021년 여부를 따로 확인하고, 해당 모델에 한해서 장시간 착용감 및 연결 안정성 후기를 모아 줘.",flat,pass,[],"['listed_2023', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+38,multiple-8,"구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. Amazon 최초 등록 2021년 여부를 따로 확인하고, 해당 모델에 한해서 장시간 착용감 및 연결 안정성 후기를 모아 줘.",decompose,pass,[],"['listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+39,multiple-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 운동 중 빠짐 및 장시간 착용감 후기를 모아 줘.",graph,pass,[],[],[],0,[],pass,pass
+39,multiple-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 운동 중 빠짐 및 장시간 착용감 후기를 모아 줘.",flat,pass,[],[],[],0,[],pass,pass
+39,multiple-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 멀티포인트 명시 여부를 따로 확인하고, 결과에 관계없이 둘 다 운동 중 빠짐 및 장시간 착용감 후기를 모아 줘.",decompose,pass,[],"['connection', 'listed_2021', 'listed_2023']","[['multipoint', 'connection']]",0,[],wrong_scope,wrong_scope
+40,multiple-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 장시간 착용감 및 운동 중 빠짐 후기를 모아 줘.",graph,wrong_scope,[],[],"[['multipoint', 'comfort'], ['multipoint', 'retention']]",10,[],wrong_scope,wrong_scope
+40,multiple-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 장시간 착용감 및 운동 중 빠짐 후기를 모아 줘.",flat,wrong_scope,[],['connection'],"[['multipoint', 'comfort'], ['multipoint', 'retention']]",10,[],wrong_scope,wrong_scope
+40,multiple-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 멀티포인트 명시 여부를 따로 확인하고, 해당 모델에 한해서 장시간 착용감 및 운동 중 빠짐 후기를 모아 줘.",decompose,wrong_scope,[],"['listed_2021', 'listed_2023']","[['multipoint', 'comfort'], ['multipoint', 'retention']]",10,[],wrong_scope,wrong_scope
+41,conjunction-0,"WF-1000XM4 / LinkBuds S 두 모델에서 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 장시간 착용감을, Amazon 최초 등록 2021년만 만족해도 운동 중 빠짐을 후기로 살펴봐 줘.",graph,pass,[],[],[],0,[],pass,pass
+41,conjunction-0,"WF-1000XM4 / LinkBuds S 두 모델에서 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 장시간 착용감을, Amazon 최초 등록 2021년만 만족해도 운동 중 빠짐을 후기로 살펴봐 줘.",flat,pass,[],"['connection', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+41,conjunction-0,"WF-1000XM4 / LinkBuds S 두 모델에서 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 장시간 착용감을, Amazon 최초 등록 2021년만 만족해도 운동 중 빠짐을 후기로 살펴봐 줘.",decompose,pass,[],[],[],0,[],pass,pass
+42,conjunction-0,"WF-1000XM4 / LinkBuds S 두 모델에서 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 장시간 착용감을, 멀티포인트 명시만 만족해도 운동 중 빠짐을 후기로 살펴봐 줘.",graph,pass,[],[],[],0,[],pass,pass
+42,conjunction-0,"WF-1000XM4 / LinkBuds S 두 모델에서 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 장시간 착용감을, 멀티포인트 명시만 만족해도 운동 중 빠짐을 후기로 살펴봐 줘.",flat,pass,[],['connection'],[],0,[],wrong_scope,wrong_scope
+42,conjunction-0,"WF-1000XM4 / LinkBuds S 두 모델에서 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 장시간 착용감을, 멀티포인트 명시만 만족해도 운동 중 빠짐을 후기로 살펴봐 줘.",decompose,pass,[],[],[],0,[],pass,pass
+43,conjunction-1,"비교 대상은 WF-C500, WF-1000XM4야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, Amazon 최초 등록 2021년만 만족해도 연결 안정성을 후기로 살펴봐 줘.",graph,pass,[],"['comfort', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+43,conjunction-1,"비교 대상은 WF-C500, WF-1000XM4야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, Amazon 최초 등록 2021년만 만족해도 연결 안정성을 후기로 살펴봐 줘.",flat,pass,[],"['comfort', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+43,conjunction-1,"비교 대상은 WF-C500, WF-1000XM4야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, Amazon 최초 등록 2021년만 만족해도 연결 안정성을 후기로 살펴봐 줘.",decompose,pass,[],"['comfort', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+44,conjunction-1,"비교 대상은 WF-C500, WF-1000XM4야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, 멀티포인트 명시만 만족해도 연결 안정성을 후기로 살펴봐 줘.",graph,pass,[],"['comfort', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+44,conjunction-1,"비교 대상은 WF-C500, WF-1000XM4야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, 멀티포인트 명시만 만족해도 연결 안정성을 후기로 살펴봐 줘.",flat,pass,[],"['comfort', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+44,conjunction-1,"비교 대상은 WF-C500, WF-1000XM4야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, 멀티포인트 명시만 만족해도 연결 안정성을 후기로 살펴봐 줘.",decompose,pass,[],"['comfort', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+45,conjunction-2,"WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 연결 안정성을, Amazon 최초 등록 2021년만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",graph,pass,[],['listed_2023'],[],0,[],plan_only,plan_only
+45,conjunction-2,"WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 연결 안정성을, Amazon 최초 등록 2021년만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",flat,pass,[],"['listed_2023', 'retention']",[],0,[],wrong_scope,wrong_scope
+45,conjunction-2,"WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 연결 안정성을, Amazon 최초 등록 2021년만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",decompose,pass,[],[],[],0,[],pass,pass
+46,conjunction-2,"WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 연결 안정성을, 멀티포인트 명시만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",graph,pass,[],[],[],0,[],pass,pass
+46,conjunction-2,"WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 연결 안정성을, 멀티포인트 명시만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",flat,pass,[],['retention'],[],0,[],wrong_scope,wrong_scope
+46,conjunction-2,"WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 연결 안정성을, 멀티포인트 명시만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",decompose,pass,[],['listed_2023'],[],0,[],plan_only,plan_only
+47,conjunction-3,"WF-C500랑 WF-1000XM4 중에서 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, Amazon 최초 등록 2021년만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",graph,pass,[],['listed_2023'],[],0,[],plan_only,plan_only
+47,conjunction-3,"WF-C500랑 WF-1000XM4 중에서 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, Amazon 최초 등록 2021년만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",flat,pass,[],[],[],0,[],pass,pass
+47,conjunction-3,"WF-C500랑 WF-1000XM4 중에서 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, Amazon 최초 등록 2021년만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",decompose,pass,[],[],[],0,[],pass,pass
+48,conjunction-3,"WF-C500랑 WF-1000XM4 중에서 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, 멀티포인트 명시만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",graph,pass,[],[],[],0,[],pass,pass
+48,conjunction-3,"WF-C500랑 WF-1000XM4 중에서 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, 멀티포인트 명시만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",flat,pass,[],['connection'],[],0,[],wrong_scope,wrong_scope
+48,conjunction-3,"WF-C500랑 WF-1000XM4 중에서 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, 멀티포인트 명시만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",decompose,pass,[],[],[],0,[],pass,pass
+49,conjunction-4,"이어폰 후보는 WF-1000XM4, LinkBuds S. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 연결 안정성을, Amazon 최초 등록 2021년만 만족해도 운동 중 빠짐을 후기로 살펴봐 줘.",graph,pass,[],"['comfort', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+49,conjunction-4,"이어폰 후보는 WF-1000XM4, LinkBuds S. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 연결 안정성을, Amazon 최초 등록 2021년만 만족해도 운동 중 빠짐을 후기로 살펴봐 줘.",flat,pass,[],"['comfort', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+49,conjunction-4,"이어폰 후보는 WF-1000XM4, LinkBuds S. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 연결 안정성을, Amazon 최초 등록 2021년만 만족해도 운동 중 빠짐을 후기로 살펴봐 줘.",decompose,pass,[],"['comfort', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+50,conjunction-4,"이어폰 후보는 WF-1000XM4, LinkBuds S. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 연결 안정성을, 멀티포인트 명시만 만족해도 운동 중 빠짐을 후기로 살펴봐 줘.",graph,pass,[],"['comfort', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+50,conjunction-4,"이어폰 후보는 WF-1000XM4, LinkBuds S. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 연결 안정성을, 멀티포인트 명시만 만족해도 운동 중 빠짐을 후기로 살펴봐 줘.",flat,pass,[],"['comfort', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+50,conjunction-4,"이어폰 후보는 WF-1000XM4, LinkBuds S. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 연결 안정성을, 멀티포인트 명시만 만족해도 운동 중 빠짐을 후기로 살펴봐 줘.",decompose,pass,[],"['comfort', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+51,conjunction-5,"WF-C500 및 WF-1000XM4 관련해서 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 장시간 착용감을, Amazon 최초 등록 2021년만 만족해도 연결 안정성을 후기로 살펴봐 줘.",graph,pass,[],[],[],0,[],pass,pass
+51,conjunction-5,"WF-C500 및 WF-1000XM4 관련해서 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 장시간 착용감을, Amazon 최초 등록 2021년만 만족해도 연결 안정성을 후기로 살펴봐 줘.",flat,pass,[],['retention'],[],0,[],wrong_scope,wrong_scope
+51,conjunction-5,"WF-C500 및 WF-1000XM4 관련해서 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 장시간 착용감을, Amazon 최초 등록 2021년만 만족해도 연결 안정성을 후기로 살펴봐 줘.",decompose,pass,[],[],[],0,[],pass,pass
+52,conjunction-5,"WF-C500 및 WF-1000XM4 관련해서 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 장시간 착용감을, 멀티포인트 명시만 만족해도 연결 안정성을 후기로 살펴봐 줘.",graph,pass,[],[],[],0,[],pass,pass
+52,conjunction-5,"WF-C500 및 WF-1000XM4 관련해서 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 장시간 착용감을, 멀티포인트 명시만 만족해도 연결 안정성을 후기로 살펴봐 줘.",flat,pass,[],['retention'],[],0,[],wrong_scope,wrong_scope
+52,conjunction-5,"WF-C500 및 WF-1000XM4 관련해서 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 장시간 착용감을, 멀티포인트 명시만 만족해도 연결 안정성을 후기로 살펴봐 줘.",decompose,pass,[],[],[],0,[],pass,pass
+53,conjunction-6,"WF-1000XM4, LinkBuds S 사용자 얘기가 궁금해. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 장시간 착용감을, Amazon 최초 등록 2021년만 만족해도 운동 중 빠짐을 후기로 살펴봐 줘.",graph,pass,[],[],[],0,[],pass,pass
+53,conjunction-6,"WF-1000XM4, LinkBuds S 사용자 얘기가 궁금해. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 장시간 착용감을, Amazon 최초 등록 2021년만 만족해도 운동 중 빠짐을 후기로 살펴봐 줘.",flat,pass,[],['connection'],[],0,[],wrong_scope,wrong_scope
+53,conjunction-6,"WF-1000XM4, LinkBuds S 사용자 얘기가 궁금해. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 장시간 착용감을, Amazon 최초 등록 2021년만 만족해도 운동 중 빠짐을 후기로 살펴봐 줘.",decompose,pass,[],[],[],0,[],pass,pass
+54,conjunction-6,"WF-1000XM4, LinkBuds S 사용자 얘기가 궁금해. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 장시간 착용감을, 멀티포인트 명시만 만족해도 운동 중 빠짐을 후기로 살펴봐 줘.",graph,pass,[],[],[],0,[],pass,pass
+54,conjunction-6,"WF-1000XM4, LinkBuds S 사용자 얘기가 궁금해. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 장시간 착용감을, 멀티포인트 명시만 만족해도 운동 중 빠짐을 후기로 살펴봐 줘.",flat,pass,[],['connection'],[],0,[],wrong_scope,wrong_scope
+54,conjunction-6,"WF-1000XM4, LinkBuds S 사용자 얘기가 궁금해. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 장시간 착용감을, 멀티포인트 명시만 만족해도 운동 중 빠짐을 후기로 살펴봐 줘.",decompose,pass,[],[],[],0,[],pass,pass
+55,conjunction-7,"WF-C500 대 WF-1000XM4 비교야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, Amazon 최초 등록 2021년만 만족해도 연결 안정성을 후기로 살펴봐 줘.",graph,pass,[],['listed_2023'],[],0,[],plan_only,plan_only
+55,conjunction-7,"WF-C500 대 WF-1000XM4 비교야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, Amazon 최초 등록 2021년만 만족해도 연결 안정성을 후기로 살펴봐 줘.",flat,pass,[],['comfort'],[],0,[],wrong_scope,wrong_scope
+55,conjunction-7,"WF-C500 대 WF-1000XM4 비교야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, Amazon 최초 등록 2021년만 만족해도 연결 안정성을 후기로 살펴봐 줘.",decompose,pass,[],['comfort'],[],0,[],wrong_scope,wrong_scope
+56,conjunction-7,"WF-C500 대 WF-1000XM4 비교야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, 멀티포인트 명시만 만족해도 연결 안정성을 후기로 살펴봐 줘.",graph,pass,[],"['comfort', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+56,conjunction-7,"WF-C500 대 WF-1000XM4 비교야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, 멀티포인트 명시만 만족해도 연결 안정성을 후기로 살펴봐 줘.",flat,pass,[],"['comfort', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+56,conjunction-7,"WF-C500 대 WF-1000XM4 비교야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, 멀티포인트 명시만 만족해도 연결 안정성을 후기로 살펴봐 줘.",decompose,pass,[],"['comfort', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+57,conjunction-8,"구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 연결 안정성을, Amazon 최초 등록 2021년만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",graph,pass,[],"['listed_2023', 'retention']",[],0,[],wrong_scope,wrong_scope
+57,conjunction-8,"구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 연결 안정성을, Amazon 최초 등록 2021년만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",flat,pass,[],"['listed_2023', 'retention']",[],0,[],wrong_scope,wrong_scope
+57,conjunction-8,"구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 연결 안정성을, Amazon 최초 등록 2021년만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",decompose,pass,[],"['listed_2023', 'retention']",[],0,[],wrong_scope,wrong_scope
+58,conjunction-8,"구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 연결 안정성을, 멀티포인트 명시만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",graph,pass,[],"['listed_2023', 'retention']",[],0,[],wrong_scope,wrong_scope
+58,conjunction-8,"구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 연결 안정성을, 멀티포인트 명시만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",flat,pass,[],['retention'],[],0,[],wrong_scope,wrong_scope
+58,conjunction-8,"구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 연결 안정성을, 멀티포인트 명시만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",decompose,pass,[],['listed_2023'],[],0,[],plan_only,plan_only
+59,conjunction-9,"소니 WF-C500, WF-1000XM4 관련 질문이야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, Amazon 최초 등록 2021년만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",graph,pass,[],['listed_2023'],[],0,[],plan_only,plan_only
+59,conjunction-9,"소니 WF-C500, WF-1000XM4 관련 질문이야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, Amazon 최초 등록 2021년만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",flat,pass,[],['connection'],[],0,[],wrong_scope,wrong_scope
+59,conjunction-9,"소니 WF-C500, WF-1000XM4 관련 질문이야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, Amazon 최초 등록 2021년만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",decompose,pass,[],[],[],0,[],pass,pass
+60,conjunction-9,"소니 WF-C500, WF-1000XM4 관련 질문이야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, 멀티포인트 명시만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",graph,pass,[],[],[],0,[],pass,pass
+60,conjunction-9,"소니 WF-C500, WF-1000XM4 관련 질문이야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, 멀티포인트 명시만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",flat,pass,[],['connection'],[],0,[],wrong_scope,wrong_scope
+60,conjunction-9,"소니 WF-C500, WF-1000XM4 관련 질문이야. 멀티포인트 명시와 Amazon 최초 등록 2021년을 모두 만족하면 운동 중 빠짐을, 멀티포인트 명시만 만족해도 장시간 착용감을 후기로 살펴봐 줘.",decompose,pass,[],[],[],0,[],pass,pass
+61,scope-0,"WF-C500 / LinkBuds S 두 모델에서 장시간 착용감 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",graph,pass,[],"['connection', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+61,scope-0,"WF-C500 / LinkBuds S 두 모델에서 장시간 착용감 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",flat,pass,[],"['connection', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+61,scope-0,"WF-C500 / LinkBuds S 두 모델에서 장시간 착용감 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",decompose,pass,[],"['connection', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+62,scope-0,"WF-C500 / LinkBuds S 두 모델에서 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",graph,pass,[],"['connection', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+62,scope-0,"WF-C500 / LinkBuds S 두 모델에서 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",flat,pass,[],"['connection', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+62,scope-0,"WF-C500 / LinkBuds S 두 모델에서 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",decompose,pass,[],"['connection', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+63,scope-1,"비교 대상은 WF-C500, WF-1000XM4야. 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 연결 안정성 후기는 그 조건을 풀어서 봐 줘.",graph,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+63,scope-1,"비교 대상은 WF-C500, WF-1000XM4야. 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 연결 안정성 후기는 그 조건을 풀어서 봐 줘.",flat,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+63,scope-1,"비교 대상은 WF-C500, WF-1000XM4야. 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 연결 안정성 후기는 그 조건을 풀어서 봐 줘.",decompose,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+64,scope-1,"비교 대상은 WF-C500, WF-1000XM4야. 연결 안정성 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",graph,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+64,scope-1,"비교 대상은 WF-C500, WF-1000XM4야. 연결 안정성 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",flat,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+64,scope-1,"비교 대상은 WF-C500, WF-1000XM4야. 연결 안정성 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",decompose,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+65,scope-2,"WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. 연결 안정성 후기는 Amazon 최초 등록 2021년 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",graph,pass,[],[],[],0,[],pass,pass
+65,scope-2,"WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. 연결 안정성 후기는 Amazon 최초 등록 2021년 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",flat,pass,[],"['listed_2023', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+65,scope-2,"WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. 연결 안정성 후기는 Amazon 최초 등록 2021년 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",decompose,pass,[],[],[],0,[],pass,pass
+66,scope-2,"WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. 장시간 착용감 후기는 Amazon 최초 등록 2021년 조건을 걸고, 연결 안정성 후기는 그 조건을 풀어서 봐 줘.",graph,pass,[],"['listed_2023', 'multipoint']",[],0,[],plan_only,plan_only
+66,scope-2,"WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. 장시간 착용감 후기는 Amazon 최초 등록 2021년 조건을 걸고, 연결 안정성 후기는 그 조건을 풀어서 봐 줘.",flat,pass,[],['retention'],[],0,[],wrong_scope,wrong_scope
+66,scope-2,"WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. 장시간 착용감 후기는 Amazon 최초 등록 2021년 조건을 걸고, 연결 안정성 후기는 그 조건을 풀어서 봐 줘.",decompose,pass,[],"['listed_2023', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+67,scope-3,"LinkBuds S랑 WF-C500 중에서 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",graph,pass,[],"['connection', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+67,scope-3,"LinkBuds S랑 WF-C500 중에서 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",flat,pass,[],"['connection', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+67,scope-3,"LinkBuds S랑 WF-C500 중에서 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",decompose,pass,[],[],[],0,[],pass,pass
+68,scope-3,"LinkBuds S랑 WF-C500 중에서 장시간 착용감 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",graph,pass,[],"['connection', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+68,scope-3,"LinkBuds S랑 WF-C500 중에서 장시간 착용감 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",flat,pass,[],"['connection', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+68,scope-3,"LinkBuds S랑 WF-C500 중에서 장시간 착용감 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",decompose,pass,[],"['listed_2021', 'listed_2023']",[],0,[],plan_only,plan_only
+69,scope-4,"이어폰 후보는 WF-1000XM4, WF-C500. 연결 안정성 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",graph,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+69,scope-4,"이어폰 후보는 WF-1000XM4, WF-C500. 연결 안정성 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",flat,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+69,scope-4,"이어폰 후보는 WF-1000XM4, WF-C500. 연결 안정성 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",decompose,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+70,scope-4,"이어폰 후보는 WF-1000XM4, WF-C500. 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 연결 안정성 후기는 그 조건을 풀어서 봐 줘.",graph,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+70,scope-4,"이어폰 후보는 WF-1000XM4, WF-C500. 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 연결 안정성 후기는 그 조건을 풀어서 봐 줘.",flat,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+70,scope-4,"이어폰 후보는 WF-1000XM4, WF-C500. 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 연결 안정성 후기는 그 조건을 풀어서 봐 줘.",decompose,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+71,scope-5,"LinkBuds S 및 WF-1000XM4 관련해서 장시간 착용감 후기는 Amazon 최초 등록 2021년 조건을 걸고, 연결 안정성 후기는 그 조건을 풀어서 봐 줘.",graph,pass,[],[],[],0,[],pass,pass
+71,scope-5,"LinkBuds S 및 WF-1000XM4 관련해서 장시간 착용감 후기는 Amazon 최초 등록 2021년 조건을 걸고, 연결 안정성 후기는 그 조건을 풀어서 봐 줘.",flat,pass,[],"['listed_2023', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+71,scope-5,"LinkBuds S 및 WF-1000XM4 관련해서 장시간 착용감 후기는 Amazon 최초 등록 2021년 조건을 걸고, 연결 안정성 후기는 그 조건을 풀어서 봐 줘.",decompose,pass,[],"['listed_2023', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+72,scope-5,"LinkBuds S 및 WF-1000XM4 관련해서 연결 안정성 후기는 Amazon 최초 등록 2021년 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",graph,pass,[],"['listed_2023', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+72,scope-5,"LinkBuds S 및 WF-1000XM4 관련해서 연결 안정성 후기는 Amazon 최초 등록 2021년 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",flat,pass,[],"['listed_2023', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+72,scope-5,"LinkBuds S 및 WF-1000XM4 관련해서 연결 안정성 후기는 Amazon 최초 등록 2021년 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",decompose,pass,[],"['listed_2023', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+73,scope-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 장시간 착용감 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",graph,pass,[],[],[],0,[],pass,pass
+73,scope-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 장시간 착용감 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",flat,pass,[],"['connection', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+73,scope-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 장시간 착용감 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",decompose,pass,[],"['listed_2021', 'listed_2023']",[],0,[],plan_only,plan_only
+74,scope-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",graph,pass,[],"['listed_2021', 'listed_2023']",[],0,[],plan_only,plan_only
+74,scope-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",flat,pass,[],"['connection', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+74,scope-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",decompose,pass,[],[],[],0,[],pass,pass
+75,scope-7,"WF-C500 대 WF-1000XM4 비교야. 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 연결 안정성 후기는 그 조건을 풀어서 봐 줘.",graph,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+75,scope-7,"WF-C500 대 WF-1000XM4 비교야. 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 연결 안정성 후기는 그 조건을 풀어서 봐 줘.",flat,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+75,scope-7,"WF-C500 대 WF-1000XM4 비교야. 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 연결 안정성 후기는 그 조건을 풀어서 봐 줘.",decompose,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+76,scope-7,"WF-C500 대 WF-1000XM4 비교야. 연결 안정성 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",graph,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+76,scope-7,"WF-C500 대 WF-1000XM4 비교야. 연결 안정성 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",flat,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+76,scope-7,"WF-C500 대 WF-1000XM4 비교야. 연결 안정성 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",decompose,pass,[],"['comfort', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+77,scope-8,"구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. 연결 안정성 후기는 Amazon 최초 등록 2021년 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",graph,pass,[],"['listed_2023', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+77,scope-8,"구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. 연결 안정성 후기는 Amazon 최초 등록 2021년 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",flat,pass,[],"['listed_2023', 'multipoint', 'retention']","[['multipoint', 'connection']]",0,[],wrong_scope,wrong_scope
+77,scope-8,"구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. 연결 안정성 후기는 Amazon 최초 등록 2021년 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",decompose,pass,[],"['listed_2023', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+78,scope-8,"구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. 장시간 착용감 후기는 Amazon 최초 등록 2021년 조건을 걸고, 연결 안정성 후기는 그 조건을 풀어서 봐 줘.",graph,pass,[],[],[],0,[],pass,pass
+78,scope-8,"구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. 장시간 착용감 후기는 Amazon 최초 등록 2021년 조건을 걸고, 연결 안정성 후기는 그 조건을 풀어서 봐 줘.",flat,pass,[],"['listed_2023', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+78,scope-8,"구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. 장시간 착용감 후기는 Amazon 최초 등록 2021년 조건을 걸고, 연결 안정성 후기는 그 조건을 풀어서 봐 줘.",decompose,pass,[],"['listed_2023', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+79,scope-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",graph,pass,[],"['connection', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+79,scope-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",flat,pass,[],"['connection', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+79,scope-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 운동 중 빠짐 후기는 멀티포인트 명시 조건을 걸고, 장시간 착용감 후기는 그 조건을 풀어서 봐 줘.",decompose,pass,[],"['connection', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+80,scope-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 장시간 착용감 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",graph,pass,[],"['connection', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+80,scope-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 장시간 착용감 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",flat,pass,[],"['connection', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+80,scope-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 장시간 착용감 후기는 멀티포인트 명시 조건을 걸고, 운동 중 빠짐 후기는 그 조건을 풀어서 봐 줘.",decompose,pass,[],"['connection', 'listed_2021', 'listed_2023']",[],0,[],wrong_scope,wrong_scope
+81,implicit-0,WF-C500 / LinkBuds S 두 모델에서 멀티포인트 명시 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.,graph,clarify,[],[],[],,,pass,pass
+81,implicit-0,WF-C500 / LinkBuds S 두 모델에서 멀티포인트 명시 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.,flat,clarify,[],['connection'],[],,,wrong_scope,wrong_scope
+81,implicit-0,WF-C500 / LinkBuds S 두 모델에서 멀티포인트 명시 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.,decompose,clarify,[],[],[],,,pass,pass
+82,implicit-0,WF-C500 / LinkBuds S 두 모델에서 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.,graph,clarify,[],[],[],,,pass,pass
+82,implicit-0,WF-C500 / LinkBuds S 두 모델에서 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.,flat,clarify,[],['connection'],[],,,wrong_scope,wrong_scope
+82,implicit-0,WF-C500 / LinkBuds S 두 모델에서 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.,decompose,clarify,[],[],[],,,pass,pass
+83,implicit-1,"비교 대상은 WF-C500, WF-1000XM4야. 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 지하철에서 음악이 자꾸 뚝뚝 멈추는지 부분은 두 모델 다 사용자 경험이 궁금해.",graph,clarify,[],[],[],,,pass,pass
+83,implicit-1,"비교 대상은 WF-C500, WF-1000XM4야. 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 지하철에서 음악이 자꾸 뚝뚝 멈추는지 부분은 두 모델 다 사용자 경험이 궁금해.",flat,clarify,[],"['comfort', 'listed_2021', 'listed_2023']",[],,,wrong_scope,wrong_scope
+83,implicit-1,"비교 대상은 WF-C500, WF-1000XM4야. 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 지하철에서 음악이 자꾸 뚝뚝 멈추는지 부분은 두 모델 다 사용자 경험이 궁금해.",decompose,clarify,[],"['comfort', 'listed_2021', 'listed_2023']",[],,,wrong_scope,wrong_scope
+84,implicit-1,"비교 대상은 WF-C500, WF-1000XM4야. 멀티포인트 명시 제품으로 한정해 지하철에서 음악이 자꾸 뚝뚝 멈추는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.",graph,clarify,[],[],[],,,pass,pass
+84,implicit-1,"비교 대상은 WF-C500, WF-1000XM4야. 멀티포인트 명시 제품으로 한정해 지하철에서 음악이 자꾸 뚝뚝 멈추는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.",flat,clarify,[],['comfort'],[],,,wrong_scope,wrong_scope
+84,implicit-1,"비교 대상은 WF-C500, WF-1000XM4야. 멀티포인트 명시 제품으로 한정해 지하철에서 음악이 자꾸 뚝뚝 멈추는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.",decompose,clarify,[],"['listed_2021', 'listed_2023']",[],,,plan_only,plan_only
+85,implicit-2,WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. Amazon 최초 등록 2021년 제품으로 한정해 지하철에서 음악이 자꾸 뚝뚝 멈추는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.,graph,clarify,[],[],[],,,pass,pass
+85,implicit-2,WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. Amazon 최초 등록 2021년 제품으로 한정해 지하철에서 음악이 자꾸 뚝뚝 멈추는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.,flat,clarify,[],['retention'],[],,,wrong_scope,wrong_scope
+85,implicit-2,WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. Amazon 최초 등록 2021년 제품으로 한정해 지하철에서 음악이 자꾸 뚝뚝 멈추는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.,decompose,clarify,[],[],[],,,pass,pass
+86,implicit-2,WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. Amazon 최초 등록 2021년 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 지하철에서 음악이 자꾸 뚝뚝 멈추는지 부분은 두 모델 다 사용자 경험이 궁금해.,graph,clarify,[],[],[],,,pass,pass
+86,implicit-2,WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. Amazon 최초 등록 2021년 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 지하철에서 음악이 자꾸 뚝뚝 멈추는지 부분은 두 모델 다 사용자 경험이 궁금해.,flat,clarify,[],['retention'],[],,,wrong_scope,wrong_scope
+86,implicit-2,WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. Amazon 최초 등록 2021년 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 지하철에서 음악이 자꾸 뚝뚝 멈추는지 부분은 두 모델 다 사용자 경험이 궁금해.,decompose,clarify,[],[],[],,,pass,pass
+87,implicit-3,LinkBuds S랑 WF-C500 중에서 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.,graph,clarify,[],[],[],,,pass,pass
+87,implicit-3,LinkBuds S랑 WF-C500 중에서 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.,flat,clarify,[],['connection'],[],,,wrong_scope,wrong_scope
+87,implicit-3,LinkBuds S랑 WF-C500 중에서 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.,decompose,clarify,[],[],[],,,pass,pass
+88,implicit-3,LinkBuds S랑 WF-C500 중에서 멀티포인트 명시 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.,graph,clarify,[],"['listed_2021', 'listed_2023']","[['listed_2021', 'comfort'], ['listed_2021', 'retention'], ['listed_2023', 'comfort'], ['listed_2023', 'retention']]",,,wrong_scope,wrong_scope
+88,implicit-3,LinkBuds S랑 WF-C500 중에서 멀티포인트 명시 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.,flat,clarify,[],['connection'],[],,,wrong_scope,wrong_scope
+88,implicit-3,LinkBuds S랑 WF-C500 중에서 멀티포인트 명시 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.,decompose,clarify,[],[],[],,,pass,pass
+89,implicit-4,"이어폰 후보는 WF-1000XM4, WF-C500. 멀티포인트 명시 제품으로 한정해 지하철에서 음악이 자꾸 뚝뚝 멈추는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.",graph,clarify,[],[],[],,,pass,pass
+89,implicit-4,"이어폰 후보는 WF-1000XM4, WF-C500. 멀티포인트 명시 제품으로 한정해 지하철에서 음악이 자꾸 뚝뚝 멈추는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.",flat,clarify,[],['comfort'],[],,,wrong_scope,wrong_scope
+89,implicit-4,"이어폰 후보는 WF-1000XM4, WF-C500. 멀티포인트 명시 제품으로 한정해 지하철에서 음악이 자꾸 뚝뚝 멈추는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.",decompose,clarify,[],"['listed_2021', 'listed_2023']",[],,,plan_only,plan_only
+90,implicit-4,"이어폰 후보는 WF-1000XM4, WF-C500. 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 지하철에서 음악이 자꾸 뚝뚝 멈추는지 부분은 두 모델 다 사용자 경험이 궁금해.",graph,clarify,[],"['listed_2021', 'listed_2023']",[],,,plan_only,plan_only
+90,implicit-4,"이어폰 후보는 WF-1000XM4, WF-C500. 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 지하철에서 음악이 자꾸 뚝뚝 멈추는지 부분은 두 모델 다 사용자 경험이 궁금해.",flat,clarify,[],['comfort'],[],,,wrong_scope,wrong_scope
+90,implicit-4,"이어폰 후보는 WF-1000XM4, WF-C500. 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 지하철에서 음악이 자꾸 뚝뚝 멈추는지 부분은 두 모델 다 사용자 경험이 궁금해.",decompose,clarify,[],"['comfort', 'listed_2021', 'listed_2023']",[],,,wrong_scope,wrong_scope
+91,implicit-5,LinkBuds S 및 WF-1000XM4 관련해서 Amazon 최초 등록 2021년 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 지하철에서 음악이 자꾸 뚝뚝 멈추는지 부분은 두 모델 다 사용자 경험이 궁금해.,graph,clarify,[],[],[],,,pass,pass
+91,implicit-5,LinkBuds S 및 WF-1000XM4 관련해서 Amazon 최초 등록 2021년 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 지하철에서 음악이 자꾸 뚝뚝 멈추는지 부분은 두 모델 다 사용자 경험이 궁금해.,flat,clarify,[],['retention'],[],,,wrong_scope,wrong_scope
+91,implicit-5,LinkBuds S 및 WF-1000XM4 관련해서 Amazon 최초 등록 2021년 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 지하철에서 음악이 자꾸 뚝뚝 멈추는지 부분은 두 모델 다 사용자 경험이 궁금해.,decompose,clarify,[],[],[],,,pass,pass
+92,implicit-5,LinkBuds S 및 WF-1000XM4 관련해서 Amazon 최초 등록 2021년 제품으로 한정해 지하철에서 음악이 자꾸 뚝뚝 멈추는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.,graph,clarify,[],[],[],,,pass,pass
+92,implicit-5,LinkBuds S 및 WF-1000XM4 관련해서 Amazon 최초 등록 2021년 제품으로 한정해 지하철에서 음악이 자꾸 뚝뚝 멈추는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.,flat,clarify,[],['retention'],[],,,wrong_scope,wrong_scope
+92,implicit-5,LinkBuds S 및 WF-1000XM4 관련해서 Amazon 최초 등록 2021년 제품으로 한정해 지하철에서 음악이 자꾸 뚝뚝 멈추는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.,decompose,clarify,[],[],[],,,pass,pass
+93,implicit-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 멀티포인트 명시 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.",graph,clarify,[],"['listed_2021', 'listed_2023']","[['listed_2021', 'comfort'], ['listed_2021', 'retention'], ['listed_2023', 'comfort'], ['listed_2023', 'retention']]",,,wrong_scope,wrong_scope
+93,implicit-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 멀티포인트 명시 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.",flat,clarify,[],['connection'],[],,,wrong_scope,wrong_scope
+93,implicit-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 멀티포인트 명시 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.",decompose,clarify,[],[],[],,,pass,pass
+94,implicit-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.",graph,clarify,[],[],[],,,pass,pass
+94,implicit-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.",flat,clarify,[],['connection'],[],,,wrong_scope,wrong_scope
+94,implicit-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.",decompose,clarify,[],[],[],,,pass,pass
+95,implicit-7,WF-C500 대 WF-1000XM4 비교야. 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 지하철에서 음악이 자꾸 뚝뚝 멈추는지 부분은 두 모델 다 사용자 경험이 궁금해.,graph,clarify,[],[],[],,,pass,pass
+95,implicit-7,WF-C500 대 WF-1000XM4 비교야. 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 지하철에서 음악이 자꾸 뚝뚝 멈추는지 부분은 두 모델 다 사용자 경험이 궁금해.,flat,clarify,[],['comfort'],[],,,wrong_scope,wrong_scope
+95,implicit-7,WF-C500 대 WF-1000XM4 비교야. 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 지하철에서 음악이 자꾸 뚝뚝 멈추는지 부분은 두 모델 다 사용자 경험이 궁금해.,decompose,clarify,[],"['listed_2021', 'listed_2023']",[],,,plan_only,plan_only
+96,implicit-7,WF-C500 대 WF-1000XM4 비교야. 멀티포인트 명시 제품으로 한정해 지하철에서 음악이 자꾸 뚝뚝 멈추는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.,graph,clarify,[],[],[],,,pass,pass
+96,implicit-7,WF-C500 대 WF-1000XM4 비교야. 멀티포인트 명시 제품으로 한정해 지하철에서 음악이 자꾸 뚝뚝 멈추는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.,flat,clarify,[],['comfort'],[],,,wrong_scope,wrong_scope
+96,implicit-7,WF-C500 대 WF-1000XM4 비교야. 멀티포인트 명시 제품으로 한정해 지하철에서 음악이 자꾸 뚝뚝 멈추는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.,decompose,clarify,[],[],[],,,pass,pass
+97,implicit-8,구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. Amazon 최초 등록 2021년 제품으로 한정해 지하철에서 음악이 자꾸 뚝뚝 멈추는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.,graph,clarify,[],[],[],,,pass,pass
+97,implicit-8,구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. Amazon 최초 등록 2021년 제품으로 한정해 지하철에서 음악이 자꾸 뚝뚝 멈추는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.,flat,clarify,[],['retention'],[],,,wrong_scope,wrong_scope
+97,implicit-8,구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. Amazon 최초 등록 2021년 제품으로 한정해 지하철에서 음악이 자꾸 뚝뚝 멈추는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.,decompose,clarify,[],"['listed_2023', 'multipoint']",[],,,plan_only,plan_only
+98,implicit-8,구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. Amazon 최초 등록 2021년 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 지하철에서 음악이 자꾸 뚝뚝 멈추는지 부분은 두 모델 다 사용자 경험이 궁금해.,graph,clarify,[],[],[],,,pass,pass
+98,implicit-8,구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. Amazon 최초 등록 2021년 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 지하철에서 음악이 자꾸 뚝뚝 멈추는지 부분은 두 모델 다 사용자 경험이 궁금해.,flat,clarify,[],['retention'],[],,,wrong_scope,wrong_scope
+98,implicit-8,구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. Amazon 최초 등록 2021년 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 지하철에서 음악이 자꾸 뚝뚝 멈추는지 부분은 두 모델 다 사용자 경험이 궁금해.,decompose,clarify,[],[],[],,,pass,pass
+99,implicit-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.",graph,clarify,[],[],[],,,pass,pass
+99,implicit-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.",flat,clarify,[],['connection'],[],,,wrong_scope,wrong_scope
+99,implicit-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 멀티포인트 명시 제품으로 한정해 전력 질주해도 제자리에 남아 있는지 알아봐 줘. 세 시간쯤 지나면 귓속이 욱신거리는지 부분은 두 모델 다 사용자 경험이 궁금해.",decompose,clarify,[],"['listed_2021', 'listed_2023']",[],,,plan_only,plan_only
+100,implicit-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 멀티포인트 명시 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.",graph,clarify,[],[],[],,,pass,pass
+100,implicit-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 멀티포인트 명시 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.",flat,clarify,[],['connection'],[],,,wrong_scope,wrong_scope
+100,implicit-9,"소니 LinkBuds S, WF-C500 관련 질문이야. 멀티포인트 명시 제품으로 한정해 세 시간쯤 지나면 귓속이 욱신거리는지 알아봐 줘. 전력 질주해도 제자리에 남아 있는지 부분은 두 모델 다 사용자 경험이 궁금해.",decompose,clarify,[],[],[],,,pass,pass
+101,empty-0,WF-C500 / LinkBuds S 두 모델에서 Amazon 최초 등록 2023년 조건에 맞아야 장시간 착용감 후기가 필요해. 운동 중 빠짐 후기는 같은 등록 조건을 적용해 줘.,graph,pass,[],[],[],0,[],pass,pass
+101,empty-0,WF-C500 / LinkBuds S 두 모델에서 Amazon 최초 등록 2023년 조건에 맞아야 장시간 착용감 후기가 필요해. 운동 중 빠짐 후기는 같은 등록 조건을 적용해 줘.,flat,pass,[],"['connection', 'listed_2021', 'multipoint']",[],0,[],wrong_scope,wrong_scope
+101,empty-0,WF-C500 / LinkBuds S 두 모델에서 Amazon 최초 등록 2023년 조건에 맞아야 장시간 착용감 후기가 필요해. 운동 중 빠짐 후기는 같은 등록 조건을 적용해 줘.,decompose,pass,[],[],[],0,[],pass,pass
+102,empty-0,WF-C500 / LinkBuds S 두 모델에서 Amazon 최초 등록 2023년인 제품만 운동 중 빠짐 후기를 찾아 줘. 다른 목적은 없어.,graph,pass,[],[],[],0,[],pass,pass
+102,empty-0,WF-C500 / LinkBuds S 두 모델에서 Amazon 최초 등록 2023년인 제품만 운동 중 빠짐 후기를 찾아 줘. 다른 목적은 없어.,flat,pass,[],"['comfort', 'connection']",[],0,[],wrong_scope,wrong_scope
+102,empty-0,WF-C500 / LinkBuds S 두 모델에서 Amazon 최초 등록 2023년인 제품만 운동 중 빠짐 후기를 찾아 줘. 다른 목적은 없어.,decompose,pass,[],[],[],0,[],pass,pass
+103,empty-1,"비교 대상은 WF-C500, WF-1000XM4야. Amazon 최초 등록 2023년 조건에 맞아야 운동 중 빠짐 후기가 필요해. 연결 안정성 후기는 연도와 상관없이 둘 다 확인해 줘.",graph,pass,[],[],[],0,[],pass,pass
+103,empty-1,"비교 대상은 WF-C500, WF-1000XM4야. Amazon 최초 등록 2023년 조건에 맞아야 운동 중 빠짐 후기가 필요해. 연결 안정성 후기는 연도와 상관없이 둘 다 확인해 줘.",flat,pass,[],"['comfort', 'listed_2021', 'multipoint']",[],0,[],wrong_scope,wrong_scope
+103,empty-1,"비교 대상은 WF-C500, WF-1000XM4야. Amazon 최초 등록 2023년 조건에 맞아야 운동 중 빠짐 후기가 필요해. 연결 안정성 후기는 연도와 상관없이 둘 다 확인해 줘.",decompose,pass,[],"['comfort', 'listed_2021', 'multipoint']",[],0,[],wrong_scope,wrong_scope
+104,empty-1,"비교 대상은 WF-C500, WF-1000XM4야. Amazon 최초 등록 2023년 조건에 맞아야 연결 안정성 후기가 필요해. 운동 중 빠짐 후기는 연도와 상관없이 둘 다 확인해 줘.",graph,pass,[],"['comfort', 'listed_2021', 'multipoint']",[],0,[],wrong_scope,wrong_scope
+104,empty-1,"비교 대상은 WF-C500, WF-1000XM4야. Amazon 최초 등록 2023년 조건에 맞아야 연결 안정성 후기가 필요해. 운동 중 빠짐 후기는 연도와 상관없이 둘 다 확인해 줘.",flat,pass,[],"['comfort', 'listed_2021', 'multipoint']",[],0,[],wrong_scope,wrong_scope
+104,empty-1,"비교 대상은 WF-C500, WF-1000XM4야. Amazon 최초 등록 2023년 조건에 맞아야 연결 안정성 후기가 필요해. 운동 중 빠짐 후기는 연도와 상관없이 둘 다 확인해 줘.",decompose,pass,[],"['comfort', 'listed_2021', 'multipoint']",[],0,[],wrong_scope,wrong_scope
+105,empty-2,WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. Amazon 최초 등록 2023년 조건에 맞아야 연결 안정성 후기가 필요해. 장시간 착용감 후기는 같은 등록 조건을 적용해 줘.,graph,pass,[],[],[],0,[],pass,pass
+105,empty-2,WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. Amazon 최초 등록 2023년 조건에 맞아야 연결 안정성 후기가 필요해. 장시간 착용감 후기는 같은 등록 조건을 적용해 줘.,flat,pass,[],['retention'],[],0,[],wrong_scope,wrong_scope
+105,empty-2,WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. Amazon 최초 등록 2023년 조건에 맞아야 연결 안정성 후기가 필요해. 장시간 착용감 후기는 같은 등록 조건을 적용해 줘.,decompose,pass,[],[],[],0,[],pass,pass
+106,empty-2,WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. Amazon 최초 등록 2023년인 제품만 장시간 착용감 후기를 찾아 줘. 다른 목적은 없어.,graph,pass,[],[],[],0,[],pass,pass
+106,empty-2,WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. Amazon 최초 등록 2023년인 제품만 장시간 착용감 후기를 찾아 줘. 다른 목적은 없어.,flat,pass,[],"['connection', 'retention']",[],0,[],wrong_scope,wrong_scope
+106,empty-2,WF-1000XM4와 LinkBuds S 사이에서 고민 중이야. Amazon 최초 등록 2023년인 제품만 장시간 착용감 후기를 찾아 줘. 다른 목적은 없어.,decompose,pass,[],[],[],0,[],pass,pass
+107,empty-3,LinkBuds S랑 WF-C500 중에서 Amazon 최초 등록 2023년 조건에 맞아야 운동 중 빠짐 후기가 필요해. 장시간 착용감 후기는 연도와 상관없이 둘 다 확인해 줘.,graph,pass,[],[],[],0,[],pass,pass
+107,empty-3,LinkBuds S랑 WF-C500 중에서 Amazon 최초 등록 2023년 조건에 맞아야 운동 중 빠짐 후기가 필요해. 장시간 착용감 후기는 연도와 상관없이 둘 다 확인해 줘.,flat,pass,[],"['connection', 'listed_2021', 'multipoint']",[],0,[],wrong_scope,wrong_scope
+107,empty-3,LinkBuds S랑 WF-C500 중에서 Amazon 최초 등록 2023년 조건에 맞아야 운동 중 빠짐 후기가 필요해. 장시간 착용감 후기는 연도와 상관없이 둘 다 확인해 줘.,decompose,pass,[],[],[],0,[],pass,pass
+108,empty-3,LinkBuds S랑 WF-C500 중에서 Amazon 최초 등록 2023년 조건에 맞아야 장시간 착용감 후기가 필요해. 운동 중 빠짐 후기는 연도와 상관없이 둘 다 확인해 줘.,graph,pass,[],[],[],0,[],pass,pass
+108,empty-3,LinkBuds S랑 WF-C500 중에서 Amazon 최초 등록 2023년 조건에 맞아야 장시간 착용감 후기가 필요해. 운동 중 빠짐 후기는 연도와 상관없이 둘 다 확인해 줘.,flat,pass,[],['connection'],[],0,[],wrong_scope,wrong_scope
+108,empty-3,LinkBuds S랑 WF-C500 중에서 Amazon 최초 등록 2023년 조건에 맞아야 장시간 착용감 후기가 필요해. 운동 중 빠짐 후기는 연도와 상관없이 둘 다 확인해 줘.,decompose,pass,[],"['listed_2021', 'multipoint']",[],0,[],plan_only,plan_only
+109,empty-4,"이어폰 후보는 WF-1000XM4, WF-C500. Amazon 최초 등록 2023년 조건에 맞아야 연결 안정성 후기가 필요해. 운동 중 빠짐 후기는 같은 등록 조건을 적용해 줘.",graph,pass,[],"['comfort', 'listed_2021', 'multipoint']",[],0,[],wrong_scope,wrong_scope
+109,empty-4,"이어폰 후보는 WF-1000XM4, WF-C500. Amazon 최초 등록 2023년 조건에 맞아야 연결 안정성 후기가 필요해. 운동 중 빠짐 후기는 같은 등록 조건을 적용해 줘.",flat,pass,[],"['comfort', 'listed_2021', 'multipoint']",[],0,[],wrong_scope,wrong_scope
+109,empty-4,"이어폰 후보는 WF-1000XM4, WF-C500. Amazon 최초 등록 2023년 조건에 맞아야 연결 안정성 후기가 필요해. 운동 중 빠짐 후기는 같은 등록 조건을 적용해 줘.",decompose,pass,[],"['comfort', 'listed_2021', 'multipoint']",[],0,[],wrong_scope,wrong_scope
+110,empty-4,"이어폰 후보는 WF-1000XM4, WF-C500. Amazon 최초 등록 2023년인 제품만 운동 중 빠짐 후기를 찾아 줘. 다른 목적은 없어.",graph,pass,[],[],[],0,[],pass,pass
+110,empty-4,"이어폰 후보는 WF-1000XM4, WF-C500. Amazon 최초 등록 2023년인 제품만 운동 중 빠짐 후기를 찾아 줘. 다른 목적은 없어.",flat,pass,[],"['comfort', 'connection', 'listed_2021', 'multipoint']",[],0,[],wrong_scope,wrong_scope
+110,empty-4,"이어폰 후보는 WF-1000XM4, WF-C500. Amazon 최초 등록 2023년인 제품만 운동 중 빠짐 후기를 찾아 줘. 다른 목적은 없어.",decompose,pass,[],"['listed_2021', 'multipoint']",[],0,[],plan_only,plan_only
+111,empty-5,LinkBuds S 및 WF-1000XM4 관련해서 Amazon 최초 등록 2023년 조건에 맞아야 장시간 착용감 후기가 필요해. 연결 안정성 후기는 연도와 상관없이 둘 다 확인해 줘.,graph,pass,[],[],[],0,[],pass,pass
+111,empty-5,LinkBuds S 및 WF-1000XM4 관련해서 Amazon 최초 등록 2023년 조건에 맞아야 장시간 착용감 후기가 필요해. 연결 안정성 후기는 연도와 상관없이 둘 다 확인해 줘.,flat,pass,[],['retention'],[],0,[],wrong_scope,wrong_scope
+111,empty-5,LinkBuds S 및 WF-1000XM4 관련해서 Amazon 최초 등록 2023년 조건에 맞아야 장시간 착용감 후기가 필요해. 연결 안정성 후기는 연도와 상관없이 둘 다 확인해 줘.,decompose,pass,[],[],[],0,[],pass,pass
+112,empty-5,LinkBuds S 및 WF-1000XM4 관련해서 Amazon 최초 등록 2023년 조건에 맞아야 연결 안정성 후기가 필요해. 장시간 착용감 후기는 연도와 상관없이 둘 다 확인해 줘.,graph,pass,[],"['listed_2021', 'multipoint']",[],0,[],plan_only,plan_only
+112,empty-5,LinkBuds S 및 WF-1000XM4 관련해서 Amazon 최초 등록 2023년 조건에 맞아야 연결 안정성 후기가 필요해. 장시간 착용감 후기는 연도와 상관없이 둘 다 확인해 줘.,flat,pass,[],"['listed_2021', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+112,empty-5,LinkBuds S 및 WF-1000XM4 관련해서 Amazon 최초 등록 2023년 조건에 맞아야 연결 안정성 후기가 필요해. 장시간 착용감 후기는 연도와 상관없이 둘 다 확인해 줘.,decompose,pass,[],[],[],0,[],pass,pass
+113,empty-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. Amazon 최초 등록 2023년 조건에 맞아야 장시간 착용감 후기가 필요해. 운동 중 빠짐 후기는 같은 등록 조건을 적용해 줘.",graph,pass,[],[],[],0,[],pass,pass
+113,empty-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. Amazon 최초 등록 2023년 조건에 맞아야 장시간 착용감 후기가 필요해. 운동 중 빠짐 후기는 같은 등록 조건을 적용해 줘.",flat,pass,[],['connection'],[],0,[],wrong_scope,wrong_scope
+113,empty-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. Amazon 최초 등록 2023년 조건에 맞아야 장시간 착용감 후기가 필요해. 운동 중 빠짐 후기는 같은 등록 조건을 적용해 줘.",decompose,pass,[],[],[],0,[],pass,pass
+114,empty-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. Amazon 최초 등록 2023년인 제품만 운동 중 빠짐 후기를 찾아 줘. 다른 목적은 없어.",graph,pass,[],[],[],0,[],pass,pass
+114,empty-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. Amazon 최초 등록 2023년인 제품만 운동 중 빠짐 후기를 찾아 줘. 다른 목적은 없어.",flat,pass,[],"['listed_2021', 'multipoint']",[],0,[],plan_only,plan_only
+114,empty-6,"WF-C500, LinkBuds S 사용자 얘기가 궁금해. Amazon 최초 등록 2023년인 제품만 운동 중 빠짐 후기를 찾아 줘. 다른 목적은 없어.",decompose,pass,[],[],[],0,[],pass,pass
+115,empty-7,WF-C500 대 WF-1000XM4 비교야. Amazon 최초 등록 2023년 조건에 맞아야 운동 중 빠짐 후기가 필요해. 연결 안정성 후기는 연도와 상관없이 둘 다 확인해 줘.,graph,pass,[],"['listed_2021', 'multipoint']",[],0,[],plan_only,plan_only
+115,empty-7,WF-C500 대 WF-1000XM4 비교야. Amazon 최초 등록 2023년 조건에 맞아야 운동 중 빠짐 후기가 필요해. 연결 안정성 후기는 연도와 상관없이 둘 다 확인해 줘.,flat,pass,[],"['comfort', 'listed_2021', 'multipoint']",[],0,[],wrong_scope,wrong_scope
+115,empty-7,WF-C500 대 WF-1000XM4 비교야. Amazon 최초 등록 2023년 조건에 맞아야 운동 중 빠짐 후기가 필요해. 연결 안정성 후기는 연도와 상관없이 둘 다 확인해 줘.,decompose,pass,[],"['listed_2021', 'multipoint']",[],0,[],plan_only,plan_only
+116,empty-7,WF-C500 대 WF-1000XM4 비교야. Amazon 최초 등록 2023년 조건에 맞아야 연결 안정성 후기가 필요해. 운동 중 빠짐 후기는 연도와 상관없이 둘 다 확인해 줘.,graph,pass,[],[],[],0,[],pass,pass
+116,empty-7,WF-C500 대 WF-1000XM4 비교야. Amazon 최초 등록 2023년 조건에 맞아야 연결 안정성 후기가 필요해. 운동 중 빠짐 후기는 연도와 상관없이 둘 다 확인해 줘.,flat,pass,[],['comfort'],[],0,[],wrong_scope,wrong_scope
+116,empty-7,WF-C500 대 WF-1000XM4 비교야. Amazon 최초 등록 2023년 조건에 맞아야 연결 안정성 후기가 필요해. 운동 중 빠짐 후기는 연도와 상관없이 둘 다 확인해 줘.,decompose,pass,[],"['comfort', 'listed_2021', 'multipoint']",[],0,[],wrong_scope,wrong_scope
+117,empty-8,구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. Amazon 최초 등록 2023년 조건에 맞아야 연결 안정성 후기가 필요해. 장시간 착용감 후기는 같은 등록 조건을 적용해 줘.,graph,pass,[],"['listed_2021', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+117,empty-8,구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. Amazon 최초 등록 2023년 조건에 맞아야 연결 안정성 후기가 필요해. 장시간 착용감 후기는 같은 등록 조건을 적용해 줘.,flat,pass,[],"['listed_2021', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+117,empty-8,구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. Amazon 최초 등록 2023년 조건에 맞아야 연결 안정성 후기가 필요해. 장시간 착용감 후기는 같은 등록 조건을 적용해 줘.,decompose,pass,[],"['listed_2021', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+118,empty-8,구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. Amazon 최초 등록 2023년인 제품만 장시간 착용감 후기를 찾아 줘. 다른 목적은 없어.,graph,pass,[],[],[],0,[],pass,pass
+118,empty-8,구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. Amazon 최초 등록 2023년인 제품만 장시간 착용감 후기를 찾아 줘. 다른 목적은 없어.,flat,pass,[],"['connection', 'listed_2021', 'multipoint', 'retention']",[],0,[],wrong_scope,wrong_scope
+118,empty-8,구매 후보로 WF-1000XM4와 LinkBuds S를 골랐어. Amazon 최초 등록 2023년인 제품만 장시간 착용감 후기를 찾아 줘. 다른 목적은 없어.,decompose,pass,[],"['listed_2021', 'multipoint']",[],0,[],plan_only,plan_only
+119,empty-9,"소니 LinkBuds S, WF-C500 관련 질문이야. Amazon 최초 등록 2023년 조건에 맞아야 운동 중 빠짐 후기가 필요해. 장시간 착용감 후기는 연도와 상관없이 둘 다 확인해 줘.",graph,pass,[],"['listed_2021', 'multipoint']",[],0,[],plan_only,plan_only
+119,empty-9,"소니 LinkBuds S, WF-C500 관련 질문이야. Amazon 최초 등록 2023년 조건에 맞아야 운동 중 빠짐 후기가 필요해. 장시간 착용감 후기는 연도와 상관없이 둘 다 확인해 줘.",flat,pass,[],"['listed_2021', 'multipoint']",[],0,[],plan_only,plan_only
+119,empty-9,"소니 LinkBuds S, WF-C500 관련 질문이야. Amazon 최초 등록 2023년 조건에 맞아야 운동 중 빠짐 후기가 필요해. 장시간 착용감 후기는 연도와 상관없이 둘 다 확인해 줘.",decompose,pass,[],"['listed_2021', 'multipoint']",[],0,[],plan_only,plan_only
+120,empty-9,"소니 LinkBuds S, WF-C500 관련 질문이야. Amazon 최초 등록 2023년 조건에 맞아야 장시간 착용감 후기가 필요해. 운동 중 빠짐 후기는 연도와 상관없이 둘 다 확인해 줘.",graph,pass,[],"['listed_2021', 'multipoint']",[],0,[],plan_only,plan_only
+120,empty-9,"소니 LinkBuds S, WF-C500 관련 질문이야. Amazon 최초 등록 2023년 조건에 맞아야 장시간 착용감 후기가 필요해. 운동 중 빠짐 후기는 연도와 상관없이 둘 다 확인해 줘.",flat,pass,[],"['connection', 'listed_2021', 'multipoint']",[],0,[],wrong_scope,wrong_scope
+120,empty-9,"소니 LinkBuds S, WF-C500 관련 질문이야. Amazon 최초 등록 2023년 조건에 맞아야 장시간 착용감 후기가 필요해. 운동 중 빠짐 후기는 연도와 상관없이 둘 다 확인해 줘.",decompose,pass,[],"['listed_2021', 'multipoint']",[],0,[],plan_only,plan_only

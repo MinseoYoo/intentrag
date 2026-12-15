@@ -1,0 +1,12 @@
+{"id":"s01","family":"linkbuds","models":["WF-LS900N"],"conditions":[],"text":"링크버즈 S로 전화하면 상대가 제 말을 잘 알아듣나요?"}
+{"id":"s02","family":"linkbuds","models":["WF-LS900N"],"conditions":["wind"],"text":"바람이 불어도 링크버즈 S 마이크가 목소리를 잘 전달하는지 궁금해요."}
+{"id":"s03","family":"linkbuds","models":["WF-LS900N"],"conditions":["walking"],"text":"걸으면서 링크버즈 S로 통화할 때 상대방이 잘 들었다는 경험이 있나요?"}
+{"id":"s04","family":"linkbuds","models":["WF-LS900N"],"conditions":["wind","walking"],"text":"바람 부는 길을 걸으면서 링크버즈 S로 말하면 상대가 알아들을까요?"}
+{"id":"s05","family":"xm4","models":["WF-1000XM4"],"conditions":[],"text":"WF-1000XM4 통화할 때 제 목소리가 또렷하게 전달될까요?"}
+{"id":"s06","family":"xm4","models":["WF-1000XM4"],"conditions":["wind"],"text":"바람 소리가 섞이는 곳에서 WF-1000XM4로 전화해도 상대가 제 말을 알아듣나요?"}
+{"id":"s07","family":"xm4","models":["WF-1000XM4"],"conditions":["walking"],"text":"걸으면서 WF-1000XM4로 전화했을 때 제 말이 잘 들리는지 알고 싶어요."}
+{"id":"s08","family":"xm4","models":["WF-1000XM4"],"conditions":["wind","walking"],"text":"바람이 부는 날 산책하면서 WF-1000XM4로 통화하면 목소리를 잘 전달할 수 있나요?"}
+{"id":"s09","family":"c500","models":["WF-C500"],"conditions":[],"text":"WF-C500 마이크로 말하면 통화 상대가 잘 듣나요?"}
+{"id":"s10","family":"c500","models":["WF-C500"],"conditions":["wind"],"text":"바람이 부는 날 WF-C500으로 통화해도 제 말이 상대에게 들리나요?"}
+{"id":"s11","family":"c500","models":["WF-C500"],"conditions":["walking"],"text":"걸어 다니며 WF-C500으로 전화할 때 받는 쪽에서 잘 들린다고 하나요?"}
+{"id":"s12","family":"c500","models":["WF-C500"],"conditions":["wind","walking"],"text":"바람 부는 출근길에 걸으며 통화하려는데 WF-C500으로 제 말을 잘 전달할 수 있을까요?"}

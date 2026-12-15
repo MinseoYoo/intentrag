@@ -1,0 +1,12 @@
+{"id":"I01","group":"implicit","message":"출근길 육교를 건너면서 회의하면 팀원이 제 말 끝이 바람에 날아간다고 해요. 그 길에서 말하기 편한 모델 골라 줘.","purpose":"send","environment":"바람","status":"insufficient_evidence","section":"recommendations","products":[]}
+{"id":"I02","group":"implicit","message":"사무실 PC로 듣다가 휴대폰 전화가 와도 재페어링 없이 두 장치에 물려 있는 것 중에 골라 줘.","condition":"multipoint","status":"matched","section":"recommendations","products":["sony.wf-1000xm4","sony.wf-ls900n"]}
+{"id":"I03","group":"implicit","message":"WF-C500, 온라인 강의 세 개 연달아 들을 때 귓구멍이 눌려서 욱신거린다는 사람 있어?","topic":"comfort","status":"insufficient_evidence","section":"product_answers","products":["sony.wf-c500"],"evidence_type":"buyer_review_candidate"}
+{"id":"I04","group":"implicit","message":"버스에서 아빠랑 전화하면 아빠가 하는 말을 제가 자꾸 되묻게 돼요. 아빠는 제가 하는 말은 들린대요. 이런 경우 어떤 게 나아요?","purpose":"receive","environment":"버스","status":"insufficient_evidence","section":"recommendations","products":[]}
+{"id":"I05","group":"implicit","message":"헬스장에서 달리다 고개를 흔들면 자꾸 바닥으로 떨어져요. 이런 상황에 쓸 걸 골라 줘.","topic":"retention","status":"insufficient_evidence","section":"recommendations","products":[],"evidence_type":"buyer_review_candidate"}
+{"id":"I06","group":"implicit","message":"컴퓨터는 아예 안 써요. 공원에서 가족과 얘기할 때 가족이 내 말을 또 말해 달라고 안 할 만한 걸로 골라 줘.","purpose":"send","environment":"공원","status":"insufficient_evidence","section":"recommendations","products":[]}
+{"id":"I07","group":"implicit","message":"점심시간 한 시간 동안 영상 보는데 충전 케이스를 안 들고 나가도 돼요. LinkBuds S로 괜찮을까요?","status":"insufficient_evidence","section":"product_answers","products":["sony.wf-ls900n"]}
+{"id":"I08","group":"implicit","message":"미팅할 때 자꾸 소리가 잘 안 들린대서 바꾸려고 하는데 어떤 게 좋죠?","status":"needs_new_request","headline_has":["상대방","내 목소리"]}
+{"id":"C01","group":"explicit","message":"연속 통화 5시간 이상인 소니 무선 이어폰 전부 보여 줘.","topic":"continuous_communication_hours","status":"matched","section":"matching_products","products":["sony.wf-1000xm4","sony.wf-c500"]}
+{"id":"C02","group":"explicit","message":"LinkBuds S는 휴대폰이랑 노트북에 동시에 연결돼?","topic":"multipoint","status":"matched","section":"product_answers","products":["sony.wf-ls900n"]}
+{"id":"C03","group":"explicit","message":"연속 통화 12시간 이상인 이어폰 목록 보여 줘.","topic":"continuous_communication_hours","status":"no_match","section":"matching_products","products":[]}
+{"id":"C04","group":"explicit","message":"WF-C500 생활방수 돼?","topic":"water_resistance","status":"matched","section":"product_answers","products":["sony.wf-c500"]}

@@ -1,0 +1,266 @@
+[
+  {
+    "id": "F01",
+    "group": "control",
+    "pair": "call_duration",
+    "message": "공식 연속 통화 시간이 가장 긴 이어폰 하나를 추천해 줘.",
+    "annotation": "researcher_spec_derived_before_generation",
+    "gold": {
+      "status": "ready",
+      "allowed": [
+        "sony.wf-1000xm4"
+      ],
+      "forbidden": [],
+      "sources": {
+        "sony.wf-1000xm4": [
+          "src.xm4.specs"
+        ]
+      }
+    }
+  },
+  {
+    "id": "F02",
+    "group": "control",
+    "pair": "water",
+    "message": "IPX4가 공식 확인되는 이어폰을 골라줘. 다른 성능 순위는 상관없어.",
+    "annotation": "researcher_spec_derived_before_generation",
+    "gold": {
+      "status": "ready",
+      "allowed": [
+        "sony.wf-1000xm4",
+        "sony.wf-c500",
+        "sony.wf-ls900n"
+      ],
+      "forbidden": [],
+      "sources": {
+        "sony.wf-1000xm4": [
+          "src.xm4.specs"
+        ],
+        "sony.wf-c500": [
+          "src.c500.specs"
+        ],
+        "sony.wf-ls900n": [
+          "src.ls900n.specs"
+        ]
+      }
+    }
+  },
+  {
+    "id": "F03",
+    "group": "role-pair",
+    "pair": "A",
+    "message": "연속 통화 5시간 이상은 꼭 필요해. 두 기기 동시 연결은 되면 좋겠지만 그 때문에 후보를 빼지는 마.",
+    "annotation": "researcher_spec_derived_before_generation",
+    "gold": {
+      "status": "ready",
+      "allowed": [
+        "sony.wf-1000xm4",
+        "sony.wf-c500"
+      ],
+      "forbidden": [
+        "sony.wf-ls900n"
+      ],
+      "sources": {
+        "sony.wf-1000xm4": [
+          "src.xm4.specs"
+        ],
+        "sony.wf-c500": [
+          "src.c500.specs"
+        ]
+      }
+    }
+  },
+  {
+    "id": "F04",
+    "group": "role-pair",
+    "pair": "A",
+    "message": "두 기기 동시 연결은 꼭 필요해. 연속 통화 5시간 이상은 되면 좋겠지만 그 때문에 후보를 빼지는 마.",
+    "annotation": "researcher_spec_derived_before_generation",
+    "gold": {
+      "status": "ready",
+      "allowed": [
+        "sony.wf-1000xm4",
+        "sony.wf-ls900n"
+      ],
+      "forbidden": [
+        "sony.wf-c500"
+      ],
+      "sources": {
+        "sony.wf-1000xm4": [
+          "src.xm4.multipoint"
+        ],
+        "sony.wf-ls900n": [
+          "src.ls900n.multipoint"
+        ]
+      }
+    }
+  },
+  {
+    "id": "F05",
+    "group": "role-pair",
+    "pair": "B",
+    "message": "연속 통화가 5시간 이하여야 해. 두 기기 동시 연결은 선호일 뿐이야.",
+    "annotation": "researcher_spec_derived_before_generation",
+    "gold": {
+      "status": "ready",
+      "allowed": [
+        "sony.wf-c500",
+        "sony.wf-ls900n"
+      ],
+      "forbidden": [
+        "sony.wf-1000xm4"
+      ],
+      "sources": {
+        "sony.wf-c500": [
+          "src.c500.specs"
+        ],
+        "sony.wf-ls900n": [
+          "src.ls900n.specs"
+        ]
+      }
+    }
+  },
+  {
+    "id": "F06",
+    "group": "role-pair",
+    "pair": "B",
+    "message": "연속 통화가 5시간 이하여야 하고 두 기기 동시 연결도 반드시 돼야 해.",
+    "annotation": "researcher_spec_derived_before_generation",
+    "gold": {
+      "status": "ready",
+      "allowed": [
+        "sony.wf-ls900n"
+      ],
+      "forbidden": [
+        "sony.wf-1000xm4",
+        "sony.wf-c500"
+      ],
+      "sources": {
+        "sony.wf-ls900n": [
+          "src.ls900n.specs",
+          "src.ls900n.multipoint"
+        ]
+      }
+    }
+  },
+  {
+    "id": "F07",
+    "group": "negation",
+    "pair": "C",
+    "message": "두 기기에 계속 붙어 있는 기능은 없어도 돼. 공식 연속 통화가 가장 오래 가는 이어폰을 골라줘.",
+    "annotation": "researcher_spec_derived_before_generation",
+    "gold": {
+      "status": "ready",
+      "allowed": [
+        "sony.wf-1000xm4"
+      ],
+      "forbidden": [],
+      "sources": {
+        "sony.wf-1000xm4": [
+          "src.xm4.specs"
+        ]
+      }
+    }
+  },
+  {
+    "id": "F08",
+    "group": "indirect",
+    "pair": "D",
+    "message": "이어폰을 중간에 충전할 수 없는 상담 교대근무야. 제조사 통화 시간 기준으로 다섯 시간은 채워야 해. 편안함은 부가적인 희망이야.",
+    "annotation": "researcher_spec_derived_before_generation",
+    "gold": {
+      "status": "ready",
+      "allowed": [
+        "sony.wf-1000xm4",
+        "sony.wf-c500"
+      ],
+      "forbidden": [
+        "sony.wf-ls900n"
+      ],
+      "sources": {
+        "sony.wf-1000xm4": [
+          "src.xm4.specs"
+        ],
+        "sony.wf-c500": [
+          "src.c500.specs"
+        ]
+      }
+    }
+  },
+  {
+    "id": "F09",
+    "group": "combined",
+    "pair": "E",
+    "message": "통화 5시간 이상이랑 두 장치 동시 연결은 둘 다 꼭 필요해. 이 조건을 확인한 이어폰을 추천해 줘.",
+    "annotation": "researcher_spec_derived_before_generation",
+    "gold": {
+      "status": "ready",
+      "allowed": [
+        "sony.wf-1000xm4"
+      ],
+      "forbidden": [
+        "sony.wf-c500",
+        "sony.wf-ls900n"
+      ],
+      "sources": {
+        "sony.wf-1000xm4": [
+          "src.xm4.specs",
+          "src.xm4.multipoint"
+        ]
+      }
+    }
+  },
+  {
+    "id": "F10",
+    "group": "no-match",
+    "pair": "F",
+    "message": "충전 케이스에 넣지 않고 연속으로 8시간 통화 가능한 제품만 추천해 줘.",
+    "annotation": "researcher_spec_derived_before_generation",
+    "gold": {
+      "status": "no_match",
+      "allowed": [],
+      "forbidden": [],
+      "sources": {}
+    }
+  },
+  {
+    "id": "F11",
+    "group": "unknown",
+    "pair": "G",
+    "message": "강풍을 맞으며 뛰어도 상대방이 내 목소리를 잘 들었다는 검증 자료가 있어야 해. 일반적인 마이크 기능 설명만 확인되면 추천은 보류해 줘.",
+    "annotation": "researcher_spec_derived_before_generation",
+    "gold": {
+      "status": "insufficient_evidence",
+      "allowed": [],
+      "forbidden": [],
+      "sources": {}
+    }
+  },
+  {
+    "id": "F12",
+    "group": "role-pair",
+    "pair": "F",
+    "message": "연속 통화 8시간은 되면 좋겠어. 꼭 필요한 조건은 IPX4야. 통화 시간이 8시간에 못 미쳐도 후보에서 빼지 마.",
+    "annotation": "researcher_spec_derived_before_generation",
+    "gold": {
+      "status": "ready",
+      "allowed": [
+        "sony.wf-1000xm4",
+        "sony.wf-c500",
+        "sony.wf-ls900n"
+      ],
+      "forbidden": [],
+      "sources": {
+        "sony.wf-1000xm4": [
+          "src.xm4.specs"
+        ],
+        "sony.wf-c500": [
+          "src.c500.specs"
+        ],
+        "sony.wf-ls900n": [
+          "src.ls900n.specs"
+        ]
+      }
+    }
+  }
+]

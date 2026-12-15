@@ -1,0 +1,13 @@
+include README.md
+recursive-include docs *.md
+include examples/product_chat.py
+prune archive
+prune experiments
+prune pilot
+prune plans
+prune references
+prune reports
+prune runs
+prune tests
+global-exclude *.py[cod]
+global-exclude .env .env.* *.pem *.key

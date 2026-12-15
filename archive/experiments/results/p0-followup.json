@@ -1,0 +1,2544 @@
+{
+  "tasks": [
+    {
+      "query": "WF-C500과 WF-1000XM4를 놓고 고민 중이야. 착용감 부분은 멀티포인트 명시 모델로 좁혀서, 계단을 급히 내려가도 귀에서 벗어나지 않는지 부분은 두 기종 모두 후기에서 확인해 줘.",
+      "rules": [
+        "multipoint"
+      ],
+      "filters": {
+        "comfort": [
+          "multipoint"
+        ],
+        "retention": []
+      },
+      "targets": {
+        "comfort": [
+          "WF-1000XM4"
+        ],
+        "retention": [
+          "WF-C500",
+          "WF-1000XM4"
+        ]
+      }
+    },
+    {
+      "query": "WF-C500과 WF-1000XM4를 놓고 고민 중이야. 계단을 급히 내려가도 귀에서 벗어나지 않는지 부분은 멀티포인트 명시 모델로 좁혀서, 착용감 부분은 두 기종 모두 후기에서 확인해 줘.",
+      "rules": [
+        "multipoint"
+      ],
+      "filters": {
+        "comfort": [],
+        "retention": [
+          "multipoint"
+        ]
+      },
+      "targets": {
+        "comfort": [
+          "WF-C500",
+          "WF-1000XM4"
+        ],
+        "retention": [
+          "WF-1000XM4"
+        ]
+      }
+    },
+    {
+      "query": "WF-C500과 WF-1000XM4를 놓고 고민 중이야. 착용감 부분은 멀티포인트 명시 모델로 좁혀서, 인파 속에서 재생음이 중간중간 사라지는지 부분은 두 기종 모두 후기에서 확인해 줘.",
+      "rules": [
+        "multipoint"
+      ],
+      "filters": {
+        "comfort": [
+          "multipoint"
+        ],
+        "connection": []
+      },
+      "targets": {
+        "comfort": [
+          "WF-1000XM4"
+        ],
+        "connection": [
+          "WF-C500",
+          "WF-1000XM4"
+        ]
+      }
+    },
+    {
+      "query": "WF-C500과 WF-1000XM4를 놓고 고민 중이야. 인파 속에서 재생음이 중간중간 사라지는지 부분은 멀티포인트 명시 모델로 좁혀서, 착용감 부분은 두 기종 모두 후기에서 확인해 줘.",
+      "rules": [
+        "multipoint"
+      ],
+      "filters": {
+        "comfort": [],
+        "connection": [
+          "multipoint"
+        ]
+      },
+      "targets": {
+        "comfort": [
+          "WF-C500",
+          "WF-1000XM4"
+        ],
+        "connection": [
+          "WF-1000XM4"
+        ]
+      }
+    },
+    {
+      "query": "WF-C500과 WF-1000XM4를 놓고 고민 중이야. 운동 중 빠짐 부분은 멀티포인트 명시 모델로 좁혀서, 오후 내내 꽂아도 귓바퀴가 눌리지 않는지 부분은 두 기종 모두 후기에서 확인해 줘.",
+      "rules": [
+        "multipoint"
+      ],
+      "filters": {
+        "retention": [
+          "multipoint"
+        ],
+        "comfort": []
+      },
+      "targets": {
+        "retention": [
+          "WF-1000XM4"
+        ],
+        "comfort": [
+          "WF-C500",
+          "WF-1000XM4"
+        ]
+      }
+    },
+    {
+      "query": "WF-C500과 WF-1000XM4를 놓고 고민 중이야. 오후 내내 꽂아도 귓바퀴가 눌리지 않는지 부분은 멀티포인트 명시 모델로 좁혀서, 운동 중 빠짐 부분은 두 기종 모두 후기에서 확인해 줘.",
+      "rules": [
+        "multipoint"
+      ],
+      "filters": {
+        "retention": [],
+        "comfort": [
+          "multipoint"
+        ]
+      },
+      "targets": {
+        "retention": [
+          "WF-C500",
+          "WF-1000XM4"
+        ],
+        "comfort": [
+          "WF-1000XM4"
+        ]
+      }
+    },
+    {
+      "query": "WF-C500과 WF-1000XM4를 놓고 고민 중이야. 운동 중 빠짐 부분은 멀티포인트 명시 모델로 좁혀서, 인파 속에서 재생음이 중간중간 사라지는지 부분은 두 기종 모두 후기에서 확인해 줘.",
+      "rules": [
+        "multipoint"
+      ],
+      "filters": {
+        "retention": [
+          "multipoint"
+        ],
+        "connection": []
+      },
+      "targets": {
+        "retention": [
+          "WF-1000XM4"
+        ],
+        "connection": [
+          "WF-C500",
+          "WF-1000XM4"
+        ]
+      }
+    },
+    {
+      "query": "WF-C500과 WF-1000XM4를 놓고 고민 중이야. 인파 속에서 재생음이 중간중간 사라지는지 부분은 멀티포인트 명시 모델로 좁혀서, 운동 중 빠짐 부분은 두 기종 모두 후기에서 확인해 줘.",
+      "rules": [
+        "multipoint"
+      ],
+      "filters": {
+        "retention": [],
+        "connection": [
+          "multipoint"
+        ]
+      },
+      "targets": {
+        "retention": [
+          "WF-C500",
+          "WF-1000XM4"
+        ],
+        "connection": [
+          "WF-1000XM4"
+        ]
+      }
+    },
+    {
+      "query": "WF-C500과 WF-1000XM4를 놓고 고민 중이야. 연결 안정성 부분은 멀티포인트 명시 모델로 좁혀서, 오후 내내 꽂아도 귓바퀴가 눌리지 않는지 부분은 두 기종 모두 후기에서 확인해 줘.",
+      "rules": [
+        "multipoint"
+      ],
+      "filters": {
+        "connection": [
+          "multipoint"
+        ],
+        "comfort": []
+      },
+      "targets": {
+        "connection": [
+          "WF-1000XM4"
+        ],
+        "comfort": [
+          "WF-C500",
+          "WF-1000XM4"
+        ]
+      }
+    },
+    {
+      "query": "WF-C500과 WF-1000XM4를 놓고 고민 중이야. 오후 내내 꽂아도 귓바퀴가 눌리지 않는지 부분은 멀티포인트 명시 모델로 좁혀서, 연결 안정성 부분은 두 기종 모두 후기에서 확인해 줘.",
+      "rules": [
+        "multipoint"
+      ],
+      "filters": {
+        "connection": [],
+        "comfort": [
+          "multipoint"
+        ]
+      },
+      "targets": {
+        "connection": [
+          "WF-C500",
+          "WF-1000XM4"
+        ],
+        "comfort": [
+          "WF-1000XM4"
+        ]
+      }
+    },
+    {
+      "query": "WF-C500과 WF-1000XM4를 놓고 고민 중이야. 연결 안정성 부분은 멀티포인트 명시 모델로 좁혀서, 계단을 급히 내려가도 귀에서 벗어나지 않는지 부분은 두 기종 모두 후기에서 확인해 줘.",
+      "rules": [
+        "multipoint"
+      ],
+      "filters": {
+        "connection": [
+          "multipoint"
+        ],
+        "retention": []
+      },
+      "targets": {
+        "connection": [
+          "WF-1000XM4"
+        ],
+        "retention": [
+          "WF-C500",
+          "WF-1000XM4"
+        ]
+      }
+    },
+    {
+      "query": "WF-C500과 WF-1000XM4를 놓고 고민 중이야. 계단을 급히 내려가도 귀에서 벗어나지 않는지 부분은 멀티포인트 명시 모델로 좁혀서, 연결 안정성 부분은 두 기종 모두 후기에서 확인해 줘.",
+      "rules": [
+        "multipoint"
+      ],
+      "filters": {
+        "connection": [],
+        "retention": [
+          "multipoint"
+        ]
+      },
+      "targets": {
+        "connection": [
+          "WF-C500",
+          "WF-1000XM4"
+        ],
+        "retention": [
+          "WF-1000XM4"
+        ]
+      }
+    }
+  ],
+  "responses": [
+    {
+      "prompt_sha256": "651bc185d84606a28b7e1dc4379a0877003a3e6024ff101ab2dbcf90bc7e6175",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\",\"listed_2021\",\"listed_2023\"],\"aspects\":[\"comfort\",\"retention\",\"connection\"],\"edges\":[[\"multipoint\",\"comfort\"]]}",
+      "usage": {
+        "input": 259,
+        "output": 731
+      },
+      "ms": 6552.75
+    },
+    {
+      "prompt_sha256": "6a063b47c1e03609504ff7241e280118315d12bfe6c3034cf649beb326a664cf",
+      "model": "gpt-6-luna",
+      "raw": "{\n  \"rules\": [\"multipoint\", \"listed_2021\", \"listed_2023\"],\n  \"filters\": {\n    \"comfort\": [\"multipoint\"],\n    \"retention\": [],\n    \"connection\": []\n  }\n}",
+      "usage": {
+        "input": 260,
+        "output": 439
+      },
+      "ms": 5409.54
+    },
+    {
+      "prompt_sha256": "77e8ffbbf863641f374a35e9a695f5bca5c34b83d25419aab2a4c34148e51e7d",
+      "model": "gpt-6-luna",
+      "raw": "{\n  \"rules\": [\"multipoint\", \"listed_2021\", \"listed_2023\"],\n  \"searches\": [\n    {\n      \"aspect\": \"comfort\",\n      \"conditions\": [\"multipoint\"]\n    },\n    {\n      \"aspect\": \"retention\",\n      \"conditions\": [\"listed_2021\"]\n    },\n    {\n      \"aspect\": \"retention\",\n      \"conditions\": [\"listed_2023\"]\n    }\n  ]\n}",
+      "usage": {
+        "input": 276,
+        "output": 1972
+      },
+      "ms": 13177.59
+    },
+    {
+      "prompt_sha256": "0e9dcc549bce62b312bd6fadf4a14fa7852ab2e18283c8cbf05f490d611b01ce",
+      "model": "gpt-6-luna",
+      "raw": "{\n  \"rules\": [\"multipoint\"],\n  \"filters\": {\n    \"comfort\": [],\n    \"retention\": [\"multipoint\"],\n    \"connection\": []\n  }\n}",
+      "usage": {
+        "input": 260,
+        "output": 268
+      },
+      "ms": 3950.05
+    },
+    {
+      "prompt_sha256": "53b57ad0176d5f311e63a55c5b8844909d2098aa2fa83836545d705c066061ab",
+      "model": "gpt-6-luna",
+      "raw": "{\n  \"rules\": [\"multipoint\", \"listed_2021\", \"listed_2023\"],\n  \"searches\": [\n    {\n      \"aspect\": \"comfort\",\n      \"conditions\": []\n    },\n    {\n      \"aspect\": \"retention\",\n      \"conditions\": [\"multipoint\"]\n    },\n    {\n      \"aspect\": \"connection\",\n      \"conditions\": []\n    }\n  ]\n}",
+      "usage": {
+        "input": 276,
+        "output": 981
+      },
+      "ms": 6619.68
+    },
+    {
+      "prompt_sha256": "cf565897a1d65339f160d6b51c47e454bd3ed38fec30d09f917555814a506ae6",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\"],\"aspects\":[\"comfort\",\"retention\"],\"edges\":[[\"multipoint\",\"retention\"]]}",
+      "usage": {
+        "input": 259,
+        "output": 854
+      },
+      "ms": 6372.62
+    },
+    {
+      "prompt_sha256": "893e4595305a3e028bde40129a3af31e193881067bd5680f80fa731ebf7e4515",
+      "model": "gpt-6-luna",
+      "raw": "{\n  \"rules\": [\"multipoint\", \"listed_2021\", \"listed_2023\"],\n  \"searches\": [\n    {\n      \"aspect\": \"comfort\",\n      \"conditions\": [\"multipoint\"]\n    },\n    {\n      \"aspect\": \"connection\",\n      \"conditions\": []\n    }\n  ]\n}",
+      "usage": {
+        "input": 276,
+        "output": 1099
+      },
+      "ms": 6505.12
+    },
+    {
+      "prompt_sha256": "590f8043e918276705d2627a52f4b20b0d6b85039e31a184eb8f3de140dfa269",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\"],\"aspects\":[\"comfort\",\"connection\"],\"edges\":[[\"multipoint\",\"comfort\"]]}",
+      "usage": {
+        "input": 259,
+        "output": 1013
+      },
+      "ms": 8411.97
+    },
+    {
+      "prompt_sha256": "63c6769e4d506ddc0a2634e75e81c29090e790fa41a2198d9f04b229a3f15c03",
+      "model": "gpt-6-luna",
+      "raw": "{\n  \"rules\": [\"multipoint\"],\n  \"filters\": {\n    \"comfort\": [\"multipoint\"],\n    \"retention\": [],\n    \"connection\": []\n  }\n}",
+      "usage": {
+        "input": 260,
+        "output": 372
+      },
+      "ms": 2997.52
+    },
+    {
+      "prompt_sha256": "c510f3817060255d0a9a207f40f89661ae4997321ffe343e48c79fb2b574a43c",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\"],\"aspects\":[\"comfort\",\"connection\"],\"edges\":[[\"multipoint\",\"connection\"]]}",
+      "usage": {
+        "input": 259,
+        "output": 501
+      },
+      "ms": 3740.78
+    },
+    {
+      "prompt_sha256": "5141407046b49683bca2b1fbd114e3be3162613e5cf10a4bb0447dccdf68dcb8",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\"],\"filters\":{\"comfort\":[],\"connection\":[\"multipoint\"]}}",
+      "usage": {
+        "input": 260,
+        "output": 378
+      },
+      "ms": 3161.06
+    },
+    {
+      "prompt_sha256": "b822dcb29d89ebfbb58370bef9b8cd759623dca182e0e47ffa2e913124e1649f",
+      "model": "gpt-6-luna",
+      "raw": "{\n  \"rules\": [\"multipoint\", \"listed_2021\", \"listed_2023\"],\n  \"searches\": [\n    {\n      \"aspect\": \"connection\",\n      \"conditions\": [\"multipoint\"]\n    },\n    {\n      \"aspect\": \"comfort\",\n      \"conditions\": []\n    }\n  ]\n}",
+      "usage": {
+        "input": 276,
+        "output": 1216
+      },
+      "ms": 7950.2
+    },
+    {
+      "prompt_sha256": "4ecebdb9cd08178003c8c89d13f88c4af4c9e3433d671c0a0b35337a624be507",
+      "model": "gpt-6-luna",
+      "raw": "{\n  \"rules\": [\"multipoint\", \"listed_2021\", \"listed_2023\"],\n  \"filters\": {\n    \"comfort\": [],\n    \"retention\": [\"multipoint\"],\n    \"connection\": []\n  }\n}",
+      "usage": {
+        "input": 263,
+        "output": 270
+      },
+      "ms": 2098.84
+    },
+    {
+      "prompt_sha256": "4ff7bcabee30c30ad3b252394736f6dc5379edecc43078c4214e552d36ed209a",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\",\"listed_2021\",\"listed_2023\"],\"searches\":[{\"aspect\":\"retention\",\"conditions\":[\"multipoint\"]},{\"aspect\":\"comfort\",\"conditions\":[]}]}",
+      "usage": {
+        "input": 279,
+        "output": 904
+      },
+      "ms": 5616.57
+    },
+    {
+      "prompt_sha256": "36a5ade98612d9ab075e0188f62692221ee5505ca996c9d400290ad4ea56b4f0",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\"],\"aspects\":[\"comfort\",\"retention\"],\"edges\":[[\"multipoint\",\"retention\"]]}",
+      "usage": {
+        "input": 262,
+        "output": 714
+      },
+      "ms": 6221.83
+    },
+    {
+      "prompt_sha256": "759489f88505e37574d251adc4c5ee755a1cc34e54a78b63e017aaeabd4ec9ec",
+      "model": "gpt-6-luna",
+      "raw": "{\n  \"rules\": [\"multipoint\", \"listed_2021\", \"listed_2023\"],\n  \"searches\": [\n    {\n      \"aspect\": \"comfort\",\n      \"conditions\": [\"multipoint\"]\n    },\n    {\n      \"aspect\": \"retention\",\n      \"conditions\": []\n    },\n    {\n      \"aspect\": \"connection\",\n      \"conditions\": []\n    }\n  ]\n}",
+      "usage": {
+        "input": 279,
+        "output": 681
+      },
+      "ms": 4143.07
+    },
+    {
+      "prompt_sha256": "16fc266c5d59e7f04a5178888c3a5800e811de22e9de6003bd2a8f2f566dafbc",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\"],\"aspects\":[\"comfort\",\"retention\"],\"edges\":[[\"multipoint\",\"comfort\"]]}",
+      "usage": {
+        "input": 262,
+        "output": 458
+      },
+      "ms": 3177.08
+    },
+    {
+      "prompt_sha256": "dbbde2dd9504dcf34ffec0f84d56f576de2adf75cb03a8de61f261928826346e",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\"],\"filters\":{\"comfort\":[\"multipoint\"],\"retention\":[],\"connection\":[]}}",
+      "usage": {
+        "input": 263,
+        "output": 385
+      },
+      "ms": 3226.89
+    },
+    {
+      "prompt_sha256": "6aba732e3efb9f06875c383998c47dfaa05c681889bcbf59429f5841de9ff353",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\",\"listed_2021\",\"listed_2023\"],\"aspects\":[\"retention\",\"connection\"],\"edges\":[[\"multipoint\",\"retention\"]]}",
+      "usage": {
+        "input": 260,
+        "output": 1075
+      },
+      "ms": 6107.7
+    },
+    {
+      "prompt_sha256": "28cc8308c7187657ac170372e66eb93e737f0badcac0c56d6c76a6df6f9a3e90",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\",\"listed_2021\",\"listed_2023\"],\"filters\":{\"comfort\":[],\"retention\":[\"multipoint\"],\"connection\":[]}}",
+      "usage": {
+        "input": 261,
+        "output": 491
+      },
+      "ms": 3510.31
+    },
+    {
+      "prompt_sha256": "bd946f639dd7be0e13323976f8c35ccc2cd57cf74e8941d5511c10ae3320ad52",
+      "model": "gpt-6-luna",
+      "raw": "{\n  \"rules\": [\"multipoint\", \"listed_2021\", \"listed_2023\"],\n  \"searches\": [\n    {\n      \"aspect\": \"retention\",\n      \"conditions\": [\"multipoint\"]\n    },\n    {\n      \"aspect\": \"connection\",\n      \"conditions\": [\"listed_2021\"]\n    },\n    {\n      \"aspect\": \"connection\",\n      \"conditions\": [\"listed_2023\"]\n    }\n  ]\n}",
+      "usage": {
+        "input": 277,
+        "output": 993
+      },
+      "ms": 6603.95
+    },
+    {
+      "prompt_sha256": "f510c9d28e05340cb333433ca109c0e992868d09654a3258cd2e1138a3be81ce",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\",\"listed_2021\",\"listed_2023\"],\"filters\":{\"comfort\":[],\"retention\":[],\"connection\":[\"multipoint\"]}}",
+      "usage": {
+        "input": 261,
+        "output": 530
+      },
+      "ms": 3615.28
+    },
+    {
+      "prompt_sha256": "dd5b9568ddcd55f925568792da9beeb0905db70f14de05719b8caf47230595c4",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\",\"listed_2021\",\"listed_2023\"],\"searches\":[{\"aspect\":\"connection\",\"conditions\":[\"multipoint\"]},{\"aspect\":\"retention\",\"conditions\":[]}]}",
+      "usage": {
+        "input": 277,
+        "output": 1077
+      },
+      "ms": 6398.25
+    },
+    {
+      "prompt_sha256": "d4561b1c9ebb76577d419b52dc2be368312993ceb0763749f044dafa2556911b",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\",\"listed_2021\",\"listed_2023\"],\"aspects\":[\"connection\",\"retention\"],\"edges\":[[\"multipoint\",\"connection\"]]}",
+      "usage": {
+        "input": 260,
+        "output": 821
+      },
+      "ms": 4334.53
+    },
+    {
+      "prompt_sha256": "433f864f958ce8ea585b2aea50bae8b33c1cb5dd6ec40030cafc6e4f38710ad4",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\"],\"searches\":[{\"aspect\":\"connection\",\"conditions\":[\"multipoint\"]},{\"aspect\":\"comfort\",\"conditions\":[]}]}",
+      "usage": {
+        "input": 278,
+        "output": 952
+      },
+      "ms": 5350.44
+    },
+    {
+      "prompt_sha256": "b289b14e1ca1c55ec426b1ab0e5f7ee89db953ed426100b8ee69a6ed26f21c56",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\"],\"aspects\":[\"comfort\",\"connection\"],\"edges\":[[\"multipoint\",\"connection\"]]}",
+      "usage": {
+        "input": 261,
+        "output": 563
+      },
+      "ms": 3656.29
+    },
+    {
+      "prompt_sha256": "e53f2ef53094cacabb4b7236b7563c3592b82ca28d4ced495bbe5e317feb4fa6",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\",\"listed_2021\",\"listed_2023\"],\"filters\":{\"comfort\":[],\"retention\":[],\"connection\":[\"multipoint\"]}}",
+      "usage": {
+        "input": 262,
+        "output": 800
+      },
+      "ms": 4758.86
+    },
+    {
+      "prompt_sha256": "f44406ffcca05704c683998617ed3709605bb04624c24f90730ab84fca36500c",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\"],\"aspects\":[\"comfort\",\"connection\"],\"edges\":[[\"multipoint\",\"comfort\"]]}",
+      "usage": {
+        "input": 261,
+        "output": 1298
+      },
+      "ms": 8694.66
+    },
+    {
+      "prompt_sha256": "9e2a718a5110b4f30c6b2ba17aea55eaf0877951a2d2aae040958048d7baa9df",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\"],\"filters\":{\"comfort\":[\"multipoint\"],\"retention\":[],\"connection\":[]}}",
+      "usage": {
+        "input": 262,
+        "output": 454
+      },
+      "ms": 3209.72
+    },
+    {
+      "prompt_sha256": "eb0a1a54cc8b6e2505112dd57fd213fe2791ba04dbbef30b096d28210e83adde",
+      "model": "gpt-6-luna",
+      "raw": "{\n  \"rules\": [\"multipoint\", \"listed_2021\", \"listed_2023\"],\n  \"searches\": [\n    {\n      \"aspect\": \"comfort\",\n      \"conditions\": [\"multipoint\"]\n    },\n    {\n      \"aspect\": \"connection\",\n      \"conditions\": []\n    }\n  ]\n}",
+      "usage": {
+        "input": 278,
+        "output": 979
+      },
+      "ms": 6036.36
+    },
+    {
+      "prompt_sha256": "6020d0112bba34f582551dec406ab5500c9f75361ff6085e1f8692e7e67fe2bb",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\",\"listed_2021\",\"listed_2023\"],\"filters\":{\"comfort\":[],\"retention\":[],\"connection\":[\"multipoint\"]}}",
+      "usage": {
+        "input": 260,
+        "output": 209
+      },
+      "ms": 1910.27
+    },
+    {
+      "prompt_sha256": "5d5998f6bab5b0f6e3b34973ed1bdd8369b1f2facb912192c659fa04f471a9da",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\"],\"searches\":[{\"aspect\":\"connection\",\"conditions\":[\"multipoint\"]},{\"aspect\":\"retention\",\"conditions\":[]}]}",
+      "usage": {
+        "input": 276,
+        "output": 551
+      },
+      "ms": 3216.35
+    },
+    {
+      "prompt_sha256": "018c61742b1b30b9a818a25929b3dbadc0e611930f4f08015a59d59701c0fc19",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\"],\"aspects\":[\"connection\",\"retention\"],\"edges\":[[\"multipoint\",\"connection\"]]}",
+      "usage": {
+        "input": 259,
+        "output": 886
+      },
+      "ms": 5549.91
+    },
+    {
+      "prompt_sha256": "9174f181a0f4fe41e540904e3961a8f433b4281204fe01cae2602129d70cff23",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\"],\"searches\":[{\"aspect\":\"comfort\",\"conditions\":[]},{\"aspect\":\"retention\",\"conditions\":[\"multipoint\"]},{\"aspect\":\"connection\",\"conditions\":[]}]}",
+      "usage": {
+        "input": 276,
+        "output": 706
+      },
+      "ms": 4603.04
+    },
+    {
+      "prompt_sha256": "fdbac2a3d8d2cd50b665a8cdc9e7fc6a5443599ebc019c897065f06c77366736",
+      "model": "gpt-6-luna",
+      "raw": "{\"rules\":[\"multipoint\"],\"aspects\":[\"retention\",\"connection\"],\"edges\":[[\"multipoint\",\"retention\"]]}",
+      "usage": {
+        "input": 259,
+        "output": 374
+      },
+      "ms": 3528.59
+    },
+    {
+      "prompt_sha256": "41f380d6f5ce834981e0e14007fe7aa4b396cf01361870d6f22aaabb6cbd31d6",
+      "model": "gpt-6-luna",
+      "raw": "{\n  \"rules\": [\"multipoint\", \"listed_2021\", \"listed_2023\"],\n  \"filters\": {\n    \"comfort\": [],\n    \"retention\": [\"multipoint\"],\n    \"connection\": []\n  }\n}",
+      "usage": {
+        "input": 260,
+        "output": 252
+      },
+      "ms": 2279.3
+    }
+  ],
+  "jobs": [
+    [
+      0,
+      "graph"
+    ],
+    [
+      0,
+      "flat"
+    ],
+    [
+      0,
+      "decompose"
+    ],
+    [
+      1,
+      "flat"
+    ],
+    [
+      1,
+      "decompose"
+    ],
+    [
+      1,
+      "graph"
+    ],
+    [
+      2,
+      "decompose"
+    ],
+    [
+      2,
+      "graph"
+    ],
+    [
+      2,
+      "flat"
+    ],
+    [
+      3,
+      "graph"
+    ],
+    [
+      3,
+      "flat"
+    ],
+    [
+      3,
+      "decompose"
+    ],
+    [
+      4,
+      "flat"
+    ],
+    [
+      4,
+      "decompose"
+    ],
+    [
+      4,
+      "graph"
+    ],
+    [
+      5,
+      "decompose"
+    ],
+    [
+      5,
+      "graph"
+    ],
+    [
+      5,
+      "flat"
+    ],
+    [
+      6,
+      "graph"
+    ],
+    [
+      6,
+      "flat"
+    ],
+    [
+      6,
+      "decompose"
+    ],
+    [
+      7,
+      "flat"
+    ],
+    [
+      7,
+      "decompose"
+    ],
+    [
+      7,
+      "graph"
+    ],
+    [
+      8,
+      "decompose"
+    ],
+    [
+      8,
+      "graph"
+    ],
+    [
+      8,
+      "flat"
+    ],
+    [
+      9,
+      "graph"
+    ],
+    [
+      9,
+      "flat"
+    ],
+    [
+      9,
+      "decompose"
+    ],
+    [
+      10,
+      "flat"
+    ],
+    [
+      10,
+      "decompose"
+    ],
+    [
+      10,
+      "graph"
+    ],
+    [
+      11,
+      "decompose"
+    ],
+    [
+      11,
+      "graph"
+    ],
+    [
+      11,
+      "flat"
+    ]
+  ],
+  "results": {
+    "graph_original": [
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ],
+          [
+            "WF-C500",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ],
+          [
+            "WF-C500",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ],
+          [
+            "WF-C500",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 1,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ],
+          [
+            "WF-C500",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 1,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ],
+          [
+            "WF-C500",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ],
+          [
+            "WF-C500",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      }
+    ],
+    "graph_retain": [
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ],
+          [
+            "WF-C500",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ],
+          [
+            "WF-C500",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ],
+          [
+            "WF-C500",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 1,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ],
+          [
+            "WF-C500",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 1,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ],
+          [
+            "WF-C500",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ],
+          [
+            "WF-C500",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      }
+    ],
+    "graph_raw": [
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 4,
+        "slots": 18,
+        "hits": 1,
+        "missing_pairs": [],
+        "off_target": 6,
+        "rows": 18,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": true,
+        "calls": 3,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "status": "executed",
+        "ok": true,
+        "calls": 3,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "status": "executed",
+        "ok": true,
+        "calls": 3,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "status": "executed",
+        "ok": true,
+        "calls": 3,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "status": "executed",
+        "ok": true,
+        "calls": 3,
+        "slots": 20,
+        "hits": 1,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 3,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 3,
+        "slots": 20,
+        "hits": 1,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "status": "executed",
+        "ok": true,
+        "calls": 3,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "status": "executed",
+        "ok": true,
+        "calls": 3,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "status": "executed",
+        "ok": true,
+        "calls": 3,
+        "slots": 20,
+        "hits": 1,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "status": "executed",
+        "ok": true,
+        "calls": 3,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      }
+    ],
+    "flat_original": [
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ],
+          [
+            "WF-C500",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ],
+          [
+            "WF-C500",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ],
+          [
+            "WF-C500",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 1,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ],
+          [
+            "WF-C500",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 1,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ],
+          [
+            "WF-C500",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ],
+          [
+            "WF-C500",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      }
+    ],
+    "flat_retain": [
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ],
+          [
+            "WF-C500",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ],
+          [
+            "WF-C500",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ],
+          [
+            "WF-C500",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 1,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ],
+          [
+            "WF-C500",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 1,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ],
+          [
+            "WF-C500",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ],
+          [
+            "WF-C500",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      }
+    ],
+    "flat_raw": [
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 4,
+        "slots": 18,
+        "hits": 1,
+        "missing_pairs": [],
+        "off_target": 6,
+        "rows": 18,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 4,
+        "slots": 18,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 6,
+        "rows": 18,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 4,
+        "slots": 18,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 6,
+        "rows": 18,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": true,
+        "calls": 3,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 4,
+        "slots": 18,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 6,
+        "rows": 18,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 4,
+        "slots": 18,
+        "hits": 1,
+        "missing_pairs": [],
+        "off_target": 6,
+        "rows": 18,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 4,
+        "slots": 18,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 6,
+        "rows": 18,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 4,
+        "slots": 18,
+        "hits": 1,
+        "missing_pairs": [],
+        "off_target": 6,
+        "rows": 18,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 4,
+        "slots": 18,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 6,
+        "rows": 18,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 4,
+        "slots": 18,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 6,
+        "rows": 18,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 4,
+        "slots": 18,
+        "hits": 1,
+        "missing_pairs": [],
+        "off_target": 6,
+        "rows": 18,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 4,
+        "slots": 18,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 6,
+        "rows": 18,
+        "scope_ok": false
+      }
+    ],
+    "decompose_original": [
+      {
+        "status": "invalid",
+        "ok": false,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ],
+          [
+            "WF-C500",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ],
+          [
+            "WF-C500",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 1,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "invalid",
+        "ok": false,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 1,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ],
+          [
+            "WF-C500",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ],
+          [
+            "WF-C500",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      }
+    ],
+    "decompose_retain": [
+      {
+        "status": "invalid",
+        "ok": false,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ],
+          [
+            "WF-C500",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ],
+          [
+            "WF-C500",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 1,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "invalid",
+        "ok": false,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 1,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ],
+          [
+            "WF-C500",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "comfort"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ],
+          [
+            "WF-C500",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 2,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [
+          [
+            "WF-1000XM4",
+            "retention"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      }
+    ],
+    "decompose_raw": [
+      {
+        "status": "invalid",
+        "ok": false,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 4,
+        "slots": 18,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 6,
+        "rows": 18,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 3,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 3,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 3,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 4,
+        "slots": 18,
+        "hits": 1,
+        "missing_pairs": [],
+        "off_target": 6,
+        "rows": 18,
+        "scope_ok": false
+      },
+      {
+        "status": "invalid",
+        "ok": false,
+        "scope_ok": false
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 3,
+        "slots": 20,
+        "hits": 1,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "status": "executed",
+        "ok": true,
+        "calls": 3,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 3,
+        "slots": 20,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "status": "executed",
+        "ok": true,
+        "calls": 3,
+        "slots": 20,
+        "hits": 1,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "status": "executed",
+        "ok": false,
+        "calls": 4,
+        "slots": 18,
+        "hits": 0,
+        "missing_pairs": [],
+        "off_target": 6,
+        "rows": 18,
+        "scope_ok": false
+      }
+    ]
+  },
+  "summary": {
+    "graph_original": {
+      "n": 12,
+      "silent_scope_errors": 12,
+      "plan_only_errors": 0,
+      "executed": 12,
+      "ok": 0,
+      "scope_ok": 0,
+      "calls": 24,
+      "slots": 240,
+      "rows": 240,
+      "off_target": 0,
+      "hits": 2,
+      "missing_pairs": 18,
+      "complete_pairs": 0
+    },
+    "graph_retain": {
+      "n": 12,
+      "silent_scope_errors": 12,
+      "plan_only_errors": 0,
+      "executed": 12,
+      "ok": 0,
+      "scope_ok": 0,
+      "calls": 24,
+      "slots": 240,
+      "rows": 240,
+      "off_target": 0,
+      "hits": 2,
+      "missing_pairs": 18,
+      "complete_pairs": 0
+    },
+    "graph_raw": {
+      "n": 12,
+      "silent_scope_errors": 1,
+      "plan_only_errors": 2,
+      "executed": 12,
+      "ok": 9,
+      "scope_ok": 11,
+      "calls": 37,
+      "slots": 238,
+      "rows": 238,
+      "off_target": 6,
+      "hits": 4,
+      "missing_pairs": 0,
+      "complete_pairs": 4
+    },
+    "flat_original": {
+      "n": 12,
+      "silent_scope_errors": 12,
+      "plan_only_errors": 0,
+      "executed": 12,
+      "ok": 0,
+      "scope_ok": 0,
+      "calls": 24,
+      "slots": 240,
+      "rows": 240,
+      "off_target": 0,
+      "hits": 2,
+      "missing_pairs": 18,
+      "complete_pairs": 0
+    },
+    "flat_retain": {
+      "n": 12,
+      "silent_scope_errors": 12,
+      "plan_only_errors": 0,
+      "executed": 12,
+      "ok": 0,
+      "scope_ok": 0,
+      "calls": 24,
+      "slots": 240,
+      "rows": 240,
+      "off_target": 0,
+      "hits": 2,
+      "missing_pairs": 18,
+      "complete_pairs": 0
+    },
+    "flat_raw": {
+      "n": 12,
+      "silent_scope_errors": 11,
+      "plan_only_errors": 0,
+      "executed": 12,
+      "ok": 1,
+      "scope_ok": 1,
+      "calls": 47,
+      "slots": 218,
+      "rows": 218,
+      "off_target": 66,
+      "hits": 4,
+      "missing_pairs": 0,
+      "complete_pairs": 0
+    },
+    "decompose_original": {
+      "n": 12,
+      "silent_scope_errors": 10,
+      "plan_only_errors": 0,
+      "invalid": 2,
+      "executed": 10,
+      "ok": 0,
+      "scope_ok": 0,
+      "calls": 20,
+      "slots": 200,
+      "rows": 200,
+      "off_target": 0,
+      "hits": 2,
+      "missing_pairs": 14,
+      "complete_pairs": 0
+    },
+    "decompose_retain": {
+      "n": 12,
+      "silent_scope_errors": 10,
+      "plan_only_errors": 0,
+      "invalid": 2,
+      "executed": 10,
+      "ok": 0,
+      "scope_ok": 0,
+      "calls": 20,
+      "slots": 200,
+      "rows": 200,
+      "off_target": 0,
+      "hits": 2,
+      "missing_pairs": 14,
+      "complete_pairs": 0
+    },
+    "decompose_raw": {
+      "n": 12,
+      "silent_scope_errors": 3,
+      "plan_only_errors": 5,
+      "invalid": 2,
+      "executed": 10,
+      "ok": 2,
+      "scope_ok": 7,
+      "calls": 33,
+      "slots": 194,
+      "rows": 194,
+      "off_target": 18,
+      "hits": 3,
+      "missing_pairs": 0,
+      "complete_pairs": 0
+    }
+  }
+}

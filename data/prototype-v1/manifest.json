@@ -1,0 +1,20 @@
+{
+  "dataset_id": "intentrag-product-prototype",
+  "version": "1.0.0-seed",
+  "created_on": "2026-12-13",
+  "market": "Sony USA source pages; not a Korean official-store catalog",
+  "counts": {
+    "products": 3,
+    "official_fact_sources": 7,
+    "request_cases": 10,
+    "review_evidence_references": 18
+  },
+  "review_corpus_revision": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+  "files_sha256": {
+    "README.md": "06025929848c1557582a028e5c44f417cad48898455ebd5a0e7212b4b0ed0f77",
+    "products.jsonl": "c166bb50960994fdeeae0fad59338fe7b9a2da03e1bd30130e46c1b7e0a9ffe8",
+    "official_facts.jsonl": "92b972355e35ef3641100649e44d3a5e834c4e1d9aa078946f20b07c1ff8ccd8",
+    "request_cases.jsonl": "098fd2c3853d538f68ec2af9885f76c53e6a7d41e309c11f2b4355a7524618a9",
+    "review_evidence_refs.jsonl": "536870c2421151972bc5a84e6c0319b1bca4ec9de0118b7235ccdc6d1b3d6ca2"
+  }
+}

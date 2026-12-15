@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+.ruff_cache/
+runs/
+.env
+.env.*
+.DS_Store
+*.py[cod]
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Distribution artifacts
+build/
+dist/
+*.egg-info/
+
+# Local research files containing review excerpts or screening notes
+/archive/experiments/results/p01-quotes.json
+/archive/experiments/results/sony-screen.json
+/archive/pilot/sony/screening.csv
+
+# Local source snapshots and raw model/review logs
+/archive/architecture-freeze-*/baseline.tar.gz
+/archive/experiments/results/*trace*.jsonl
+/prototype/evaluation/*results.json
+/prototype/evaluation/*comparison.json

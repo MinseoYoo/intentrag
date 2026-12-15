@@ -1,0 +1,28 @@
+{
+  "model": "gpt-6-luna",
+  "input_sha256": "d0a7ae5791063cb9a81230ca5a361c6c8869125be3c0e25bdfdc5cde6f2bc29c",
+  "test": {
+    "n": 6,
+    "completion": 0.8333333333333334,
+    "coverage": 0.9166666666666666,
+    "calls": 1.6666666666666667,
+    "median_ms": 1218.529521021992,
+    "p95_ms": 1678.1541249947622
+  },
+  "intent_vs_multi": {
+    "delta": 0.16666666666666666,
+    "wins": 1,
+    "ties": 5,
+    "losses": 0,
+    "ci95": [
+      0,
+      0.42857142857142855
+    ],
+    "families": 4
+  },
+  "selection_errors": 0,
+  "tokens": {
+    "input": 1277,
+    "output": 359
+  }
+}

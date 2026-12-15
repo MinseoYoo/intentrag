@@ -1,0 +1,638 @@
+{
+  "status": "complete",
+  "planned_pairs": 35,
+  "completed_pairs": 35,
+  "summary": {
+    "all": {
+      "baseline_revised": {
+        "hit@2": {
+          "mean": 0.6666666666666666,
+          "n": 24
+        },
+        "ndcg@2": {
+          "mean": 0.8163959379050353,
+          "n": 13
+        },
+        "precision@2": {
+          "mean": 0.5625,
+          "n": 24
+        },
+        "recall@2": {
+          "mean": 0.717948717948718,
+          "n": 13
+        },
+        "mrr@2": {
+          "mean": 0.6666666666666666,
+          "n": 24
+        },
+        "known_evidence_recall@2": {
+          "mean": 0.5763888888888888,
+          "n": 24
+        },
+        "state_correct": {
+          "mean": 0.6571428571428571,
+          "n": 35
+        },
+        "completed": 35,
+        "errors": 3,
+        "hard_violation_rate_among_judged": 0.0,
+        "unknown_recommendation_rate": 0.12903225806451613,
+        "llm_calls": 49,
+        "input_tokens": 110310,
+        "output_tokens": 27944,
+        "index_scans": 14,
+        "review_documents": 252,
+        "latency_mean": 7.797006995220935,
+        "latency_p95": 18.710889916983433,
+        "state_confusion": {
+          "ready -> ready": 16,
+          "insufficient_evidence -> ready": 2,
+          "ready -> execution_error": 2,
+          "insufficient_evidence -> execution_error": 1,
+          "insufficient_evidence -> insufficient_evidence": 5,
+          "ready -> insufficient_evidence": 6,
+          "no_match -> no_match": 2,
+          "no_match -> clarify": 1
+        }
+      },
+      "evidence_adaptive": {
+        "hit@2": {
+          "mean": 0.4166666666666667,
+          "n": 24
+        },
+        "ndcg@2": {
+          "mean": 0.38461538461538464,
+          "n": 13
+        },
+        "precision@2": {
+          "mean": 0.3541666666666667,
+          "n": 24
+        },
+        "recall@2": {
+          "mean": 0.358974358974359,
+          "n": 13
+        },
+        "mrr@2": {
+          "mean": 0.4166666666666667,
+          "n": 24
+        },
+        "known_evidence_recall@2": {
+          "mean": 0.4027777777777778,
+          "n": 24
+        },
+        "state_correct": {
+          "mean": 0.4857142857142857,
+          "n": 35
+        },
+        "completed": 35,
+        "errors": 6,
+        "hard_violation_rate_among_judged": 0.0,
+        "unknown_recommendation_rate": 0.0,
+        "llm_calls": 57,
+        "input_tokens": 80773,
+        "output_tokens": 39913,
+        "index_scans": 22,
+        "review_documents": 66,
+        "latency_mean": 10.712280991610273,
+        "latency_p95": 20.34159270802047,
+        "state_confusion": {
+          "ready -> ready": 10,
+          "insufficient_evidence -> insufficient_evidence": 5,
+          "ready -> execution_error": 4,
+          "ready -> insufficient_evidence": 8,
+          "insufficient_evidence -> execution_error": 2,
+          "ready -> clarify": 2,
+          "insufficient_evidence -> clarify": 1,
+          "no_match -> no_match": 2,
+          "no_match -> clarify": 1
+        }
+      },
+      "paired_hit@2": {
+        "candidate_wins": 1,
+        "baseline_wins": 7,
+        "ties": 16,
+        "n": 24,
+        "difference_pp": -25.0
+      }
+    },
+    "scope": {
+      "baseline_revised": {
+        "hit@2": {
+          "mean": 0.8,
+          "n": 5
+        },
+        "ndcg@2": {
+          "mean": 0.75,
+          "n": 4
+        },
+        "precision@2": {
+          "mean": 0.8,
+          "n": 5
+        },
+        "recall@2": {
+          "mean": 0.6666666666666666,
+          "n": 4
+        },
+        "mrr@2": {
+          "mean": 0.8,
+          "n": 5
+        },
+        "known_evidence_recall@2": {
+          "mean": 0.7333333333333333,
+          "n": 5
+        },
+        "state_correct": {
+          "mean": 0.5714285714285714,
+          "n": 7
+        },
+        "completed": 7,
+        "errors": 2,
+        "hard_violation_rate_among_judged": 0.0,
+        "unknown_recommendation_rate": 0.2,
+        "llm_calls": 7,
+        "input_tokens": 9586,
+        "output_tokens": 3571,
+        "index_scans": 0,
+        "review_documents": 0,
+        "latency_mean": 4.838657821279152,
+        "latency_p95": 6.296230625011958,
+        "state_confusion": {
+          "ready -> ready": 4,
+          "insufficient_evidence -> ready": 1,
+          "ready -> execution_error": 1,
+          "insufficient_evidence -> execution_error": 1
+        }
+      },
+      "evidence_adaptive": {
+        "hit@2": {
+          "mean": 0.8,
+          "n": 5
+        },
+        "ndcg@2": {
+          "mean": 0.75,
+          "n": 4
+        },
+        "precision@2": {
+          "mean": 0.8,
+          "n": 5
+        },
+        "recall@2": {
+          "mean": 0.6666666666666666,
+          "n": 4
+        },
+        "mrr@2": {
+          "mean": 0.8,
+          "n": 5
+        },
+        "known_evidence_recall@2": {
+          "mean": 0.7333333333333333,
+          "n": 5
+        },
+        "state_correct": {
+          "mean": 0.8571428571428571,
+          "n": 7
+        },
+        "completed": 7,
+        "errors": 1,
+        "hard_violation_rate_among_judged": 0.0,
+        "unknown_recommendation_rate": 0.0,
+        "llm_calls": 7,
+        "input_tokens": 9838,
+        "output_tokens": 7235,
+        "index_scans": 0,
+        "review_documents": 0,
+        "latency_mean": 8.463138993979166,
+        "latency_p95": 11.144334749900736,
+        "state_confusion": {
+          "ready -> ready": 4,
+          "insufficient_evidence -> insufficient_evidence": 2,
+          "ready -> execution_error": 1
+        }
+      },
+      "paired_hit@2": {
+        "candidate_wins": 0,
+        "baseline_wins": 0,
+        "ties": 5,
+        "n": 5,
+        "difference_pp": 0.0
+      }
+    },
+    "context": {
+      "baseline_revised": {
+        "hit@2": {
+          "mean": 0.3333333333333333,
+          "n": 3
+        },
+        "ndcg@2": {
+          "mean": null,
+          "n": 0
+        },
+        "precision@2": {
+          "mean": 0.16666666666666666,
+          "n": 3
+        },
+        "recall@2": {
+          "mean": null,
+          "n": 0
+        },
+        "mrr@2": {
+          "mean": 0.3333333333333333,
+          "n": 3
+        },
+        "known_evidence_recall@2": {
+          "mean": 0.3333333333333333,
+          "n": 3
+        },
+        "state_correct": {
+          "mean": 0.7142857142857143,
+          "n": 7
+        },
+        "completed": 7,
+        "errors": 0,
+        "hard_violation_rate_among_judged": 0.0,
+        "unknown_recommendation_rate": 0.0,
+        "llm_calls": 14,
+        "input_tokens": 42562,
+        "output_tokens": 9263,
+        "index_scans": 7,
+        "review_documents": 126,
+        "latency_mean": 11.404366184425141,
+        "latency_p95": 16.59678962500766,
+        "state_confusion": {
+          "insufficient_evidence -> insufficient_evidence": 4,
+          "ready -> ready": 1,
+          "ready -> insufficient_evidence": 2
+        }
+      },
+      "evidence_adaptive": {
+        "hit@2": {
+          "mean": 0.3333333333333333,
+          "n": 3
+        },
+        "ndcg@2": {
+          "mean": null,
+          "n": 0
+        },
+        "precision@2": {
+          "mean": 0.16666666666666666,
+          "n": 3
+        },
+        "recall@2": {
+          "mean": null,
+          "n": 0
+        },
+        "mrr@2": {
+          "mean": 0.3333333333333333,
+          "n": 3
+        },
+        "known_evidence_recall@2": {
+          "mean": 0.3333333333333333,
+          "n": 3
+        },
+        "state_correct": {
+          "mean": 0.42857142857142855,
+          "n": 7
+        },
+        "completed": 7,
+        "errors": 1,
+        "hard_violation_rate_among_judged": 0.0,
+        "unknown_recommendation_rate": 0.0,
+        "llm_calls": 25,
+        "input_tokens": 36300,
+        "output_tokens": 12187,
+        "index_scans": 18,
+        "review_documents": 54,
+        "latency_mean": 17.228672720292316,
+        "latency_p95": 22.712853875011206,
+        "state_confusion": {
+          "insufficient_evidence -> insufficient_evidence": 2,
+          "ready -> ready": 1,
+          "ready -> insufficient_evidence": 1,
+          "insufficient_evidence -> execution_error": 1,
+          "ready -> clarify": 1,
+          "insufficient_evidence -> clarify": 1
+        }
+      },
+      "paired_hit@2": {
+        "candidate_wins": 0,
+        "baseline_wins": 0,
+        "ties": 3,
+        "n": 3,
+        "difference_pp": 0.0
+      }
+    },
+    "retrieval_gap": {
+      "baseline_revised": {
+        "hit@2": {
+          "mean": 0.42857142857142855,
+          "n": 7
+        },
+        "ndcg@2": {
+          "mean": 0.3065735963827292,
+          "n": 2
+        },
+        "precision@2": {
+          "mean": 0.2857142857142857,
+          "n": 7
+        },
+        "recall@2": {
+          "mean": 0.16666666666666666,
+          "n": 2
+        },
+        "mrr@2": {
+          "mean": 0.42857142857142855,
+          "n": 7
+        },
+        "known_evidence_recall@2": {
+          "mean": 0.2619047619047619,
+          "n": 7
+        },
+        "state_correct": {
+          "mean": 0.42857142857142855,
+          "n": 7
+        },
+        "completed": 7,
+        "errors": 0,
+        "hard_violation_rate_among_judged": 0.0,
+        "unknown_recommendation_rate": 0.0,
+        "llm_calls": 14,
+        "input_tokens": 39080,
+        "output_tokens": 9965,
+        "index_scans": 7,
+        "review_documents": 126,
+        "latency_mean": 13.376663446725745,
+        "latency_p95": 20.46093404199928,
+        "state_confusion": {
+          "ready -> insufficient_evidence": 4,
+          "ready -> ready": 3
+        }
+      },
+      "evidence_adaptive": {
+        "hit@2": {
+          "mean": 0.14285714285714285,
+          "n": 7
+        },
+        "ndcg@2": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "precision@2": {
+          "mean": 0.14285714285714285,
+          "n": 7
+        },
+        "recall@2": {
+          "mean": 0.0,
+          "n": 2
+        },
+        "mrr@2": {
+          "mean": 0.14285714285714285,
+          "n": 7
+        },
+        "known_evidence_recall@2": {
+          "mean": 0.14285714285714285,
+          "n": 7
+        },
+        "state_correct": {
+          "mean": 0.14285714285714285,
+          "n": 7
+        },
+        "completed": 7,
+        "errors": 2,
+        "hard_violation_rate_among_judged": 0.0,
+        "unknown_recommendation_rate": 0.0,
+        "llm_calls": 11,
+        "input_tokens": 15049,
+        "output_tokens": 9395,
+        "index_scans": 4,
+        "review_documents": 12,
+        "latency_mean": 12.294559136531982,
+        "latency_p95": 20.16399829101283,
+        "state_confusion": {
+          "ready -> execution_error": 2,
+          "ready -> insufficient_evidence": 3,
+          "ready -> clarify": 1,
+          "ready -> ready": 1
+        }
+      },
+      "paired_hit@2": {
+        "candidate_wins": 0,
+        "baseline_wins": 2,
+        "ties": 5,
+        "n": 7,
+        "difference_pp": -28.571428571428573
+      }
+    },
+    "evidence_state": {
+      "baseline_revised": {
+        "hit@2": {
+          "mean": 0.5,
+          "n": 2
+        },
+        "ndcg@2": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "precision@2": {
+          "mean": 0.25,
+          "n": 2
+        },
+        "recall@2": {
+          "mean": 1.0,
+          "n": 1
+        },
+        "mrr@2": {
+          "mean": 0.5,
+          "n": 2
+        },
+        "known_evidence_recall@2": {
+          "mean": 0.5,
+          "n": 2
+        },
+        "state_correct": {
+          "mean": 0.5714285714285714,
+          "n": 7
+        },
+        "completed": 7,
+        "errors": 1,
+        "hard_violation_rate_among_judged": 0.0,
+        "unknown_recommendation_rate": 0.6666666666666666,
+        "llm_calls": 7,
+        "input_tokens": 9582,
+        "output_tokens": 3629,
+        "index_scans": 0,
+        "review_documents": 0,
+        "latency_mean": 5.620996118988842,
+        "latency_p95": 8.116572416969575,
+        "state_confusion": {
+          "no_match -> no_match": 2,
+          "insufficient_evidence -> ready": 1,
+          "insufficient_evidence -> insufficient_evidence": 1,
+          "ready -> execution_error": 1,
+          "ready -> ready": 1,
+          "no_match -> clarify": 1
+        }
+      },
+      "evidence_adaptive": {
+        "hit@2": {
+          "mean": 0.5,
+          "n": 2
+        },
+        "ndcg@2": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "precision@2": {
+          "mean": 0.25,
+          "n": 2
+        },
+        "recall@2": {
+          "mean": 0.0,
+          "n": 1
+        },
+        "mrr@2": {
+          "mean": 0.5,
+          "n": 2
+        },
+        "known_evidence_recall@2": {
+          "mean": 0.5,
+          "n": 2
+        },
+        "state_correct": {
+          "mean": 0.5714285714285714,
+          "n": 7
+        },
+        "completed": 7,
+        "errors": 1,
+        "hard_violation_rate_among_judged": 0.0,
+        "unknown_recommendation_rate": 0.0,
+        "llm_calls": 7,
+        "input_tokens": 9834,
+        "output_tokens": 6290,
+        "index_scans": 0,
+        "review_documents": 0,
+        "latency_mean": 8.290698387127902,
+        "latency_p95": 15.049645791994408,
+        "state_confusion": {
+          "no_match -> no_match": 2,
+          "insufficient_evidence -> execution_error": 1,
+          "insufficient_evidence -> insufficient_evidence": 1,
+          "ready -> ready": 1,
+          "ready -> insufficient_evidence": 1,
+          "no_match -> clarify": 1
+        }
+      },
+      "paired_hit@2": {
+        "candidate_wins": 1,
+        "baseline_wins": 1,
+        "ties": 0,
+        "n": 2,
+        "difference_pp": 0.0
+      }
+    },
+    "simple": {
+      "baseline_revised": {
+        "hit@2": {
+          "mean": 1.0,
+          "n": 7
+        },
+        "ndcg@2": {
+          "mean": 1.0,
+          "n": 6
+        },
+        "precision@2": {
+          "mean": 0.9285714285714286,
+          "n": 7
+        },
+        "recall@2": {
+          "mean": 0.8888888888888888,
+          "n": 6
+        },
+        "mrr@2": {
+          "mean": 1.0,
+          "n": 7
+        },
+        "known_evidence_recall@2": {
+          "mean": 0.9047619047619048,
+          "n": 7
+        },
+        "state_correct": {
+          "mean": 1.0,
+          "n": 7
+        },
+        "completed": 7,
+        "errors": 0,
+        "hard_violation_rate_among_judged": 0.0,
+        "unknown_recommendation_rate": 0.0,
+        "llm_calls": 7,
+        "input_tokens": 9500,
+        "output_tokens": 1516,
+        "index_scans": 0,
+        "review_documents": 0,
+        "latency_mean": 3.7443514046857933,
+        "latency_p95": 5.901799082988873,
+        "state_confusion": {
+          "ready -> ready": 7
+        }
+      },
+      "evidence_adaptive": {
+        "hit@2": {
+          "mean": 0.42857142857142855,
+          "n": 7
+        },
+        "ndcg@2": {
+          "mean": 0.3333333333333333,
+          "n": 6
+        },
+        "precision@2": {
+          "mean": 0.35714285714285715,
+          "n": 7
+        },
+        "recall@2": {
+          "mean": 0.3333333333333333,
+          "n": 6
+        },
+        "mrr@2": {
+          "mean": 0.42857142857142855,
+          "n": 7
+        },
+        "known_evidence_recall@2": {
+          "mean": 0.42857142857142855,
+          "n": 7
+        },
+        "state_correct": {
+          "mean": 0.42857142857142855,
+          "n": 7
+        },
+        "completed": 7,
+        "errors": 1,
+        "hard_violation_rate_among_judged": 0.0,
+        "unknown_recommendation_rate": 0.0,
+        "llm_calls": 7,
+        "input_tokens": 9752,
+        "output_tokens": 4806,
+        "index_scans": 0,
+        "review_documents": 0,
+        "latency_mean": 7.284335720119998,
+        "latency_p95": 13.892598166014068,
+        "state_confusion": {
+          "ready -> insufficient_evidence": 3,
+          "ready -> ready": 3,
+          "ready -> execution_error": 1
+        }
+      },
+      "paired_hit@2": {
+        "candidate_wins": 0,
+        "baseline_wins": 4,
+        "ties": 3,
+        "n": 7,
+        "difference_pp": -57.142857142857146
+      }
+    }
+  },
+  "provenance": {
+    "experiment": "evidence-pilot35-v1",
+    "reference": "pre-run snapshot rules / pooled LLM working labels, not independent human gold",
+    "raw_runs": "not included; retained locally",
+    "scope": "exploratory; known scenario families"
+  }
+}

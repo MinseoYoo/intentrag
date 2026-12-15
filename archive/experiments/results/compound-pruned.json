@@ -1,0 +1,245 @@
+{
+  "graph": {
+    "totals": {
+      "original_unrequested": 0,
+      "original_wrong_model": 0,
+      "ok": 12,
+      "rows": 190,
+      "off_target": 0
+    },
+    "cases": [
+      {
+        "ok": true,
+        "original_unrequested": 0,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "ok": true,
+        "original_unrequested": 0,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 0,
+        "scope_ok": true
+      },
+      {
+        "ok": true,
+        "original_unrequested": 0,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 0,
+        "scope_ok": true
+      },
+      {
+        "ok": true,
+        "original_unrequested": 0,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "ok": true,
+        "original_unrequested": 0,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "ok": true,
+        "original_unrequested": 0,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "ok": true,
+        "original_unrequested": 0,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "ok": true,
+        "original_unrequested": 0,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "ok": true,
+        "original_unrequested": 0,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "ok": true,
+        "original_unrequested": 0,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 10,
+        "scope_ok": true
+      },
+      {
+        "ok": true,
+        "original_unrequested": 0,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "ok": true,
+        "original_unrequested": 0,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      }
+    ]
+  },
+  "flat": {
+    "totals": {
+      "original_unrequested": 60,
+      "original_wrong_model": 0,
+      "ok": 11,
+      "rows": 190,
+      "off_target": 0
+    },
+    "cases": [
+      {
+        "ok": true,
+        "original_unrequested": 0,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "ok": true,
+        "original_unrequested": 12,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 0,
+        "scope_ok": true
+      },
+      {
+        "ok": true,
+        "original_unrequested": 0,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 0,
+        "scope_ok": true
+      },
+      {
+        "ok": true,
+        "original_unrequested": 6,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "ok": true,
+        "original_unrequested": 6,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "ok": false,
+        "original_unrequested": 6,
+        "original_wrong_model": 0,
+        "missing_pairs": [
+          [
+            "WF-LS900N",
+            "connection"
+          ]
+        ],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": false
+      },
+      {
+        "ok": true,
+        "original_unrequested": 6,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "ok": true,
+        "original_unrequested": 6,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "ok": true,
+        "original_unrequested": 6,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "ok": true,
+        "original_unrequested": 6,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 10,
+        "scope_ok": true
+      },
+      {
+        "ok": true,
+        "original_unrequested": 0,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      },
+      {
+        "ok": true,
+        "original_unrequested": 6,
+        "original_wrong_model": 0,
+        "missing_pairs": [],
+        "off_target": 0,
+        "rows": 20,
+        "scope_ok": true
+      }
+    ]
+  }
+}

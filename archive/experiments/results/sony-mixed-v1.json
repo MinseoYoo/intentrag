@@ -1,0 +1,902 @@
+{
+  "summary": {
+    "api_calls": 10,
+    "median_plan_ms": 2711.29,
+    "usage": {
+      "input": 1788,
+      "output": 3520
+    },
+    "direct": {
+      "ok": 8,
+      "calls": 7,
+      "active_calls": 7,
+      "off_target": 0
+    },
+    "intent": {
+      "ok": 8,
+      "calls": 7,
+      "active_calls": 7,
+      "off_target": 0
+    },
+    "fixed": {
+      "ok": 8,
+      "calls": 11,
+      "active_calls": 9,
+      "off_target": 0
+    },
+    "pruned": {
+      "ok": 8,
+      "calls": 7,
+      "active_calls": 7,
+      "off_target": 0
+    }
+  },
+  "cases": [
+    {
+      "query": "멀티포인트가 사양에 명시된 모델 목록만 알려 줘.",
+      "ids": [],
+      "expected": [
+        "multipoint",
+        null,
+        false,
+        [],
+        [
+          "WF-1000XM4",
+          "WF-LS900N"
+        ]
+      ],
+      "runs": {
+        "direct": {
+          "route": "catalog",
+          "ok": true,
+          "calls": 1,
+          "active_calls": 1,
+          "catalog": [
+            "WF-1000XM4",
+            "WF-LS900N"
+          ],
+          "reviews": [],
+          "off_target": 0,
+          "lines": []
+        },
+        "intent": {
+          "route": "catalog",
+          "ok": true,
+          "calls": 1,
+          "active_calls": 1,
+          "catalog": [
+            "WF-1000XM4",
+            "WF-LS900N"
+          ],
+          "reviews": [],
+          "off_target": 0,
+          "lines": []
+        },
+        "fixed": {
+          "route": "sequential",
+          "ok": true,
+          "calls": 2,
+          "active_calls": 1,
+          "catalog": [
+            "WF-1000XM4",
+            "WF-LS900N"
+          ],
+          "reviews": [],
+          "off_target": 0,
+          "lines": []
+        },
+        "pruned": {
+          "route": "catalog",
+          "ok": true,
+          "calls": 1,
+          "active_calls": 1,
+          "catalog": [
+            "WF-1000XM4",
+            "WF-LS900N"
+          ],
+          "reviews": [],
+          "off_target": 0,
+          "lines": []
+        }
+      },
+      "prompt_sha256": "1593e4bda5f10b752942edd040afaec050931e21c3805612433e5cc1ea9e9b68",
+      "model": "gpt-6-luna",
+      "usage": {
+        "input": 177,
+        "output": 319
+      },
+      "ms": 2815.21,
+      "plan": {
+        "rule": "multipoint",
+        "aspect": null,
+        "gate": false,
+        "route": "catalog"
+      },
+      "status": "executed"
+    },
+    {
+      "query": "Amazon에 2021년 최초 등록된 소니 이어폰은?",
+      "ids": [],
+      "expected": [
+        "listed_2021",
+        null,
+        false,
+        [],
+        [
+          "WF-1000XM4",
+          "WF-C500"
+        ]
+      ],
+      "runs": {
+        "direct": {
+          "route": "catalog",
+          "ok": true,
+          "calls": 1,
+          "active_calls": 1,
+          "catalog": [
+            "WF-1000XM4",
+            "WF-C500"
+          ],
+          "reviews": [],
+          "off_target": 0,
+          "lines": []
+        },
+        "intent": {
+          "route": "catalog",
+          "ok": true,
+          "calls": 1,
+          "active_calls": 1,
+          "catalog": [
+            "WF-1000XM4",
+            "WF-C500"
+          ],
+          "reviews": [],
+          "off_target": 0,
+          "lines": []
+        },
+        "fixed": {
+          "route": "sequential",
+          "ok": true,
+          "calls": 2,
+          "active_calls": 1,
+          "catalog": [
+            "WF-1000XM4",
+            "WF-C500"
+          ],
+          "reviews": [],
+          "off_target": 0,
+          "lines": []
+        },
+        "pruned": {
+          "route": "catalog",
+          "ok": true,
+          "calls": 1,
+          "active_calls": 1,
+          "catalog": [
+            "WF-1000XM4",
+            "WF-C500"
+          ],
+          "reviews": [],
+          "off_target": 0,
+          "lines": []
+        }
+      },
+      "prompt_sha256": "a8f6255c86c2387680b898912a9abff0a32670d3fda7de1c834c608f5fcda6fd",
+      "model": "gpt-6-luna",
+      "usage": {
+        "input": 173,
+        "output": 504
+      },
+      "ms": 3473.51,
+      "plan": {
+        "rule": "listed_2021",
+        "aspect": null,
+        "gate": false,
+        "route": "catalog"
+      },
+      "status": "executed"
+    },
+    {
+      "query": "LinkBuds S가 Amazon에 2021년에 처음 등록됐어?",
+      "ids": [
+        "WF-LS900N"
+      ],
+      "expected": [
+        "listed_2021",
+        null,
+        false,
+        [
+          "WF-LS900N"
+        ],
+        []
+      ],
+      "runs": {},
+      "prompt_sha256": "405c6323f7d50dd31545a399066bdced1bbdadbac9644884b727c3089b1cd220",
+      "model": "gpt-6-luna",
+      "usage": {
+        "input": 174,
+        "output": 370
+      },
+      "ms": 3475.59,
+      "status": "invalid",
+      "ok": false,
+      "rejected": "{\"rule\":null,\"aspect\":null,\"gate\":false,\"route\":\"catalog\"}"
+    },
+    {
+      "query": "wf1000xm4의 장시간 착용감 후기를 찾아 줘.",
+      "ids": [
+        "WF-1000XM4"
+      ],
+      "expected": [
+        null,
+        "comfort",
+        false,
+        [
+          "WF-1000XM4"
+        ],
+        [
+          "WF-1000XM4"
+        ]
+      ],
+      "runs": {
+        "direct": {
+          "route": "review",
+          "ok": true,
+          "calls": 1,
+          "active_calls": 1,
+          "catalog": [],
+          "reviews": [
+            "WF-1000XM4"
+          ],
+          "off_target": 0,
+          "lines": [
+            37289472,
+            6544705,
+            30173736,
+            29126145,
+            37289752,
+            29103141,
+            39310343,
+            6864339,
+            7441580,
+            18200678,
+            30279162,
+            29568260,
+            37289536,
+            37288884,
+            25600222,
+            16877578,
+            37289487,
+            37288668,
+            7009017,
+            37290201
+          ]
+        },
+        "intent": {
+          "route": "review",
+          "ok": true,
+          "calls": 1,
+          "active_calls": 1,
+          "catalog": [],
+          "reviews": [
+            "WF-1000XM4"
+          ],
+          "off_target": 0,
+          "lines": [
+            37289472,
+            6544705,
+            30173736,
+            29126145,
+            37289752,
+            29103141,
+            39310343,
+            6864339,
+            7441580,
+            18200678,
+            30279162,
+            29568260,
+            37289536,
+            37288884,
+            25600222,
+            16877578,
+            37289487,
+            37288668,
+            7009017,
+            37290201
+          ]
+        },
+        "fixed": {
+          "route": "sequential",
+          "ok": true,
+          "calls": 2,
+          "active_calls": 2,
+          "catalog": [
+            "WF-1000XM4"
+          ],
+          "reviews": [
+            "WF-1000XM4"
+          ],
+          "off_target": 0,
+          "lines": [
+            37289472,
+            6544705,
+            30173736,
+            29126145,
+            37289752,
+            29103141,
+            39310343,
+            6864339,
+            7441580,
+            18200678,
+            30279162,
+            29568260,
+            37289536,
+            37288884,
+            25600222,
+            16877578,
+            37289487,
+            37288668,
+            7009017,
+            37290201
+          ]
+        },
+        "pruned": {
+          "route": "review",
+          "ok": true,
+          "calls": 1,
+          "active_calls": 1,
+          "catalog": [],
+          "reviews": [
+            "WF-1000XM4"
+          ],
+          "off_target": 0,
+          "lines": [
+            37289472,
+            6544705,
+            30173736,
+            29126145,
+            37289752,
+            29103141,
+            39310343,
+            6864339,
+            7441580,
+            18200678,
+            30279162,
+            29568260,
+            37289536,
+            37288884,
+            25600222,
+            16877578,
+            37289487,
+            37288668,
+            7009017,
+            37290201
+          ]
+        }
+      },
+      "prompt_sha256": "c4b8fe42f11b343f6a895a5f1b393c989a2d7cf2277d29601811e31de47400b6",
+      "model": "gpt-6-luna",
+      "usage": {
+        "input": 175,
+        "output": 128
+      },
+      "ms": 1468.57,
+      "plan": {
+        "rule": null,
+        "aspect": "comfort",
+        "gate": false,
+        "route": "review"
+      },
+      "status": "executed"
+    },
+    {
+      "query": "링크버즈 S 운동할 때 빠지는지 후기를 알려 줘.",
+      "ids": [
+        "WF-LS900N"
+      ],
+      "expected": [
+        null,
+        "retention",
+        false,
+        [
+          "WF-LS900N"
+        ],
+        [
+          "WF-LS900N"
+        ]
+      ],
+      "runs": {
+        "direct": {
+          "route": "review",
+          "ok": true,
+          "calls": 1,
+          "active_calls": 1,
+          "catalog": [],
+          "reviews": [
+            "WF-LS900N"
+          ],
+          "off_target": 0,
+          "lines": [
+            41632102,
+            8859527,
+            904556,
+            31611808,
+            22008766,
+            17022474,
+            2500451,
+            27533742,
+            18907805,
+            34176583,
+            19231801,
+            4549756,
+            40750692,
+            36064095,
+            29291870,
+            14137914,
+            19985307,
+            33538738,
+            27182871,
+            25603730
+          ]
+        },
+        "intent": {
+          "route": "review",
+          "ok": true,
+          "calls": 1,
+          "active_calls": 1,
+          "catalog": [],
+          "reviews": [
+            "WF-LS900N"
+          ],
+          "off_target": 0,
+          "lines": [
+            41632102,
+            8859527,
+            904556,
+            31611808,
+            22008766,
+            17022474,
+            2500451,
+            27533742,
+            18907805,
+            34176583,
+            19231801,
+            4549756,
+            40750692,
+            36064095,
+            29291870,
+            14137914,
+            19985307,
+            33538738,
+            27182871,
+            25603730
+          ]
+        },
+        "fixed": {
+          "route": "sequential",
+          "ok": true,
+          "calls": 2,
+          "active_calls": 2,
+          "catalog": [
+            "WF-LS900N"
+          ],
+          "reviews": [
+            "WF-LS900N"
+          ],
+          "off_target": 0,
+          "lines": [
+            41632102,
+            8859527,
+            904556,
+            31611808,
+            22008766,
+            17022474,
+            2500451,
+            27533742,
+            18907805,
+            34176583,
+            19231801,
+            4549756,
+            40750692,
+            36064095,
+            29291870,
+            14137914,
+            19985307,
+            33538738,
+            27182871,
+            25603730
+          ]
+        },
+        "pruned": {
+          "route": "review",
+          "ok": true,
+          "calls": 1,
+          "active_calls": 1,
+          "catalog": [],
+          "reviews": [
+            "WF-LS900N"
+          ],
+          "off_target": 0,
+          "lines": [
+            41632102,
+            8859527,
+            904556,
+            31611808,
+            22008766,
+            17022474,
+            2500451,
+            27533742,
+            18907805,
+            34176583,
+            19231801,
+            4549756,
+            40750692,
+            36064095,
+            29291870,
+            14137914,
+            19985307,
+            33538738,
+            27182871,
+            25603730
+          ]
+        }
+      },
+      "prompt_sha256": "34048bb8f0718859e71fff0a3bb7ecb199e0382890d235002c986a2df0c429ca",
+      "model": "gpt-6-luna",
+      "usage": {
+        "input": 174,
+        "output": 349
+      },
+      "ms": 2585.44,
+      "plan": {
+        "rule": null,
+        "aspect": "retention",
+        "gate": false,
+        "route": "review"
+      },
+      "status": "executed"
+    },
+    {
+      "query": "WF-C500 블루투스 연결 안정성 후기를 보여 줘.",
+      "ids": [
+        "WF-C500"
+      ],
+      "expected": [
+        null,
+        "connection",
+        false,
+        [
+          "WF-C500"
+        ],
+        [
+          "WF-C500"
+        ]
+      ],
+      "runs": {},
+      "prompt_sha256": "ee0aad4d827ae817f6e21512fe141ef05bdb72e0f72fd3e3be2fb035f720db7b",
+      "model": "gpt-6-luna",
+      "usage": {
+        "input": 174,
+        "output": 478
+      },
+      "ms": 3352.3,
+      "status": "invalid",
+      "ok": false,
+      "rejected": "{\"rule\":\"multipoint AND (listed_2021 OR listed_2023)\",\"aspect\":\"connection\",\"gate\":true,\"route\":\"sequential\"}"
+    },
+    {
+      "query": "WF-C500이 멀티포인트 명시 모델일 때만 착용감 후기를 보여 줘.",
+      "ids": [
+        "WF-C500"
+      ],
+      "expected": [
+        "multipoint",
+        "comfort",
+        true,
+        [
+          "WF-C500"
+        ],
+        []
+      ],
+      "runs": {
+        "direct": {
+          "route": "sequential",
+          "ok": true,
+          "calls": 1,
+          "active_calls": 1,
+          "catalog": [],
+          "reviews": [],
+          "off_target": 0,
+          "lines": []
+        },
+        "intent": {
+          "route": "sequential",
+          "ok": true,
+          "calls": 1,
+          "active_calls": 1,
+          "catalog": [],
+          "reviews": [],
+          "off_target": 0,
+          "lines": []
+        },
+        "fixed": {
+          "route": "sequential",
+          "ok": true,
+          "calls": 1,
+          "active_calls": 1,
+          "catalog": [],
+          "reviews": [],
+          "off_target": 0,
+          "lines": []
+        },
+        "pruned": {
+          "route": "sequential",
+          "ok": true,
+          "calls": 1,
+          "active_calls": 1,
+          "catalog": [],
+          "reviews": [],
+          "off_target": 0,
+          "lines": []
+        }
+      },
+      "prompt_sha256": "e9415e9a22ed23d68956c7c07b217842e66b51123ebd317784670f2f7bdd571c",
+      "model": "gpt-6-luna",
+      "usage": {
+        "input": 182,
+        "output": 378
+      },
+      "ms": 2558.26,
+      "plan": {
+        "rule": "multipoint",
+        "aspect": "comfort",
+        "gate": true,
+        "route": "sequential"
+      },
+      "status": "executed"
+    },
+    {
+      "query": "WF-C500과 WF-1000XM4 중 멀티포인트가 명시된 제품만 운동 중 이탈 후기를 찾아 줘.",
+      "ids": [
+        "WF-1000XM4",
+        "WF-C500"
+      ],
+      "expected": [
+        "multipoint",
+        "retention",
+        true,
+        [
+          "WF-1000XM4",
+          "WF-C500"
+        ],
+        [
+          "WF-1000XM4"
+        ]
+      ],
+      "runs": {},
+      "prompt_sha256": "2fbd9fa1a16dceeaad85fc16f2fb6e870ffe557d8b40346778230bf8df356d8d",
+      "model": "gpt-6-luna",
+      "usage": {
+        "input": 190,
+        "output": 126
+      },
+      "ms": 1505.19,
+      "status": "invalid",
+      "ok": false,
+      "rejected": "{\"rule\":\"multipoint, listed_2021 또는 listed_2023\",\"aspect\":\"retention\",\"gate\":true,\"route\":\"sequential\"}"
+    },
+    {
+      "query": "2023년에 Amazon에 처음 등록된 모델을 찾아 연결 안정성 후기를 비교해 줘.",
+      "ids": [],
+      "expected": [
+        "listed_2023",
+        "connection",
+        true,
+        [],
+        []
+      ],
+      "runs": {},
+      "prompt_sha256": "ca1d7a481dccefe9203a557e35085bc1da597565adb46b867003fc405010706c",
+      "model": "gpt-6-luna",
+      "usage": {
+        "input": 180,
+        "output": 327
+      },
+      "ms": 2607.37,
+      "status": "invalid",
+      "ok": false,
+      "rejected": "{\"rule\":{\"spec\":\"multipoint\",\"amazon_first_listed\":\"listed_2023\"},\"aspect\":\"connection\",\"gate\":true,\"route\":\"sequential\"}"
+    },
+    {
+      "query": "LinkBuds S의 Amazon 최초 등록이 2021년인지 확인하고 연도와 무관하게 착용감 후기도 알려 줘.",
+      "ids": [
+        "WF-LS900N"
+      ],
+      "expected": [
+        "listed_2021",
+        "comfort",
+        false,
+        [
+          "WF-LS900N"
+        ],
+        []
+      ],
+      "runs": {
+        "direct": {
+          "route": "parallel",
+          "ok": true,
+          "calls": 2,
+          "active_calls": 2,
+          "catalog": [],
+          "reviews": [
+            "WF-LS900N"
+          ],
+          "off_target": 0,
+          "lines": [
+            12556847,
+            17583288,
+            37284926,
+            42180672,
+            7903535,
+            19917983,
+            43157987,
+            34292740,
+            17204145,
+            4219129,
+            30076560,
+            41632102,
+            21249532,
+            13946480,
+            26936301,
+            15608948,
+            3864423,
+            42908974,
+            42318505,
+            34176583
+          ]
+        },
+        "intent": {
+          "route": "parallel",
+          "ok": true,
+          "calls": 2,
+          "active_calls": 2,
+          "catalog": [],
+          "reviews": [
+            "WF-LS900N"
+          ],
+          "off_target": 0,
+          "lines": [
+            12556847,
+            17583288,
+            37284926,
+            42180672,
+            7903535,
+            19917983,
+            43157987,
+            34292740,
+            17204145,
+            4219129,
+            30076560,
+            41632102,
+            21249532,
+            13946480,
+            26936301,
+            15608948,
+            3864423,
+            42908974,
+            42318505,
+            34176583
+          ]
+        },
+        "fixed": {
+          "route": "sequential",
+          "ok": true,
+          "calls": 2,
+          "active_calls": 2,
+          "catalog": [],
+          "reviews": [
+            "WF-LS900N"
+          ],
+          "off_target": 0,
+          "lines": [
+            12556847,
+            17583288,
+            37284926,
+            42180672,
+            7903535,
+            19917983,
+            43157987,
+            34292740,
+            17204145,
+            4219129,
+            30076560,
+            41632102,
+            21249532,
+            13946480,
+            26936301,
+            15608948,
+            3864423,
+            42908974,
+            42318505,
+            34176583
+          ]
+        },
+        "pruned": {
+          "route": "sequential",
+          "ok": true,
+          "calls": 2,
+          "active_calls": 2,
+          "catalog": [],
+          "reviews": [
+            "WF-LS900N"
+          ],
+          "off_target": 0,
+          "lines": [
+            12556847,
+            17583288,
+            37284926,
+            42180672,
+            7903535,
+            19917983,
+            43157987,
+            34292740,
+            17204145,
+            4219129,
+            30076560,
+            41632102,
+            21249532,
+            13946480,
+            26936301,
+            15608948,
+            3864423,
+            42908974,
+            42318505,
+            34176583
+          ]
+        }
+      },
+      "prompt_sha256": "543e4bb48a22eae263937d81f4662fe741fa8aed5a53c2e2d10e763be89879a3",
+      "model": "gpt-6-luna",
+      "usage": {
+        "input": 189,
+        "output": 541
+      },
+      "ms": 3930.42,
+      "plan": {
+        "rule": "listed_2021",
+        "aspect": "comfort",
+        "gate": false,
+        "route": "parallel"
+      },
+      "status": "executed"
+    },
+    {
+      "query": "WF-1000의 착용감 후기를 찾아 줘.",
+      "ids": null,
+      "expected": [
+        null,
+        "comfort",
+        false,
+        null,
+        []
+      ],
+      "runs": {},
+      "status": "clarify",
+      "ok": true
+    },
+    {
+      "query": "WF-C500과 WF-LS9의 운동 중 이탈 후기를 비교해 줘.",
+      "ids": null,
+      "expected": [
+        null,
+        "retention",
+        false,
+        null,
+        []
+      ],
+      "runs": {},
+      "status": "clarify",
+      "ok": true
+    }
+  ]
+}

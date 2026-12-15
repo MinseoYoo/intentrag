@@ -1,0 +1,315 @@
+"""Interpret -> official lookup -> experience retrieval -> judgments -> response."""
+
+from intentrag.discovery import Discovery, Order
+
+from .catalog import Catalog
+from .contracts import Findings, PurchasePlan
+
+
+class RevisedDiscovery(Discovery):
+    def __init__(self, root, complete, review_budget=12):
+        super().__init__(root, complete, review_budget)
+        self.catalog = Catalog(self.products, self.facts)
+
+    def interpret(self, state):
+        plan = self.ask(
+            "Interpret this purchase request into typed criteria. Copy span exactly from the input. "
+            "Group jointly applicable requirements into one goal; split only independent response sections. "
+            "Use continuous_communication_hours for call duration, not playback. Unit is hour. "
+            "Use ge/le only for numeric limits. Put longest/shortest in goal.ranking. "
+            "Published maximum is a measure selection, not a comparison or product ranking. "
+            "For a pure longest request use an empty requirements list and ranking descending. "
+            "Do not turn published-value wording into an extra criterion or invent numeric limits. "
+            "Multipoint can establish simultaneous connection, not automatic call switching on a specific device. "
+            "For comfort, fit or environment-specific performance use experience, with an English search. "
+            "General microphone or ANC features do not prove wind performance or incoming voice clarity. "
+            "If a must-have meaning cannot be resolved, return a clarification with clarification_role=must. "
+            "If only a preference is ambiguous, preserve all understood must-haves, use clarification_role=prefer, "
+            "and continue recommending verified eligible products with an optional follow-up. "
+            "Set operating_condition only to an explicitly requested ANC/ambient mode. "
+            "Single charge, continuous calling and published maximum are usage context, not operating modes. "
+            "The pilot compares maximum published call duration unless the user specifies an operating condition.",
+            state["query"],
+            PurchasePlan,
+        )
+        ids = set()
+        for goal in plan.goals:
+            if goal.id in ids:
+                raise ValueError("Duplicate goal ID")
+            ids.add(goal.id)
+            requirements = set()
+            for r in goal.requirements:
+                if r.id in requirements or r.span not in state["query"]:
+                    raise ValueError("Duplicate criterion or absent original span")
+                requirements.add(r.id)
+        return {"interpretation": plan.model_dump()}
+
+    def retrieve(self, state):
+        plan = PurchasePlan.model_validate(state["interpretation"])
+        if plan.clarification and plan.clarification_role == "must":
+            return {"sections": []}
+        sections = []
+        remaining = self.budget
+        for goal in plan.goals:
+            table = {pid: {} for pid in self.products}
+            for criterion in goal.requirements:
+                if criterion.attribute != "experience":
+                    for pid, verdict in self.catalog.judge(criterion).items():
+                        table[pid][criterion.id] = verdict
+            experiences = [r for r in goal.requirements if r.attribute == "experience"]
+            eligible = [
+                pid
+                for pid in table
+                if not any(
+                    r.role == "must"
+                    and r.id in table[pid]
+                    and table[pid][r.id]["verdict"] != "met"
+                    for r in goal.requirements
+                )
+            ]
+            reviews = {}
+            for r in experiences:
+                quota = remaining // max(1, len(experiences))
+                ranked = self.reviews.rank(r.search)
+                for row in (row for row in ranked if row["product"] in eligible):
+                    if quota == 0:
+                        break
+                    if row["rid"] in reviews:
+                        continue
+                    reviews[row["rid"]] = {
+                        "source_id": row["rid"],
+                        "product_id": row["product"],
+                        "text": row["text"][:1500],
+                        "requirement": r.id,
+                    }
+                    quota -= 1
+                    remaining -= 1
+                for pid in self.products:
+                    table[pid][r.id] = {"verdict": "unknown", "sources": []}
+            rejected = []
+            if reviews:
+                findings = self.ask(
+                    "Judge each product against the requested experience, environment and call direction. "
+                    "Use only supplied passages. Missing or conflicting relevant evidence is unknown. "
+                    "For met or violated include exact quotations and source IDs. Do not equate "
+                    "wearer ANC with outgoing voice clarity, or generic claims with wind/walking performance.",
+                    [
+                        {
+                            **goal.model_dump(),
+                            "requirements": [r.model_dump() for r in experiences],
+                        },
+                        list(reviews.values()),
+                    ],
+                    Findings,
+                )
+                seen = set()
+                for f in findings.findings:
+                    key = (f.product, f.requirement)
+                    if (
+                        key in seen
+                        or f.product not in eligible
+                        or f.requirement not in {r.id for r in experiences}
+                    ):
+                        rejected.append(
+                            {
+                                "product": f.product,
+                                "requirement": f.requirement,
+                                "reason": "Invalid experience judgment key",
+                            }
+                        )
+                        continue
+                    seen.add(key)
+                    valid = True
+                    if f.verdict != "unknown":
+                        valid = bool(f.sources and f.quotes)
+                        passages = [reviews.get(source) for source in f.sources]
+                        valid = valid and all(
+                            row and row["product_id"] == f.product for row in passages
+                        )
+                        if valid:
+                            # Multiple quotations may come from the same source.
+                            valid = all(
+                                quote and any(quote in row["text"] for row in passages)
+                                for quote in f.quotes
+                            )
+                            valid = valid and all(
+                                any(quote in row["text"] for quote in f.quotes)
+                                for row in passages
+                            )
+                    if not valid:
+                        rejected.append(
+                            {
+                                "product": f.product,
+                                "requirement": f.requirement,
+                                "reason": "Invalid experience provenance",
+                            }
+                        )
+                        continue
+                    table[f.product][f.requirement] = {
+                        "verdict": f.verdict,
+                        "sources": f.sources,
+                    }
+            sections.append(
+                {
+                    "goal": goal.model_dump(),
+                    "table": table,
+                    "reviews": list(reviews.values()),
+                    "rejected_findings": rejected,
+                }
+            )
+        return {"sections": sections}
+
+    def recommend(self, state):
+        plan = PurchasePlan.model_validate(state["interpretation"])
+        if plan.clarification and plan.clarification_role == "must":
+            return {
+                "answers": [
+                    {
+                        "purpose": "확인",
+                        "status": "clarify",
+                        "explanation": plan.clarification,
+                        "recommendations": [],
+                    }
+                ]
+            }
+        answers = []
+        for section in state["sections"]:
+            goal = section["goal"]
+            requirements = goal["requirements"]
+            table = section["table"]
+            must = [r for r in requirements if r["role"] == "must"]
+
+            def met(pid, table=table, must=must):
+                return all(table[pid][r["id"]]["verdict"] == "met" for r in must)
+
+            eligible = [pid for pid in table if met(pid)]
+            unknown = [
+                pid
+                for pid in table
+                if not met(pid)
+                and not any(table[pid][r["id"]]["verdict"] == "violated" for r in must)
+            ]
+            # Preferences rank candidates only after feasibility is established.
+            eligible.sort(
+                key=lambda pid: (
+                    -sum(
+                        table[pid][r["id"]]["verdict"] == "met"
+                        for r in requirements
+                        if r["role"] == "prefer"
+                    ),
+                    pid,
+                )
+            )
+            preferences = [r for r in requirements if r["role"] == "prefer"]
+            signatures = [
+                tuple(table[pid][r["id"]]["verdict"] for r in preferences)
+                for pid in eligible
+            ]
+            # A strict single-preference ordering already follows from judgments.
+            # Ask the model when several subjective criteria require a trade-off.
+            if (
+                len(eligible) > 1
+                and len(preferences) > 1
+                and any(r["attribute"] == "experience" for r in preferences)
+                and len(set(signatures)) > 1
+            ):
+                order = self.ask(
+                    "Rank all supplied eligible product IDs using the user's preferences. "
+                    "Never change eligibility. Ground experiential preferences in supplied findings. "
+                    "Return each ID once.",
+                    [state["query"], goal, table, eligible],
+                    Order,
+                ).ids
+                if sorted(order) != sorted(eligible):
+                    raise ValueError("Invalid preference order")
+                eligible = order
+            ranking_values = {}
+            ranking_complete = True
+            if goal.get("ranking"):
+                from .contracts import Ranking
+
+                eligible, ranking_values, ranking_complete = self.catalog.rank(
+                    eligible, Ranking.model_validate(goal["ranking"])
+                )
+            picks = []
+            for pid in eligible[:2]:
+                satisfied = [
+                    r for r in requirements if table[pid][r["id"]]["verdict"] == "met"
+                ]
+                sources = list(
+                    dict.fromkeys(
+                        s for r in satisfied for s in table[pid][r["id"]]["sources"]
+                    )
+                )
+                if pid in ranking_values and ranking_values[pid]["status"] == "known":
+                    sources = list(
+                        dict.fromkeys(sources + ranking_values[pid]["sources"])
+                    )
+                if not sources:
+                    continue
+                reason = "확인된 조건 " + ", ".join(
+                    f"{r['attribute']}={table[pid][r['id']].get('value', table[pid][r['id']]['verdict'])}"
+                    for r in satisfied
+                )
+                if pid in ranking_values and ranking_values[pid]["status"] == "known":
+                    reason += f" 통화 시간 {ranking_values[pid]['value']}시간"
+                picks.append({"product": pid, "reason": reason, "sources": sources})
+            status = (
+                "ready"
+                if picks
+                else "insufficient_evidence"
+                if unknown or eligible
+                else "no_match"
+            )
+            alternatives = [
+                {
+                    "product": pid,
+                    "uncertainty": [
+                        r["id"]
+                        for r in must
+                        if table[pid][r["id"]]["verdict"] == "unknown"
+                    ],
+                }
+                for pid in unknown
+            ]
+            answers.append(
+                {
+                    "purpose": goal["purpose"],
+                    "status": status,
+                    "explanation": "목적별 조건과 출처를 대조했습니다.",
+                    "recommendations": picks,
+                    "alternatives": alternatives,
+                    "ranking_complete": ranking_complete,
+                    "ranking_scope": "전체 적격 후보"
+                    if ranking_complete
+                    else "사양이 확인된 적격 후보",
+                    "follow_up": plan.clarification
+                    if plan.clarification_role == "prefer"
+                    else "",
+                    "unverified_preferences": [
+                        {
+                            "product": pid,
+                            "requirements": [
+                                r["id"]
+                                for r in preferences
+                                if table[pid][r["id"]]["verdict"] == "unknown"
+                            ],
+                        }
+                        for pid in [p["product"] for p in picks]
+                        if any(
+                            table[pid][r["id"]]["verdict"] == "unknown"
+                            for r in preferences
+                        )
+                    ],
+                }
+            )
+        return {"answers": answers}
+
+    def run(self, query, method="intentrag"):
+        if not isinstance(query, str) or not query.strip():
+            raise ValueError("Supply a nonempty purchase request")
+        if method != "intentrag":
+            raise ValueError(
+                "Product discovery supports the intentrag purchase workflow"
+            )
+        return super().run(query, method)
