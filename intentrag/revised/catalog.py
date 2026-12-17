@@ -13,6 +13,10 @@ class Catalog:
                 "facts", {}
             ):
                 continue
+            # The frozen Sony snapshot records earbud specifications. Case
+            # specifications can be supplied in separate, component-tagged rows.
+            if row.get("component", "earbuds") != getattr(criterion, "component", "earbuds"):
+                continue
             raw = row["facts"][criterion.attribute]
             condition = criterion.operating_condition
             # Preserve old plans that already used an exact catalogue key.
@@ -48,7 +52,12 @@ class Catalog:
             else:
                 value = row["value"]
                 target = criterion.value
-                if criterion.operator == "eq":
+                if criterion.attribute == "bluetooth_version":
+                    value = tuple(map(int, value.split(".")))
+                    target = tuple(map(int, target.split(".")))
+                if criterion.attribute == "bluetooth_profiles":
+                    met = target.strip().upper() in {profile.upper() for profile in value}
+                elif criterion.operator == "eq":
                     met = value == target
                 elif criterion.operator == "ge":
                     met = value >= target

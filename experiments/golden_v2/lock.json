@@ -1,0 +1,13 @@
+{
+  "dev-labels.jsonl": "3ea29937b3a39eafbef2e9c5346f14648895185c1977f5db1c30db615f49882a",
+  "dev-requests.jsonl": "5090d96c4b023640aaec9b78ed699e235de30c56ec49645385a82cb5ab034573",
+  "final-requests.jsonl": "b3ff15966bcd75b9ecfeec88bf2182980582e06d54f8859712eefc871062e406",
+  "final-labels.jsonl": "bceceb5733abee975530036a9922acf75a530ea18b51b0421f22dc9bdcc57d75",
+  "../golden_v1/evaluate.py": "96011d5f3511014d6b6f8fbdb86341bdf725a24731fe8680170f6347cd99b4e7",
+  "../golden_v1/requests.jsonl": "9e02c24a131ca0f144ac529ad3e41e16f13a7f3748f1c7c21ce889194455a317",
+  "../golden_v1/labels.jsonl": "4f255a9e55112d850b9c4639cd5897934efdea8b9366d0f5bea52d6a6f5db2f0",
+  "bench.py": "bab95105c1fdf4b75928a7f489f285fc4a6ff0e45dc2aa050d665a1aa682a600",
+  "../../data/prototype-v1/official_facts.jsonl": "92b972355e35ef3641100649e44d3a5e834c4e1d9aa078946f20b07c1ff8ccd8",
+  "../../data/prototype-v1/products.jsonl": "c166bb50960994fdeeae0fad59338fe7b9a2da03e1bd30130e46c1b7e0a9ffe8",
+  "../../runs/full/reviews.jsonl": "0e06f46105e0c6b894a89414e60290a219fc6207858e717da357fe6356bae5a7"
+}

@@ -19,7 +19,6 @@ dist/
 # Ignored local remnants of removed research paths; history lives in Git.
 /archive/
 /prototype/
-/experiments/
 /pilot/
 /plans/
 /references/

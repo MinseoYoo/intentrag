@@ -49,11 +49,26 @@ class RevisedDiscovery:
         plan = self.ask(
             "Interpret this purchase request into typed criteria. Copy span exactly from the input. "
             "Group jointly applicable requirements into one goal; split only independent response sections. "
+            "Preserve every explicit requirement even when unavailable in this catalog. "
+            "For a clear requirement with no supported attribute or suitable evidence type, "
+            "use attribute unsupported, operator eq, copy its exact span and preserve its role. "
+            "Official source wording modifies the associated attribute. Do not create a separate "
+            "criterion for official confirmation itself. Official numeric call hours with ANC on/off "
+            "are supported by continuous_communication_hours and operating_condition. "
+            "Never drop it, ask for clarification solely due to missing data, or substitute reviews "
+            "for requested official confirmation. "
             "Use continuous_communication_hours for call duration, not playback. Unit is hour. "
             "Use ge/le only for numeric limits. Put longest/shortest in goal.ranking. "
             "Published maximum is a measure selection, not a comparison or product ranking. "
             "For a pure longest request use an empty requirements list and ranking descending. "
             "Do not turn published-value wording into an extra criterion or invent numeric limits. "
+            "For body and charging-case requirements use separate criteria. Set component to "
+            "charging_case when the requested rating applies to the case and include that target in span. "
+            "Use water_resistance for an official case IP rating. "
+            "Standard dual-device connection uses multipoint. For three or more concurrent devices "
+            "use simultaneous_devices ge the required count; eq is for an explicitly exact capacity. "
+            "Use bluetooth_version with a dotted string and the requested comparison. "
+            "For each required named Bluetooth profile use bluetooth_profiles eq its name. "
             "Multipoint can establish simultaneous connection, not automatic call switching on a specific device. "
             "For comfort, fit or environment-specific performance use experience, with an English search. "
             "General microphone or ANC features do not prove wind performance or incoming voice clarity. "
@@ -78,6 +93,10 @@ class RevisedDiscovery:
                 requirements.add(r.id)
         return {"interpretation": plan.model_dump()}
 
+    def review_candidates(self, criterion, eligible):
+        return (row for row in self.reviews.rank(criterion.search)
+                if row["product"] in eligible)
+
     def retrieve(self, state):
         plan = PurchasePlan.model_validate(state["interpretation"])
         if plan.clarification and plan.clarification_role == "must":
@@ -87,7 +106,10 @@ class RevisedDiscovery:
         for goal in plan.goals:
             table = {pid: {} for pid in self.products}
             for criterion in goal.requirements:
-                if criterion.attribute != "experience":
+                if criterion.attribute == "unsupported":
+                    for judgments in table.values():
+                        judgments[criterion.id] = {"verdict": "unknown", "sources": []}
+                elif criterion.attribute != "experience":
                     for pid, verdict in self.catalog.judge(criterion).items():
                         table[pid][criterion.id] = verdict
             experiences = [r for r in goal.requirements if r.attribute == "experience"]
@@ -104,8 +126,7 @@ class RevisedDiscovery:
             reviews = {}
             for r in experiences:
                 quota = remaining // max(1, len(experiences))
-                ranked = self.reviews.rank(r.search)
-                for row in (row for row in ranked if row["product"] in eligible):
+                for row in self.review_candidates(r, eligible):
                     if quota == 0:
                         break
                     if row["rid"] in reviews:
@@ -210,7 +231,22 @@ class RevisedDiscovery:
         for section in state["sections"]:
             goal = section["goal"]
             requirements = goal["requirements"]
-            table = section["table"]
+            table = {pid: dict(values) for pid, values in section["table"].items()}
+            requirements = list(requirements)
+            # All sections describing the same purchase must respect its hard constraints.
+            for index, sibling in enumerate(state["sections"]):
+                other = sibling["goal"]
+                if sibling is section or other.get("purchase_group", "primary") != goal.get("purchase_group", "primary"):
+                    continue
+                for criterion in other["requirements"]:
+                    if criterion["role"] != "must":
+                        continue
+                    key = f"scope:{index}:{criterion['id']}"
+                    while any(r["id"] == key for r in requirements):
+                        key += "_"
+                    requirements.append({**criterion, "id": key})
+                    for pid in table:
+                        table[pid][key] = sibling["table"][pid][criterion["id"]]
             must = [r for r in requirements if r["role"] == "must"]
 
             def met(pid, table=table, must=must):
@@ -310,7 +346,13 @@ class RevisedDiscovery:
                 {
                     "purpose": goal["purpose"],
                     "status": status,
-                    "explanation": "목적별 조건과 출처를 대조했습니다.",
+                    "explanation": (
+                        "현재 자료로 확인할 수 없는 필수 조건: " + ", ".join(dict.fromkeys(
+                            r["span"] for r in must if r["attribute"] == "unsupported"
+                        ))
+                        if status == "insufficient_evidence" and any(r["attribute"] == "unsupported" for r in must)
+                        else "목적별 조건과 출처를 대조했습니다."
+                    ),
                     "recommendations": picks,
                     "alternatives": alternatives,
                     "ranking_complete": ranking_complete,

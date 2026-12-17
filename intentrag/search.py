@@ -20,7 +20,7 @@ class BM25:
             self.df.update(counts.keys())
         self.avg = sum(n for _, _, n in self.docs) / len(self.docs) if self.docs else 0
 
-    def rank(self, query):
+    def rank(self, query, *, candidates=None):
         terms = {
             t: math.log(1 + (len(self.docs) - self.df[t] + 0.5) / (self.df[t] + 0.5))
             for t in self.tokenize(query)
@@ -29,6 +29,8 @@ class BM25:
         if not self.avg:
             return scored
         for row, counts, n in self.docs:
+            if candidates is not None and row["product_id"] not in candidates:
+                continue
             norm = self.k1 * (1 - self.b + self.b * n / self.avg)
             score = sum(
                 idf * counts[t] * (self.k1 + 1) / (counts[t] + norm)
