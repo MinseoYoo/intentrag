@@ -1,9 +1,9 @@
 import json
 import unittest
 
-from intentrag.revised import RevisedDiscovery
-from intentrag.revised.catalog import Catalog
-from intentrag.revised.contracts import Criterion
+from intentrag import ProductDiscovery
+from intentrag.catalog import Catalog
+from intentrag.contracts import Criterion
 from tests.support import catalog_root
 
 
@@ -30,7 +30,7 @@ class RevisedTest(unittest.TestCase):
                 {"id": "purchase", "purpose": "통화", "requirements": requirements}
             ]
         }
-        return RevisedDiscovery(self.root, lambda _: json.dumps(plan))
+        return ProductDiscovery(self.root, lambda _: json.dumps(plan))
 
     def test_verified_numeric_constraint_selects_eligible_products(self):
         r = criterion().model_dump()
@@ -97,7 +97,7 @@ class RevisedTest(unittest.TestCase):
                 "facts": {"continuous_communication_hours": {"maximum": 5.0}},
             }
         ]
-        from intentrag.revised.contracts import Ranking
+        from intentrag.contracts import Ranking
 
         order, values, complete = Catalog({"p": {}, "q": {}}, facts).rank(
             ["p", "q"], Ranking(attribute="continuous_communication_hours")
@@ -142,7 +142,7 @@ class RevisedTest(unittest.TestCase):
                 }
             ]
         }
-        engine = RevisedDiscovery(self.root, lambda _: json.dumps(response))
+        engine = ProductDiscovery(self.root, lambda _: json.dumps(response))
         engine.reviews.rank = lambda _: [
             {
                 "rid": "r",
@@ -178,7 +178,7 @@ class RevisedTest(unittest.TestCase):
                 }
             ]
         }
-        engine = RevisedDiscovery(self.root, lambda _: json.dumps(response))
+        engine = ProductDiscovery(self.root, lambda _: json.dumps(response))
         engine.reviews.rank = lambda _: [
             {
                 "rid": "r",
@@ -233,7 +233,7 @@ class RevisedTest(unittest.TestCase):
             title = json.loads(prompt)["output_schema"]["title"]
             return json.dumps(plan if title == "PurchasePlan" else {"findings": []})
 
-        return RevisedDiscovery(self.root, complete)
+        return ProductDiscovery(self.root, complete)
 
     def test_preference_question_does_not_block_verified_candidates(self):
         engine = self.clarification_engine("prefer")
@@ -258,7 +258,7 @@ class RevisedTest(unittest.TestCase):
         self.assertEqual(state["answers"][0]["recommendations"], [])
 
     def test_legacy_question_keeps_safe_blocking_default(self):
-        from intentrag.revised.contracts import PurchasePlan
+        from intentrag.contracts import PurchasePlan
 
         plan = PurchasePlan.model_validate(
             {
@@ -307,7 +307,7 @@ class RevisedTest(unittest.TestCase):
                 }
             ]
         }
-        engine = RevisedDiscovery(self.root, lambda _: json.dumps(plan))
+        engine = ProductDiscovery(self.root, lambda _: json.dumps(plan))
         answer = engine.run("5시간 이하 중 오래 통화")["answers"][0]
         self.assertEqual(answer["recommendations"][0]["product"], "sony.wf-c500")
 

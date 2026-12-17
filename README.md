@@ -1,6 +1,6 @@
 # IntentRAG
 
-브랜드 공식몰에서 상품명이 없는 자연어 구매 요청을 받아, 상품과 근거를 첫 응답에 제공하는 연구용 Python 라이브러리입니다. 현재 메인 경로는 `ProductDiscovery`(`RevisedDiscovery`) 하나입니다.
+브랜드 공식몰에서 상품명이 없는 자연어 구매 요청을 받아, 상품과 근거를 첫 응답에 제공하는 연구용 Python 라이브러리입니다. 현재 메인 경로는 `ProductDiscovery` 하나입니다.
 
 ## 처리 흐름
 
@@ -52,16 +52,16 @@ for answer in result["answers"]:
 
 | 위치 | 역할 |
 |---|---|
-| `intentrag/revised/workflow.py` | 데이터 로딩, 모델 호출, 해석·검색·추천 |
-| `intentrag/revised/contracts.py` | 계획·조건·경험 판정의 Pydantic 계약 |
-| `intentrag/revised/catalog.py` | 공식 사양 조회·비교·정렬 |
+| `intentrag/workflow.py` | 데이터 로딩, 모델 호출, 해석·검색·추천 |
+| `intentrag/contracts.py` | 계획·조건·경험 판정의 Pydantic 계약 |
+| `intentrag/catalog.py` | 공식 사양 조회·비교·정렬 |
 | `intentrag/search.py` | BM25 후기 검색 |
 | `tests/` | 메인 경로의 격리된 단위 검사 |
 | `examples/product_chat.py` | 합성 데이터 전체 실행 예제 |
 
 ## 평가
 
-[의도 조건별 검색과 Sony 첫 응답 비교 결과](reports/intent-search-20261217.md)에서 최근 실험 결과를 확인할 수 있습니다.
+[의도 조건별 검색과 Sony 첫 응답 비교 결과](docs/reports/intent-search-20261217.md)에서 최근 실험 결과를 확인할 수 있습니다.
 
 | 평가 | 실행 및 해석 |
 |---|---|

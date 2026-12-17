@@ -1,7 +1,7 @@
 import unittest
 
-from intentrag.revised.catalog import Catalog
-from intentrag.revised.contracts import Criterion
+from intentrag.catalog import Catalog
+from intentrag.contracts import Criterion
 
 
 class ConnectivityTest(unittest.TestCase):

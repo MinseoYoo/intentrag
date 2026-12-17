@@ -1,5 +1,3 @@
-from .revised import RevisedDiscovery
-
-ProductDiscovery = RevisedDiscovery
+from .workflow import ProductDiscovery
 
 __all__ = ["ProductDiscovery"]

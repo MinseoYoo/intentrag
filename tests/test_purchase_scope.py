@@ -51,8 +51,8 @@ class PurchaseScopeTest(unittest.TestCase):
                 self.assertEqual([a["status"] for a in answers], expected)
 
     def test_case_water_rating_requires_case_source(self):
-        from intentrag.revised.catalog import Catalog
-        from intentrag.revised.contracts import Criterion
+        from intentrag.catalog import Catalog
+        from intentrag.contracts import Criterion
 
         body = Criterion(
             id="rating",

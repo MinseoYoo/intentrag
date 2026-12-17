@@ -1,6 +1,6 @@
 # ProductDiscovery 아키텍처
 
-공개 진입점 `intentrag.ProductDiscovery`는 `intentrag.revised.RevisedDiscovery`의 별칭입니다. LLM·검색 프레임워크를 상속하지 않는 고정 워크플로우입니다.
+공개 진입점 `intentrag.ProductDiscovery`는 `intentrag.workflow`에 정의되어 있습니다. LLM·검색 프레임워크를 상속하지 않는 고정 워크플로우입니다.
 
 ```mermaid
 flowchart TD

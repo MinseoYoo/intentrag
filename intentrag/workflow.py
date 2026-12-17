@@ -14,7 +14,7 @@ def rows(path):
         return [json.loads(line) for line in source if line.strip()]
 
 
-class RevisedDiscovery:
+class ProductDiscovery:
     def __init__(self, root, complete, review_budget=12):
         if review_budget < 1:
             raise ValueError("review_budget must be positive")

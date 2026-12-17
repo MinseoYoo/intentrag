@@ -20,4 +20,4 @@
 
 - `runs/earbuds/live/all-12/`와 `runs/earbuds/joint-pool-v1/`에 검색 실행, 블라인드 판정, 최종 채점 결과가 있다.
 - `runs/golden/paired-search-dev.jsonl`에 Sony 개발 문항의 비교 결과가 있다.
-- [후기 검색 실험](../experiments/evidence_retrieval/earbuds_v1/README.md)과 [Sony 평가](../experiments/golden_v2/README.md)에 실행 방법이 있다.
+- [후기 검색 실험](../../experiments/evidence_retrieval/earbuds_v1/README.md)과 [Sony 평가](../../experiments/golden_v2/README.md)에 실행 방법이 있다.
