@@ -1,0 +1,195 @@
+{
+  "kind": "synthetic",
+  "documents": [
+    {
+      "source_id": "earbuds-fixture-1",
+      "source_type": "verified_review",
+      "product_id": "earbuds-fixture",
+      "category": "earbuds",
+      "text": "My caller heard my voice clearly on the train."
+    },
+    {
+      "source_id": "earbuds-fixture-2",
+      "source_type": "verified_review",
+      "product_id": "earbuds-fixture",
+      "category": "earbuds",
+      "text": "Comfortable with glasses for three hours."
+    },
+    {
+      "source_id": "robot_vacuums-fixture-1",
+      "source_type": "verified_review",
+      "product_id": "robot_vacuums-fixture",
+      "category": "robot_vacuums",
+      "text": "It pulled dog hair out of my rug."
+    },
+    {
+      "source_id": "robot_vacuums-fixture-2",
+      "source_type": "verified_review",
+      "product_id": "robot_vacuums-fixture",
+      "category": "robot_vacuums",
+      "text": "It crossed the rug fringe without tangling."
+    },
+    {
+      "source_id": "monitors-fixture-1",
+      "source_type": "manufacturer",
+      "product_id": "monitors-fixture",
+      "category": "monitors",
+      "text": "Manufacturer specification: USB-C input supports 90 W laptop charging."
+    },
+    {
+      "source_id": "monitors-fixture-2",
+      "source_type": "verified_review",
+      "product_id": "monitors-fixture",
+      "category": "monitors",
+      "text": "Small text stayed clear and comfortable during an eight-hour shift."
+    },
+    {
+      "source_id": "backpacks-fixture-1",
+      "source_type": "verified_review",
+      "product_id": "backpacks-fixture",
+      "category": "backpacks",
+      "text": "My 16 inch laptop fits in the sleeve."
+    },
+    {
+      "source_id": "backpacks-fixture-2",
+      "source_type": "verified_review",
+      "product_id": "backpacks-fixture",
+      "category": "backpacks",
+      "text": "The straps felt comfortable on my shoulders with the bag fully loaded."
+    }
+  ],
+  "cases": [
+    {
+      "id": "earbuds-fixture",
+      "category": "earbuds",
+      "family": "earbuds-fixture",
+      "variant": "original",
+      "request": "전철 통화에서 상대에게 내 말이 잘 들리고 안경을 쓰고 오래 착용해도 편해야 해.",
+      "requirements": [
+        "outgoing voice on train",
+        "comfort with glasses"
+      ],
+      "candidates": [
+        "earbuds-fixture"
+      ],
+      "eligible": {
+        "earbuds-fixture": [
+          [
+            "earbuds-fixture-1",
+            "earbuds-fixture-2"
+          ]
+        ]
+      },
+      "status": "ready",
+      "smoke_queries": {
+        "generic": [
+          "outgoing voice on train comfort with glasses",
+          "outgoing voice on train comfort with glasses"
+        ],
+        "requirements": [
+          "outgoing voice on train",
+          "comfort with glasses"
+        ]
+      }
+    },
+    {
+      "id": "robot_vacuums-fixture",
+      "category": "robot_vacuums",
+      "family": "robot_vacuums-fixture",
+      "variant": "original",
+      "request": "러그에서 개털을 청소하고 술 장식에 걸리지 않는 제품을 찾아줘.",
+      "requirements": [
+        "dog hair from rug",
+        "rug fringe without tangling"
+      ],
+      "candidates": [
+        "robot_vacuums-fixture"
+      ],
+      "eligible": {
+        "robot_vacuums-fixture": [
+          [
+            "robot_vacuums-fixture-1",
+            "robot_vacuums-fixture-2"
+          ]
+        ]
+      },
+      "status": "ready",
+      "smoke_queries": {
+        "generic": [
+          "dog hair from rug rug fringe without tangling",
+          "dog hair from rug rug fringe without tangling"
+        ],
+        "requirements": [
+          "dog hair from rug",
+          "rug fringe without tangling"
+        ]
+      }
+    },
+    {
+      "id": "monitors-fixture",
+      "category": "monitors",
+      "family": "monitors-fixture",
+      "variant": "original",
+      "request": "USB-C 한 가닥으로 노트북에 전원을 공급하고 작은 글씨를 오래 읽기 편한 모니터.",
+      "requirements": [
+        "USB-C laptop power",
+        "small text reading comfort"
+      ],
+      "candidates": [
+        "monitors-fixture"
+      ],
+      "eligible": {
+        "monitors-fixture": [
+          [
+            "monitors-fixture-1",
+            "monitors-fixture-2"
+          ]
+        ]
+      },
+      "status": "ready",
+      "smoke_queries": {
+        "generic": [
+          "USB-C laptop power small text reading comfort",
+          "USB-C laptop power small text reading comfort"
+        ],
+        "requirements": [
+          "USB-C laptop power",
+          "small text reading comfort"
+        ]
+      }
+    },
+    {
+      "id": "backpacks-fixture",
+      "category": "backpacks",
+      "family": "backpacks-fixture",
+      "variant": "original",
+      "request": "16인치 노트북이 들어가고 짐을 꽉 채워도 어깨가 편한 백팩.",
+      "requirements": [
+        "fits 16 inch laptop",
+        "shoulder comfort when fully loaded"
+      ],
+      "candidates": [
+        "backpacks-fixture"
+      ],
+      "eligible": {
+        "backpacks-fixture": [
+          [
+            "backpacks-fixture-1",
+            "backpacks-fixture-2"
+          ]
+        ]
+      },
+      "status": "ready",
+      "smoke_queries": {
+        "generic": [
+          "fits 16 inch laptop shoulder comfort when fully loaded",
+          "fits 16 inch laptop shoulder comfort when fully loaded"
+        ],
+        "requirements": [
+          "fits 16 inch laptop",
+          "shoulder comfort when fully loaded"
+        ]
+      }
+    }
+  ]
+}
