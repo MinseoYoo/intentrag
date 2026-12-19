@@ -1,5 +1,7 @@
 # Sony first-response held-out pilot · 2026-12-17
 
+이 문서는 과거 실험 기록입니다. 아래 `runs/` 경로의 로컬 산출물은 정리 과정에서 삭제했습니다.
+
 Five unnamed requests across three scenario families were scored against fixed labels.
 The labels were audited by the assistant before inference against the seven official
 records and 4,726-review snapshot. Independent human verification is pending.

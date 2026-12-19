@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 
 
-def complete(prompt):
+def complete(prompt, *, timeout=120, on_usage=None):
     config = {}
     path = Path(__file__).resolve().parents[3] / ".env"
     if path.exists():
@@ -28,5 +28,8 @@ def complete(prompt):
             "Authorization": "Bearer " + config["LLM_API_KEY"],
         },
     )
-    with urlopen(request, timeout=120) as response:
-        return json.load(response)["choices"][0]["message"]["content"]
+    with urlopen(request, timeout=timeout) as response:
+        data = json.load(response)
+        if on_usage is not None:
+            on_usage(data.get("usage") or {})
+        return data["choices"][0]["message"]["content"]

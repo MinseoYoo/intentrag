@@ -1,5 +1,7 @@
 # 의도 조건별 검색 평가
 
+이 문서는 과거 실험 기록입니다. 아래 `runs/` 경로의 로컬 산출물은 정리 과정에서 삭제했습니다.
+
 ## 복합 후기 검색
 
 이어폰 복합 요청 12개를 같은 후기 예산에서 비교했다. 두 LLM 판정은 조건별 792건 중 696건에서 일치했고, 판정 차이가 있는 요청–후기 쌍 88개를 추가 판정했다. 성공 기준은 같은 상품에 대해 두 경험 조건을 모두 뒷받침하는 후기를 회수한 것이다.
@@ -20,4 +22,3 @@
 
 - `runs/earbuds/live/all-12/`와 `runs/earbuds/joint-pool-v1/`에 검색 실행, 블라인드 판정, 최종 채점 결과가 있다.
 - `runs/golden/paired-search-dev.jsonl`에 Sony 개발 문항의 비교 결과가 있다.
-- [후기 검색 실험](../../experiments/evidence_retrieval/earbuds_v1/README.md)과 [Sony 평가](../../experiments/golden_v2/README.md)에 실행 방법이 있다.

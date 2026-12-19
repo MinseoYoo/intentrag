@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IntentRAG · 쇼핑몰 검색</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f6;color:#27251f;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;letter-spacing:-.035em}
+button,textarea{font:inherit;letter-spacing:inherit;color:inherit}button{cursor:pointer;border:0;background:none}button:disabled{cursor:default;opacity:.45}
+header{display:flex;align-items:center;justify-content:space-between;padding:24px 4vw}
+.brand{font:bold 21px Arial;letter-spacing:-1px;display:flex;align-items:center;gap:10px}
+.mark,#wave{display:flex;align-items:center;justify-content:center;gap:3px}
+i{display:block;background:#e55d39;width:4px;border-radius:20px}
+#reset{border:1px solid #dedbd4;border-radius:30px;padding:7px 16px;font-size:14px;background:white}
+main{width:min(740px,92%);margin:auto}
+#hero{text-align:center;padding-top:clamp(38px,15vh,175px)}
+#wave{height:95px;gap:4px;margin-bottom:26px}
+#wave i{width:5px}
+h1{font-size:clamp(27px,4.2vw,44px);letter-spacing:-.065em;line-height:1.25;margin:0;text-wrap:balance}
+p{margin:8px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+#hero p{color:#706e68;margin:14px 0 32px}
+form{background:white;border:1px solid #dedbd4;border-radius:24px;padding:18px 18px 14px 22px;box-shadow:0 10px 35px #483b2410}
+form:focus-within{border-color:#e9997a}
+textarea{display:block;resize:none;width:100%;border:none;outline:none;font-size:17px;min-height:60px;background:transparent}
+textarea::placeholder{color:#9a9893}
+.row{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:#77736b}
+#send{border-radius:50%;width:42px;height:42px;background:#df542f;color:white;font:25px Arial}
+#suggest{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:22px 0}
+#suggest button{border:1px solid #dedbd4;background:#fffefa;border-radius:22px;font-size:14px;padding:9px 14px}
+#suggest button:hover,#reset:hover{background:#fbe9df;border-color:#f0b69c}
+small{display:block;text-align:center;font-size:12px;color:#76726b;margin:16px 0}
+#log{padding:0 4px}
+.user{margin:24px 0 24px auto;background:#edeae4;border-radius:20px 20px 5px 20px;padding:12px 18px;width:fit-content;max-width:90%}
+.reply{padding:8px 0 28px}
+.reply strong{color:#b94022;font:600 14px Arial}
+article{background:white;border:1px solid #e4dfd8;border-radius:18px;padding:18px 22px;margin:12px 0}
+h2{margin:0 0 10px;font-size:20px}
+a,summary{display:block;color:#78402d;font-size:14px;margin:8px 0;text-underline-offset:4px;cursor:pointer}
+summary{display:list-item}
+details p{font:14px/1.6 Arial;color:#514e47}
+.active #hero,.active #suggest{display:none}
+.active #dock{position:sticky;bottom:0;background:#faf9f6;padding:12px 0 1px}
+@media(max-width:560px){header{padding:17px}#hero{padding-top:7vh}#wave{gap:2px}#wave i{width:4px}#hero p{font-size:14px}#suggest{gap:7px}small{font-size:11px}}
+article{display:flow-root}article img{float:left;width:26%;max-width:140px;border-radius:10px;margin:0 18px 10px 0}article h2{font-size:17px}article details{overflow:auto}
+</style>
+<header><div class="brand"><span class="mark" aria-hidden="true"></span>IntentRAG</div><button id="reset">↺ 쇼핑몰 변경</button></header>
+<main>
+<section id="hero">
+<div id="wave" aria-hidden="true"></div>
+<h1>어느 쇼핑몰에서 찾을까요?</h1>
+<p>쇼핑몰 주소를 넣으면 상품을 모아 대화로 검색할 수 있어요.</p>
+</section>
+<div id="log" aria-live="polite"></div>
+<div id="dock">
+<form>
+<textarea rows="2" maxlength="500" aria-label="쇼핑몰 주소" placeholder="https://m.slowand.com"></textarea>
+<div class="row"><span id="scope">공개 HTTPS 쇼핑몰</span><button id="send" aria-label="검색" disabled>↑</button></div>
+</form>
+<div id="suggest"></div>
+<small>슬로우앤드는 전체보기 카탈로그를 사용합니다. 다른 쇼핑몰은 최대 100개까지 가져옵니다. 로그인이나 동적 렌더링이 필요한 사이트는 제한될 수 있어요.</small>
+</div>
+</main>
+<script>
+const $ = selector => document.querySelector(selector)
+const input = $('textarea'), log = $('#log')
+function add(parent, tag, text, cls=''){
+  const node = document.createElement(tag)
+  node.textContent = text
+  node.className = cls
+  parent.append(node)
+  return node
+}
+for(const h of [12,23,30,18,10]) add($('.mark'),'i','').style.height=h+'px'
+for(let n=-24;n<=24;n++){
+  const bar=add($('#wave'),'i','')
+  const amp=Math.exp(-n*n/240)
+  bar.style.height=(5+amp*(20+65*Math.cos(n*.32+.6)**2))+'px'
+  bar.style.background='hsl('+(17+n*.45)+' 83% '+(58+Math.abs(n)*1.1)+'%)'
+}
+let busy=false
+function update(){
+  $('#send').disabled=busy || !input.value.trim()
+}
+input.oninput=update
+input.onkeydown=e=>{
+  if(e.key==='Enter' && !e.shiftKey && !e.isComposing){
+    e.preventDefault()
+    $('form').requestSubmit()
+  }
+}
+$('#reset').onclick=()=>location.reload()
+let store
+const example='https://m.slowand.com/'
+add($('#suggest'),'button','슬로우앤드 상품 가져오기 ↗').onclick=()=>{
+  input.value=example
+  $('form').requestSubmit()
+}
+function card(parent,p){
+  const box=add(parent,'article','')
+  if(p.image){
+    const img=add(box,'img','')
+    img.loading='lazy'
+    img.alt=p.name
+    img.referrerPolicy='no-referrer'
+    img.src=p.image
+    img.onerror=()=>img.remove()
+  }
+  add(box,'h2',p.name)
+  if(p.sold_out)add(box,'p','품절')
+  if(p.variants?.length){
+    const options=add(box,'details','')
+    add(options,'summary','옵션 및 재고 확인')
+    for(const v of p.variants){
+      const stock={InStock:'재고 있음',OutOfStock:'품절'}[v.stock] || '재고 미확인'
+      add(options,'p',v.name+' · '+stock)
+    }
+  }
+  if(p.price) add(box,'strong',p.price)
+  if(p.quote && p.quote!==p.name)add(box,'p',p.quote)
+  if(p.description){
+    const details=add(box,'details','')
+    add(details,'summary','상품 설명')
+    add(details,'p',p.description)
+  }
+  const link=add(box,'a','상품 페이지 보기 ↗')
+  link.href=p.url
+  link.target='_blank'
+  link.rel='noopener noreferrer'
+}
+function connect(data){
+  store=data
+  log.replaceChildren()
+  const intro=add(log,'section','','reply')
+  add(intro,'strong',store.host)
+  add(intro,'h2',store.products.length+'개 상품을 가져왔어요.')
+  if(store.pages){
+    add(intro,'p','전체보기 '+store.pages+'페이지 · '+new Date(store.updated*1000).toLocaleString('ko-KR')+' 기준')
+    if(store.failed.length)add(intro,'p','상세 확인 실패 '+store.failed.length+'개 제외')
+  }else if(store.attempted)add(intro,'p','상세 페이지 '+store.attempted+'개 확인 시도 · 수집 시점 기준')
+  add(intro,'p','찾는 상품의 특징이나 사용 목적을 알려주세요.')
+  const list=add(intro,'details','')
+  add(list,'summary','수집한 카탈로그 펼치기')
+  list.ontoggle=()=>{
+    if(list.open && list.children.length===1){
+      let shown=0
+      function more(){
+        const chunk=store.products.slice(shown,shown+20)
+        for(const product of chunk)card(list,product)
+        shown+=chunk.length
+        if(shown<store.products.length){
+          const button=add(list,'button','더 보기 · '+shown+' / '+store.products.length)
+          button.onclick=()=>{button.remove();more()}
+        }
+      }
+      more()
+    }
+  }
+  input.placeholder='예: '+store.products[0].name.slice(0,45)
+  input.setAttribute('aria-label','상품 검색')
+  $('#scope').textContent=store.host+' · '+store.products.length+'개'
+  $('small').textContent='각 검색은 독립적으로 처리됩니다. 검색어와 수집한 상품 정보는 설정된 AI 모델에 전송됩니다.'
+  input.focus()
+}
+$('form').onsubmit=async e=>{
+  e.preventDefault()
+  const value=input.value.trim()
+  if(!value || busy)return
+  busy=true
+  input.disabled=true
+  input.value=''
+  update()
+  document.body.classList.add('active')
+  add(log,'p',value,'user')
+  const reply=add(log,'section','','reply')
+  add(reply,'strong','IntentRAG')
+  const pending=add(reply,'p',store?'상품 설명과 조건을 대조하고 있어요…':'쇼핑몰에서 상품 정보를 수집하고 있어요…')
+  window.scrollTo(0,document.body.scrollHeight)
+  try{
+    const response=await fetch(store?'/search':'/import',{
+      method:'POST', headers:{'Content-Type':'application/json'},
+      body:JSON.stringify(store?{key:store.key,query:value}:{url:value})
+    })
+    const data=await response.json()
+    if(!response.ok)throw Error(data.error)
+    if(!store){
+      connect(data)
+    }else{
+      const fallback=data.mode==='keyword'
+      pending.textContent=fallback?'AI 연결이 어려워 키워드 일치 결과를 표시합니다.':
+        data.matches.length?'수집한 상품에서 찾은 결과입니다.':'요청 조건을 확인할 수 있는 상품을 찾지 못했어요.'
+      if(fallback && !data.matches.length)pending.textContent+=' 일치하는 상품이 없습니다.'
+      for(const item of data.matches)card(reply,item)
+      reply.scrollIntoView({block:'start'})
+    }
+  }catch(error){
+    pending.textContent=error.message
+    input.value=value
+  }finally{
+    busy=false
+    input.disabled=false
+    input.maxLength=store?500:2048
+    update()
+    input.focus({preventScroll:true})
+  }
+}
+input.maxLength=2048
+</script>
+</html>
